@@ -1,3 +1,6 @@
+# Optional paid-tier Blueprint for running the Express 5 API with SQLite + a 1 GB persistent disk.
+# Requires a payment method on Render because `plan: starter` and persistent `disk` are paid resources.
+# For $0/month hosting, use Vercel Functions + free Postgres (see README.md and .env.example).
 services:
   - type: web
     name: sql-learning-platform-api
@@ -10,9 +13,10 @@ services:
       - key: NODE_ENV
         value: production
       - key: HOST
-        value: 0.0.0.0
+        value: "0.0.0.0"
       - key: SQLITE_DB_PATH
         value: /var/data/certification.sqlite
+      # Prompted on initial Blueprint creation; set to your frontend URL (e.g. https://sql-learning-platform-lac.vercel.app)
       - key: ALLOWED_ORIGINS
         sync: false
     disk:

@@ -2,7 +2,8 @@
 
 Base URL:
 - **Local:** `http://127.0.0.1:4174` (proxied at `/api` in Vite dev)
-- **Production:** Configure `VITE_API_BASE_URL` on Vercel to point at your Render backend URL.
+- **Production (Vercel same-origin):** `https://sql-learning-platform-lac.vercel.app` (routes `/api/*` via `api/index.mjs` and `vercel.json`; leave `VITE_API_BASE_URL` unset)
+- **Production (Optional standalone backend, e.g. Render):** Configure `VITE_API_BASE_URL` on Vercel to your backend URL (no trailing slash).
 
 Session header used for candidate-scoped endpoints:
 ```http
@@ -15,7 +16,7 @@ X-User-Token: <client-generated-hex-token>
 
 | Method | Path | Auth / Scope | Description |
 | :--- | :--- | :--- | :--- |
-| `GET` | `/api/health` | Public | Health check (`{ ok, dbReady, issuer, bankSize, uptimeSeconds }`). |
+| `GET` | `/api/health` | Public | Health check (`{ ok, dbReady, dialect, issuer, bankSize, uptimeSeconds }`, where `dialect` is `'postgres'` or `'sqlite'`). |
 | `POST` | `/api/users/sync` | `X-User-Token` | Registers/loads user record and merges completed lesson slugs. |
 | `GET` | `/api/certification/status` | `X-User-Token` | Returns lesson completion %, exam eligibility (`27/27`), config, topics, profile, and latest certificate. |
 | `POST` | `/api/candidates` | `X-User-Token` | Creates or updates `CandidateProfiles` with server-side validation. |
@@ -28,3 +29,10 @@ X-User-Token: <client-generated-hex-token>
 | `GET` | `/api/exams/:attemptId/results` | `X-User-Token` | Returns complete score summary, 9-topic performance report, and practical test-case results. |
 | `GET` | `/api/certificates/:certificateId` | Public ID | Returns certificate display metadata (no email or phone). |
 | `GET` | `/api/verify/:certificateId` | Public | Verifies certificate ID against registry, logs check in `CertificateVerification`, and **strictly excludes email and phone**. Returns `404` for invalid IDs. |
+
+---
+
+## Database & Runtime Notes
+
+- **Dual-Mode Persistence (`server/db.mjs`):** Uses PostgreSQL when `DATABASE_URL_POOLED`, `DATABASE_URL`, or `POSTGRES_URL` is set (checked in that order), with SSL enabled automatically for non-localhost URLs. When all three are unset, it falls back to local SQLite (`sql.js`) at `SQLITE_DB_PATH` (default `server/data/certification.sqlite`).
+- **No Secret Exposure:** `/api/health` and all public endpoints never return connection strings, credentials, or stack traces in production.

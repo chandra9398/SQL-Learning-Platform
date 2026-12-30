@@ -3,6 +3,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import initSqlJs from 'sql.js';
 import { QUESTION_BANK } from './questionBank.mjs';
+import {
+  createPostgresDb,
+  getPostgresConnectionString,
+  pgQueryAll,
+  pgQueryOne,
+  pgRunSql,
+} from './dbPostgres.mjs';
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const defaultDataDir = path.join(dir, 'data');
@@ -11,7 +18,8 @@ const dbPath = process.env.SQLITE_DB_PATH
   : path.join(defaultDataDir, 'certification.sqlite');
 const dataDir = path.dirname(dbPath);
 
-let dbInstance = null;
+let dbHandle = null;
+let initPromise = null;
 
 const SCHEMA_SQL = `
 PRAGMA foreign_keys = ON;
@@ -123,27 +131,31 @@ CREATE TABLE IF NOT EXISTS CertificateVerification (
 );
 `;
 
-export function persistDb() {
-  if (!dbInstance) return;
+function normalizeParams(params = []) {
+  return params.map((value) => (value === undefined ? null : value));
+}
+
+function getSqliteRaw(db) {
+  return db?.dialect === 'sqlite' ? db.raw : db;
+}
+
+function writeSqliteFile(rawDb) {
   fs.mkdirSync(dataDir, { recursive: true });
-  const data = dbInstance.export();
+  const data = rawDb.export();
   fs.writeFileSync(dbPath, Buffer.from(data));
 }
 
-export async function getCertDb() {
-  if (dbInstance) return dbInstance;
+async function createSqliteDb() {
   const SQL = await initSqlJs();
   fs.mkdirSync(dataDir, { recursive: true });
-  if (fs.existsSync(dbPath)) {
-    const fileBuf = fs.readFileSync(dbPath);
-    dbInstance = new SQL.Database(fileBuf);
-  } else {
-    dbInstance = new SQL.Database();
-  }
-  dbInstance.exec(SCHEMA_SQL);
+  const rawDb = fs.existsSync(dbPath)
+    ? new SQL.Database(fs.readFileSync(dbPath))
+    : new SQL.Database();
+
+  rawDb.exec(SCHEMA_SQL);
 
   // Sync ExamQuestions bank idempotently
-  const stmt = dbInstance.prepare(`
+  const stmt = rawDb.prepare(`
     INSERT OR REPLACE INTO ExamQuestions (
       id, topic, question_type, marks, prompt, sql_snippet, table_preview,
       options_json, correct_option_index, expected_sql, order_sensitive, explanation
@@ -166,13 +178,39 @@ export async function getCertDb() {
     ]);
   }
   stmt.free();
-  persistDb();
-  return dbInstance;
+
+  writeSqliteFile(rawDb);
+  return { dialect: 'sqlite', raw: rawDb };
 }
 
-export function queryAll(db, sql, params = []) {
-  const stmt = db.prepare(sql);
-  stmt.bind(params);
+export async function persistDb() {
+  if (!dbHandle || dbHandle.dialect === 'postgres') return;
+  writeSqliteFile(dbHandle.raw);
+}
+
+export async function getCertDb() {
+  if (dbHandle) return dbHandle;
+  if (!initPromise) {
+    const postgresUrl = getPostgresConnectionString();
+    initPromise = (postgresUrl ? createPostgresDb(postgresUrl) : createSqliteDb())
+      .then((handle) => {
+        dbHandle = handle;
+        return handle;
+      })
+      .catch((err) => {
+        initPromise = null;
+        throw err;
+      });
+  }
+  return initPromise;
+}
+
+export async function queryAll(db, sql, params = []) {
+  if (db?.dialect === 'postgres') {
+    return pgQueryAll(db.pool, sql, params);
+  }
+  const stmt = getSqliteRaw(db).prepare(sql);
+  stmt.bind(normalizeParams(params));
   const rows = [];
   while (stmt.step()) {
     rows.push(stmt.getAsObject());
@@ -181,13 +219,17 @@ export function queryAll(db, sql, params = []) {
   return rows;
 }
 
-export function queryOne(db, sql, params = []) {
-  const rows = queryAll(db, sql, params);
+export async function queryOne(db, sql, params = []) {
+  const rows = await queryAll(db, sql, params);
   return rows[0] ?? null;
 }
 
-export function runSql(db, sql, params = []) {
-  const stmt = db.prepare(sql);
-  stmt.run(params);
+export async function runSql(db, sql, params = []) {
+  if (db?.dialect === 'postgres') {
+    await pgRunSql(db.pool, sql, params);
+    return;
+  }
+  const stmt = getSqliteRaw(db).prepare(sql);
+  stmt.run(normalizeParams(params));
   stmt.free();
 }

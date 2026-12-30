@@ -1,8 +1,14 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "functions": {
+    "api/index.mjs": {
+      "includeFiles": "node_modules/sql.js/dist/sql-wasm.wasm"
+    }
+  },
   "rewrites": [
-    { "source": "/((?!assets/|favicon.svg|sql-wasm.wasm).*)", "destination": "/index.html" }
+    { "source": "/api/(.*)", "destination": "/api/index.mjs" },
+    { "source": "/((?!api/|assets/|favicon.svg|sql-wasm.wasm).*)", "destination": "/index.html" }
   ],
   "headers": [
     {

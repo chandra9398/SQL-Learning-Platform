@@ -1,6 +1,8 @@
 # Structured Queries — SQL Learning Platform
 
-An original, interactive visual SQL learning studio inspired by the editorial-engineering experience of Well-Structured Queries — rebuilt with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS**, **Framer Motion**, **Zustand**, **React Flow**, **i18next** (6 languages with first-class Telugu), and an **Express 5 + SQLite (`sql.js`)** certification backend.
+An original, interactive visual SQL learning studio inspired by the editorial-engineering experience of Well-Structured Queries — rebuilt with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS**, **Framer Motion**, **Zustand**, **React Flow**, **i18next** (6 languages with first-class Telugu), and an **Express 5 + dual-mode PostgreSQL / SQLite (`sql.js`)** certification backend.
+
+**Live App:** [sql-learning-platform-lac.vercel.app](https://sql-learning-platform-lac.vercel.app) · **Source:** [github.com/chandra9398/SQL-Learning-Platform](https://github.com/chandra9398/SQL-Learning-Platform)
 
 ![Learning Studio](docs/screenshots/learning-studio.png)
 
@@ -35,7 +37,7 @@ Hover any row in the database table, query result slab, app preview, or right-ha
 - **Isolated SQL Lab (`/practice`)**: Syntax-highlighted SQL editor, `Ctrl+Enter` execution, presets, live `EXPLAIN QUERY PLAN`, schema sidebar, query history, and one-click Reset DB.
 - **10 Graded SQL Challenges (`/challenges`)**: Live verification against canonical expected outputs in clean SQLite clones, hints, solution reveal, and persisted completion badges.
 - **Cheatsheets (`/cheatsheets`)** & **Progress Tracker (`/progress`)**: Filterable one-page syntax references with clipboard copy and persistent local-storage progress tracking.
-- **Polish & Accessibility**: Warm light & dark themes, Inter Variable & JetBrains Mono Variable fonts, slide-over or pinnable course sidebar, global search palette (`Ctrl+K` or `/`), interface localization (`EN`, `ES`, `FR`, `DE`, `HI`, `JA`), settings popover (density, execution-order bar, auto-fit camera, reduced motion, reset progress), responsive mobile layout, and keyboard shortcuts (`ArrowLeft`/`ArrowRight`, `P` autoplay, `R` replay, `F` reset view).
+- **Polish & Accessibility**: Warm light & dark themes, Inter Variable & JetBrains Mono Variable fonts, slide-over or pinnable course sidebar, global search palette (`Ctrl+K` or `/`), interface localization (`EN`, `TE`, `HI`, `TA`, `KN`, `ML`), settings popover (density, execution-order bar, auto-fit camera, reduced motion, reset progress), responsive mobile layout, and keyboard shortcuts (`ArrowLeft`/`ArrowRight`, `P` autoplay, `R` replay, `F` reset view).
 
 ---
 
@@ -83,11 +85,11 @@ npm run verify:i18n
 - **Framework & Font Bundling:** Powered by `i18next` + `react-i18next` with locally self-hosted Unicode Indic webfonts (`@fontsource/noto-sans-telugu`, `@fontsource/noto-sans-devanagari`, `@fontsource/noto-sans-tamil`, `@fontsource/noto-sans-kannada`, `@fontsource/noto-sans-malayalam`) so complex-script ligatures render offline and export cleanly into PNG/PDF certificates with zero CORS issues.
 - **Supported Languages (`src/locales/{en,te,hi,ta,kn,ml}/{common,lessons,exams,certificates}.json`):**
   1. English (`en`, default)
-  2. Telugu (`te` — **తెలుగు**, full coverage across UI, all 9 chapters, all 27 lessons, all 108 guided steps, all 50 exam questions/options/explanations, results, and certificates)
-  3. Hindi (`hi` — **हिन्दी**)
-  4. Tamil (`ta` — **தமிழ்**)
-  5. Kannada (`kn` — **ಕನ್ನಡ**)
-  6. Malayalam (`ml` — **മലയാളം**)
+  2. Telugu (`te` — **తెలుగు**): **100% complete** across UI, all 9 chapters, all 27 lessons, all 108 guided steps, all 50 exam questions/options/explanations, results, and certificates.
+  3. Hindi (`hi` — **हिन्दी**): full UI, chapter names, lesson titles, and certificate labels (English fallback on step prose and exam question bodies).
+  4. Tamil (`ta` — **தமிழ்**): full UI, chapter names, lesson titles, and certificate labels (English fallback on step prose and exam question bodies).
+  5. Kannada (`kn` — **ಕನ್ನಡ**): full UI, chapter names, lesson titles, and certificate labels (English fallback on step prose and exam question bodies).
+  6. Malayalam (`ml` — **മലയാളം**): full UI, chapter names, lesson titles, and certificate labels (English fallback on step prose and exam question bodies).
 - **SQL Preserved Verbatim:** SQL keywords, queries, table names, and column names always stay unchanged in English across all languages.
 - **Multilingual & Bilingual Certificates:** Choose any of the 6 languages OR **English + తెలుగు (Bilingual)** on the certificate view — keeping the exact same Certificate ID, Verification Code, and QR verification URL while exporting crisp PDF and PNG files.
 
@@ -95,7 +97,8 @@ npm run verify:i18n
 
 ## Phase 13 — SQL Final Examination & Certification System
 
-- **Backend API (`server/index.mjs`) + SQLite Persistence (`server/db.mjs` → `server/data/certification.sqlite`)**:
+- **Backend API (`server/index.mjs` + `api/index.mjs`) + Dual-Mode Persistence (`server/db.mjs`)**:
+  - Uses **PostgreSQL** (`pg`) automatically when `DATABASE_URL_POOLED`, `DATABASE_URL`, or `POSTGRES_URL` is configured (ideal for Vercel serverless + free Neon / Prisma Postgres), and falls back to **SQLite (`sql.js`)** at `SQLITE_DB_PATH` (default `server/data/certification.sqlite`) for local development or persistent-disk hosting.
   - Models: `Users`, `CandidateProfiles`, `ExamQuestions`, `ExamAttempts`, `ExamAnswers`, `Certificates`, `CertificateVerification`.
   - **50-Question Bank (`server/questionBank.mjs`)**: 42 MCQs (`2 marks` each) + 8 Practical SQL coding questions (`6 marks` each). Each attempt draws a fresh randomized set of **35 MCQs + 5 Practicals = 40 questions / 100 marks** (`60 minutes`, `75%` pass threshold, no negative marking) with randomized option order and zero answer leaks.
   - **Isolated Server-Side SQL Grading (`server/sqlGrader.mjs`)**: Blocks DDL/writes/`PRAGMA`/multi-statement/hardcoded-literal cheating and executes practical submissions inside ephemeral SQLite clones against both Dataset A (visible) and hidden Dataset B.
@@ -146,25 +149,29 @@ src/
 
 ## Deployment
 
-> **Live Website URL:** *Add your deployed Vercel URL here once deployed (e.g., `https://sql-learning-platform.vercel.app`).*
+- **Live Frontend URL:** https://sql-learning-platform-lac.vercel.app
+- **GitHub Repository:** https://github.com/chandra9398/SQL-Learning-Platform
+- **API Reference:** [`API.md`](API.md)
 
 ### Environment Variables
-Copy `.env.example` to `.env` for local overrides (never commit `.env`):
-- **Frontend (Vercel):** `VITE_API_BASE_URL` → your deployed Render backend URL (no trailing slash).
-- **Backend (Render):** `NODE_ENV=production`, `HOST=0.0.0.0`, `ALLOWED_ORIGINS`, `SQLITE_DB_PATH=/var/data/certification.sqlite`.
+Copy [`.env.example`](.env.example) to `.env` for local overrides (never commit real secrets):
+- **Free-tier Vercel + Postgres mode (recommended, `$0/mo`):** `DATABASE_URL`, `DATABASE_URL_POOLED`, or `POSTGRES_URL` (precedence: `DATABASE_URL_POOLED` → `DATABASE_URL` → `POSTGRES_URL`). When all three are unset, the backend automatically falls back to local SQLite.
+- **Local / Render SQLite mode:** `PORT`, `HOST`, `SQLITE_DB_PATH`, `ALLOWED_ORIGINS`, and (only when hosting the API separately) `VITE_API_BASE_URL`.
 
-### 1. Backend API (Render — Persistent SQLite)
-A ready-to-use Blueprint is included in [`render.yaml`](render.yaml):
-1. Connect your `SQL-Learning-Platform` GitHub repo on [Render](https://render.com).
-2. Deploy via **Blueprint** (creates `sql-learning-platform-api` with a **1 GB persistent disk** at `/var/data`, health check `/api/health`, and `node server/index.mjs`).
-3. Set `ALLOWED_ORIGINS` to your deployed Vercel frontend URL.
-4. Full API contract: [`API.md`](API.md).
+### Option 1 — Vercel + Free Postgres (Recommended, `$0/mo`)
+[`vercel.json`](vercel.json) routes `/api/*` to the Express 5 serverless handler (`api/index.mjs`), serves the SPA fallback for frontend routes, sets security headers, and configures `/sql-wasm.wasm` MIME/caching headers:
+1. Import `https://github.com/chandra9398/SQL-Learning-Platform` on [Vercel](https://vercel.com).
+2. Provision a free PostgreSQL database (e.g., **Neon** or **Prisma Postgres**) and set `DATABASE_URL` (and optionally `DATABASE_URL_POOLED` / `POSTGRES_URL`) in Vercel Project Settings → Environment Variables.
+3. Leave `VITE_API_BASE_URL` empty so the frontend calls same-origin `/api/*` routes.
+4. Optionally set `ALLOWED_ORIGINS` (same-origin requests and `*.vercel.app` origins are already allowed).
+5. Deploy — pushes to `main` trigger CI (`.github/workflows/ci.yml`) and Vercel deployment.
 
-### 2. Frontend (Vercel — SPA + WASM)
-[`vercel.json`](vercel.json) configures build command (`npm run build`), output directory (`dist`), SPA route rewrites, security headers, and `/sql-wasm.wasm` MIME/caching headers:
-1. Import `SQL-Learning-Platform` on [Vercel](https://vercel.com).
-2. Add environment variable `VITE_API_BASE_URL` pointing to your Render backend URL.
-3. Deploy — every push to `main` triggers automatic CI (`.github/workflows/ci.yml`) and automatic Vercel + Render deployment.
+### Option 2 — Optional Render Blueprint (Paid Starter + Persistent SQLite Disk)
+A valid Blueprint is kept in [`render.yaml`](render.yaml) as an optional alternative if you prefer running a standalone Node.js server backed by SQLite on a persistent disk:
+1. Connect `https://github.com/chandra9398/SQL-Learning-Platform` on [Render](https://render.com) via **Blueprint**.
+2. Note: Render requires a payment method on file because `plan: starter` and the 1 GB persistent `disk` (`/var/data`) are paid resources (Render's free tier does not support persistent disks).
+3. When prompted during initial Blueprint creation, set `ALLOWED_ORIGINS` to `https://sql-learning-platform-lac.vercel.app`.
+4. Set `VITE_API_BASE_URL` on Vercel to your Render service URL (no trailing slash).
 
 ---
 
