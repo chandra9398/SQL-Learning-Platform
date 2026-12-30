@@ -1,0 +1,171 @@
+{
+  "brandFirst": "Structured",
+  "brandAccent": "Queries",
+  "tagline": "SQL ను దశలవారీగా నేర్చుకోండి",
+  "nav": {
+    "learn": "నేర్చుకోండి",
+    "tables": "పట్టికలు",
+    "practice": "అభ్యాసం",
+    "cheatsheets": "చీట్‌షీట్లు",
+    "challenges": "సవాళ్లు",
+    "progress": "పురోగతి",
+    "certification": "SQL సర్టిఫికేషన్"
+  },
+  "header": {
+    "searchShort": "పాఠాలు వెతకండి…",
+    "searchPlaceholder": "పాఠాలు, దశలు, పట్టికలు వెతకండి…",
+    "settings": "సెట్టింగ్‌లు",
+    "language": "భాష",
+    "theme": "థీమ్",
+    "selectLanguage": "భాషను ఎంచుకోండి",
+    "sqlUnchangedNote": "SQL సింటాక్స్, Table పేర్లు మరియు Column పేర్లు ఎల్లప్పుడూ English లోనే ఉంటాయి."
+  },
+  "drawer": {
+    "curriculum": "SQL పాఠ్య ప్రణాళిక",
+    "chaptersLessons": "{{chapters}} అధ్యాయాలు · {{lessons}} పాఠాలు",
+    "filterLessons": "పాఠాలను వడపోయండి…",
+    "schemaExplorer": "స్కీమా & డేటాబేస్ పట్టికలు",
+    "ready": "సిద్ధం",
+    "pinSidebar": "సైడ్‌బార్‌ను పిన్ చేయండి",
+    "unpinSidebar": "సైడ్‌బార్‌ను అన్‌పిన్ చేయండి",
+    "close": "కోర్సు మెనూ మూసివేయండి"
+  },
+  "canvas": {
+    "zoneDatabase": "డేటాబేస్",
+    "zoneResult": "క్వెరీ ఫలితం",
+    "zoneApp": "యాప్",
+    "hintPanZoom": "డ్రాగ్ చేసి కదపండి · స్క్రోల్ చేసి జూమ్ చేయండి · వరుసను ట్రేస్ చేయడానికి హోవర్ చేయండి",
+    "autoplay": "ఆటోప్లే",
+    "pause": "ఆపండి",
+    "replay": "దశను మళ్లీ చూడండి",
+    "resetView": "వీక్షణను రీసెట్ చేయండి",
+    "zoomIn": "జూమ్ ఇన్",
+    "zoomOut": "జూమ్ అవుట్",
+    "row": "వరుస",
+    "rows": "వరుసలు",
+    "empty": "ఖాళీ",
+    "waitingQuery": "SELECT క్వెరీ కోసం వేచి ఉంది…",
+    "zeroRows": "0 సరిపోలిన వరుసలు వచ్చాయి."
+  },
+  "stepCard": {
+    "stepOf": "దశ {{current}} / {{total}}",
+    "back": "వెనుకకు",
+    "next": "తదుపరి",
+    "nextLesson": "తదుపరి పాఠం",
+    "replay": "మళ్లీ చూడండి",
+    "resultSet": "ఫలిత పట్టిక",
+    "noQuery": "క్వెరీ లేదు",
+    "runsAs": "అమలయ్యే క్రమం",
+    "openInSqlLab": "SQL ల్యాబ్‌లో తెరవండి",
+    "noQueryStep": "ఈ దశలో ఎలాంటి క్వెరీ అమలు చేయలేదు.",
+    "zeroRowsClean": "క్వెరీ సరిగ్గా అమలైంది, 0 వరుసలు వచ్చాయి.",
+    "tags": {
+      "concept": "భావన",
+      "query": "క్వెరీ",
+      "result": "ఫలితం",
+      "warn": "జాగ్రత్త",
+      "pattern": "నమూనా",
+      "change": "మార్పు"
+    }
+  },
+  "settings": {
+    "title": "సెట్టింగ్‌లు",
+    "textDensity": "టెక్స్ట్ సాంద్రత",
+    "comfortable": "సౌకర్యవంతంగా",
+    "compact": "కుదించిన",
+    "pinSidebar": "కోర్సు సైడ్‌బార్‌ను పిన్ చేయండి",
+    "showExecutionOrder": "క్వెరీ అమలు క్రమం పట్టీ చూపండి",
+    "autoFitCanvas": "దశ మారినప్పుడు కాన్వాస్ ఫిట్ చేయండి",
+    "reduceMotion": "యానిమేషన్‌లను తగ్గించండి",
+    "engineNote": "SQL ఇంజిన్: SQLite (WASM) — బ్రౌజర్‌లో సురక్షితంగా నడుస్తుంది.",
+    "resetProgress": "సేవ్ చేసిన పురోగతిని రీసెట్ చేయండి",
+    "cancel": "రద్దు చేయండి",
+    "confirmReset": "రీసెట్ నిర్ధారించండి",
+    "progressCleared": "అభ్యాస పురోగతి తొలగించబడింది."
+  },
+  "tables": {
+    "title": "డేటాబేస్ పట్టికలు & సంబంధాలు",
+    "subtitle": "Columns, Primary Keys, Foreign Keys మరియు నమూనా రికార్డులను పరిశీలించండి. సంబంధిత రికార్డులను చూడటానికి ఏదైనా వరుసను క్లిక్ చేయండి.",
+    "databaseLabel": "డేటాబేస్",
+    "animatedLesson": "యానిమేటెడ్ పట్టికల పాఠం",
+    "queryTable": "{{table}} పై క్వెరీ చేయండి",
+    "schemaGraph": "ఇంటరాక్టివ్ స్కీమా గ్రాఫ్ (డ్రాగ్, జూమ్ & క్లిక్ చేయండి)",
+    "primaryKey": "Primary Key",
+    "foreignKey": "Foreign Key",
+    "sampleRecords": "నమూనా రికార్డులు (Column లేదా వరుసను క్లిక్ చేయండి)",
+    "clickRowHint": "సంబంధిత పట్టికలలోని రికార్డులను చూడటానికి ఏదైనా వరుసపై క్లిక్ చేయండి.",
+    "focusedRow": "వరుస id = {{id}} ఎంచుకోబడింది. సంబంధిత Foreign Key రికార్డులు క్రింద ఉన్నాయి.",
+    "relatedRecords": "సంబంధిత రికార్డులు",
+    "noLinkedRows": "సంబంధిత రికార్డులు కనుగొనబడలేదు."
+  },
+  "practice": {
+    "title": "సురక్షిత SQL ల్యాబ్",
+    "subtitle": "మీ బ్రౌజర్‌లోనే నిజమైన SQLite 3 (WebAssembly) నడుస్తుంది. అమలు చేయడానికి Ctrl+Enter నొక్కండి.",
+    "schemaHeading": "SQLite డేటాబేస్ స్కీమా",
+    "executeQuery": "క్వెరీని అమలు చేయండి",
+    "resetDb": "DB రీసెట్ చేయండి",
+    "resetSuccess": "డేటాబేస్ ప్రారంభ ecommerce డేటాకు రీసెట్ చేయబడింది.",
+    "queryOutput": "క్వెరీ ఫలితం",
+    "showPlan": "ప్లాన్ చూపండి",
+    "recentQueries": "ఇటీవలి క్వెరీలు",
+    "jumpToEditor": "ఎడిటర్ వద్దకు వెళ్లండి",
+    "emptyHint": "ఫలితాలను చూడటానికి క్వెరీని అమలు చేయండి."
+  },
+  "challenges": {
+    "title": "SQL సవాళ్లు",
+    "runCheck": "అమలు చేసి తనిఖీ చేయండి",
+    "showHint": "సూచన చూపండి",
+    "hideHint": "సూచన దాచండి",
+    "revealSolution": "సమాధానం చూపండి",
+    "solved": "పరిష్కరించారు",
+    "hintLabel": "సూచన:",
+    "yourOutput": "మీ ఫలితం",
+    "solvedToast": "పరిష్కరించబడింది: {{title}}!",
+    "editorJump": "ఎడిటర్"
+  },
+  "cheatsheets": {
+    "title": "SQL చీట్‌షీట్లు",
+    "subtitle": "మొత్తం 9 అధ్యాయాలకు సులభమైన ఒక-పేజీ SQL రిఫరెన్స్.",
+    "filterPlaceholder": "క్లాజ్‌లు లేదా సింటాక్స్ వెతకండి…",
+    "copiedToast": "SQL స్నిప్పెట్ కాపీ చేయబడింది."
+  },
+  "progress": {
+    "title": "మీ అభ్యాస పురోగతి",
+    "subtitle": "మీ పురోగతి మీ బ్రౌజర్‌లో స్వయంచాలకంగా సేవ్ అవుతుంది.",
+    "courseCompletion": "కోర్సు పూర్తి శాతం",
+    "stepsVisited": "చూసిన దశలు",
+    "challengesSolved": "పరిష్కరించిన సవాళ్లు",
+    "lessonsOf": "{{done}} / {{total}} పాఠాలు",
+    "stepsOf": "మొత్తం {{total}} దశలలో",
+    "challengesOf": "మొత్తం {{total}} సవాళ్లలో",
+    "chapterBreakdown": "అధ్యాయాల వారీగా పురోగతి",
+    "resetAll": "పురోగతి రీసెట్ చేయండి",
+    "resetToast": "పురోగతి రీసెట్ చేయబడింది.",
+    "certificationBtn": "SQL సర్టిఫికేషన్"
+  },
+  "search": {
+    "resumeRecent": "చివరిగా చూసిన పాఠం:",
+    "stepLabel": "దశ {{step}}",
+    "lessonsCount": "పాఠాలు ({{count}})",
+    "stepsCount": "{{count}} దశలు",
+    "matchingSteps": "సరిపోలిన దశలు",
+    "databaseTables": "డేటాబేస్ పట్టికలు",
+    "noMatches": "“{{query}}” కు ఫలితాలు లేవు. “join”, “window”, “null” లేదా “orders” అని వెతకండి."
+  },
+  "notFound": {
+    "code": "HTTP 404 · రికార్డులు కనుగొనబడలేదు",
+    "title": "పేజీ కనుగొనబడలేదు",
+    "body": "మీరు వెతుకుతున్న పేజీ ఏ పాఠానికి లేదా పట్టికకు సరిపోలలేదు.",
+    "backLearn": "నేర్చుకోవడానికి తిరిగి వెళ్లండి",
+    "inspectTables": "పట్టికలను చూడండి"
+  },
+  "common": {
+    "loading": "లోడ్ అవుతోంది…",
+    "error": "లోపం",
+    "dismiss": "నోటిఫికేషన్ మూసివేయండి",
+    "rows": "వరుసలు",
+    "row": "వరుస",
+    "ms": "ms",
+    "allChangesSaved": "అన్ని మార్పులు సేవ్ అయ్యాయి"
+  }
+}

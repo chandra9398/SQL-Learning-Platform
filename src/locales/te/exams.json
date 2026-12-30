@@ -1,0 +1,509 @@
+{
+  "dashboard": {
+    "unlockedBadge": "అన్‌లాక్ అయింది & అర్హులు",
+    "lockedBadge": "లాక్ చేయబడింది — అన్ని పాఠాలు పూర్తి చేయండి",
+    "independentBadge": "స్వతంత్ర ధృవీకరణ పత్రం",
+    "subtitle": "Schema design, JOINs, Aggregation, Subqueries, CTEs, Window Functions, Query Optimization మరియు లైవ్ SQLite కోడింగ్ నైపుణ్యాన్ని నిరూపించుకోండి.",
+    "startExam": "పరీక్ష ప్రారంభించండి",
+    "resumeExam": "నడుస్తున్న పరీక్ష కొనసాగించండి",
+    "history": "చరిత్ర ({{count}})",
+    "certificate": "సర్టిఫికేట్",
+    "completionLabel": "కోర్సు పూర్తి శాతం",
+    "lessonsProgress": "{{done}} / {{total}} పాఠాలు",
+    "durationLabel": "పరీక్ష సమయం",
+    "durationValue": "{{min}} నిమి",
+    "durationSub": "00:00 వద్ద ఆటో-సబ్మిట్ అవుతుంది",
+    "totalQuestionsLabel": "మొత్తం ప్రశ్నలు",
+    "totalQuestionsSub": "{{mcq}} MCQలు + {{practical}} ప్రాక్టికల్ SQL",
+    "passingLabel": "ఉత్తీర్ణత శాతం",
+    "passingSub": "{{max}} గరిష్ట మార్కులు · నెగటివ్ మార్కింగ్ లేదు",
+    "topicsHeading": "కవర్ చేయబడిన అంశాలు",
+    "remainingHeading": "అన్‌లాక్ చేయడానికి మిగిలిన పాఠాలు ({{count}} మిగిలాయి)",
+    "donePct": "{{pct}}% పూర్తి",
+    "disclaimerTitle": "స్వతంత్ర విద్యా ధృవీకరణ పత్రం:",
+    "disclaimerBody": "{{title}} ను {{issuer}} మా ఇంటరాక్టివ్ SQL పాఠ్య ప్రణాళిక మరియు సర్వర్-గ్రేడెడ్ పరీక్షను పూర్తి చేసినందుకు జారీ చేస్తుంది. ఇది ప్రభుత్వ లేదా విశ్వవిద్యాలయ గుర్తింపును క్లెయిమ్ చేయదు.",
+    "apiError": "సర్టిఫికేషన్ API అందుబాటులో లేదు:"
+  },
+  "form": {
+    "backDashboard": "సర్టిఫికేషన్ డ్యాష్‌బోర్డ్‌కు తిరిగి వెళ్లండి",
+    "step1Tag": "దశ 1 / 2 · అభ్యర్థి వివరాలు",
+    "step2Tag": "దశ 2 / 2 · సమీక్షించి నిర్ధారించండి",
+    "title1": "అభ్యర్థి సమాచారం",
+    "title2": "మీ పరీక్ష వివరాలను నిర్ధారించండి",
+    "sub1": "మీ ఇమెయిల్ మరియు ఫోన్ నంబర్ సురక్షితంగా సేవ్ చేయబడతాయి మరియు పబ్లిక్ ధృవీకరణ పేజీలో ఎప్పుడూ చూపబడవు.",
+    "sub2": "క్రింది ప్రతి వివరాలను సరిచూసుకోండి. 75% లేదా అంతకంటే ఎక్కువ మార్కులు వస్తే సర్టిఫికేట్‌పై ఇదే పేరు ముద్రించబడుతుంది.",
+    "lockedWarn": "తుది పరీక్షకు నమోదు చేసుకునే ముందు అన్ని తప్పనిసరి SQL పాఠాలను పూర్తి చేయాలి.",
+    "fullName": "పూర్తి పేరు *",
+    "email": "ఇమెయిల్ చిరునామా *",
+    "phone": "ఫోన్ నంబర్ (ఐచ్ఛికం)",
+    "country": "దేశం *",
+    "organization": "సంస్థ / కళాశాల (ఐచ్ఛికం)",
+    "examDate": "పరీక్ష తేదీ (స్వయంచాలకం)",
+    "displayName": "సర్టిఫికేట్‌పై కనిపించే పేరు *",
+    "preferredLanguage": "పరీక్ష & సర్టిఫికేట్ భాష *",
+    "reviewBtn": "సమాచారాన్ని సమీక్షించండి",
+    "editBtn": "వివరాలు సవరించండి",
+    "confirmStartBtn": "నిర్ధారించి పరీక్ష ప్రారంభించండి",
+    "starting": "పరీక్ష తయారవుతోంది…",
+    "timerNotice": "ప్రారంభించిన వెంటనే టైమర్ మొదలవుతుంది. ప్రతి మార్పు సర్వర్‌లో ఆటో-సేవ్ అవుతుంది.",
+    "startedToast": "పరీక్ష ప్రారంభమైంది — శుభాకాంక్షలు!",
+    "durationPass": "60 నిమిషాలు · 75% (75/100)"
+  },
+  "exam": {
+    "candidatePrefix": "అభ్యర్థి:",
+    "completed": "పూర్తయింది",
+    "navigator": "ప్రశ్నల నావిగేటర్",
+    "answered": "సమాధానం ఇచ్చినవి ({{count}})",
+    "unanswered": "సమాధానం ఇవ్వనివి ({{count}})",
+    "flagged": "గుర్తించినవి ({{count}})",
+    "current": "ప్రస్తుత ప్రశ్న",
+    "saving": "సేవ్ చేస్తోంది…",
+    "saved": "అన్ని మార్పులు సేవ్ అయ్యాయి",
+    "autoSave": "ఆటో-సేవ్ సక్రియం",
+    "marks": "మార్కులు",
+    "mark": "మార్క్",
+    "practicalTag": "ప్రాక్టికల్ SQL",
+    "tablePreview": "పట్టిక ప్రివ్యూ ({{table}})",
+    "practicalHint": "ecommerce డేటాబేస్‌పై ఒకే SELECT లేదా WITH క్వెరీ రాయండి. సర్వర్ మీ క్వెరీని రెండు డేటాసెట్లపై (దృశ్య మరియు రహస్య) పరీక్షిస్తుంది.",
+    "runPreview": "క్వెరీ ప్రివ్యూ అమలు చేయండి",
+    "previewOutput": "ప్రివ్యూ ఫలితం (Dataset A)",
+    "previous": "మునుపటి",
+    "next": "తదుపరి",
+    "markReview": "సమీక్ష కోసం గుర్తించండి",
+    "flaggedBtn": "గుర్తించబడింది",
+    "submitExam": "పరీక్ష సమర్పించండి",
+    "submitModalTitle": "పరీక్షను సమర్పించాలా?",
+    "submitModalBody": "సమర్పించిన తర్వాత సమాధానాలను మార్చలేరు. సర్వర్ వెంటనే మొత్తం {{count}} ప్రశ్నలను మూల్యాంకనం చేస్తుంది.",
+    "keepWorking": "కొనసాగించండి",
+    "confirmSubmit": "సమర్పణ నిర్ధారించండి",
+    "grading": "మూల్యాంకనం చేస్తోంది…",
+    "autoSubmittedToast": "సమయం ముగిసింది — పరీక్ష స్వయంచాలకంగా సమర్పించబడింది.",
+    "submittedToast": "పరీక్ష సమర్పించబడి, మూల్యాంకనం పూర్తయింది!"
+  },
+  "results": {
+    "loading": "పరీక్ష ఫలితాలు లెక్కిస్తోంది…",
+    "heading": "మీ పరీక్ష ఫలితం",
+    "passBanner": "ఉత్తీర్ణులయ్యారు · సర్టిఫికేట్ జారీ చేయబడింది",
+    "failBanner": "ఉత్తీర్ణత స్కోరు కంటే తక్కువ (75% అవసరం)",
+    "marksOf": "{{score}} / {{max}} మార్కులు",
+    "candidateMeta": "అభ్యర్థి: {{name}} · తీసుకున్న సమయం: {{time}}",
+    "viewCert": "సర్టిఫికేట్ చూడండి & డౌన్‌లోడ్ చేయండి",
+    "retake": "మళ్లీ పరీక్ష రాయండి",
+    "history": "పరీక్ష చరిత్ర",
+    "totalQuestions": "మొత్తం ప్రశ్నలు",
+    "correct": "సరైనవి",
+    "incorrect": "తప్పు",
+    "unanswered": "వదిలివేసినవి",
+    "timeConsumed": "సమయం",
+    "status": "స్థితి",
+    "pass": "ఉత్తీర్ణత",
+    "fail": "అనుత్తీర్ణత",
+    "topicReport": "అంశాల వారీగా పనితీరు నివేదిక",
+    "improveLabel": "మెరుగుపరచుకోవాల్సిన అంశాలు:",
+    "improveBody": "తదుపరి ప్రయత్నానికి ముందు {{topics}} అంశాలను మళ్లీ చదివి SQL ల్యాబ్‌లో సాధన చేయండి.",
+    "practicalBreakdown": "ప్రాక్టికల్ SQL & ప్రశ్నల వివరణ",
+    "datasetA": "Dataset A:",
+    "datasetB": "రహస్య Dataset B:",
+    "explanation": "వివరణ:"
+  },
+  "history": {
+    "title": "పరీక్ష చరిత్ర",
+    "subtitle": "మీ మునుపటి ప్రయత్నాలు, స్కోర్లు, ఫలితాల నివేదికలు మరియు సర్టిఫికేట్లను ఇక్కడ చూడండి.",
+    "newRetake": "కొత్త / మళ్లీ పరీక్ష",
+    "empty": "ఇంకా ఎలాంటి పరీక్ష ప్రయత్నాలు లేవు. అన్ని 27 పాఠాలను పూర్తి చేసి మీ మొదటి పరీక్ష ప్రారంభించండి.",
+    "date": "తేదీ",
+    "candidate": "అభ్యర్థి",
+    "score": "స్కోరు",
+    "status": "స్థితి",
+    "actions": "చర్యలు",
+    "inProgress": "కొనసాగుతోంది",
+    "resume": "కొనసాగించండి",
+    "results": "ఫలితాలు",
+    "certificate": "సర్టిఫికేట్"
+  },
+  "topics": {
+    "SQL Fundamentals": "SQL ప్రాథమికాలు",
+    "Database Tables": "డేటాబేస్ పట్టికలు",
+    "SELECT and Filtering": "SELECT & ఫిల్టరింగ్",
+    "Joins": "Joins",
+    "Aggregation": "Aggregation",
+    "Subqueries": "Subqueries",
+    "CTEs": "CTEs",
+    "Window Functions": "Window Functions",
+    "Query Optimization": "Query Optimization"
+  },
+  "questions": {
+    "q-fund-1": {
+      "prompt": "SQL SELECT క్వెరీలోని ప్రధాన క్లాజ్‌లు అమలయ్యే తార్కిక క్రమం ఏమిటి?",
+      "options": [
+        "FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY → LIMIT",
+        "SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY → LIMIT",
+        "FROM → SELECT → WHERE → ORDER BY → GROUP BY → LIMIT",
+        "WHERE → FROM → GROUP BY → SELECT → HAVING → LIMIT"
+      ],
+      "explanation": "SQL ముందుగా పట్టికలను (FROM) చదివి, వరుసలను వడపోసి (WHERE), సమూహపరిచి (GROUP BY/HAVING), Columnలను ఎంచుకుని (SELECT), క్రమబద్ధీకరిస్తుంది (ORDER BY/LIMIT)."
+    },
+    "q-fund-2": {
+      "prompt": "సక్రియ Transaction లో కమిట్ కాని అన్ని మార్పులను రద్దు చేసే SQL కమాండ్ ఏది?",
+      "options": ["ROLLBACK", "REVERT", "UNDO", "DELETE"],
+      "explanation": "ROLLBACK కమాండ్ BEGIN TRANSACTION తర్వాత జరిగిన అన్ని మార్పులను రద్దు చేసి డేటాబేస్‌ను మునుపటి స్థితికి తెస్తుంది."
+    },
+    "q-fund-3": {
+      "prompt": "బహుళ స్టేట్‌మెంట్ల మార్పిడి పూర్తిగా జరగాలి లేదా ఏ మార్పూ జరగకూడదు అని హామీ ఇచ్చే ACID లక్షణం ఏది?",
+      "options": ["Atomicity", "Durability", "Isolation", "Normalization"],
+      "explanation": "Atomicity ఒక Transaction ను పూర్తిగా విజయవంతం లేదా పూర్తిగా రద్దు అయ్యే ఒకే యూనిట్‌గా పరిగణిస్తుంది."
+    },
+    "q-fund-4": {
+      "prompt": "ప్రొడక్షన్‌లో UPDATE products SET price = 0; నడపడం ఎందుకు ప్రమాదకరం?",
+      "options": [
+        "ఇందులో WHERE క్లాజ్ లేదు, కాబట్టి పట్టికలోని ప్రతి వరుస ధర 0 గా మారిపోతుంది",
+        "UPDATE కమాండ్ INTEGER Columnలను మార్చలేదు",
+        "SET ఎల్లప్పుడూ UPDATE కంటే ముందు రావాలి",
+        "ఇది SQL లో సింటాక్స్ లోపాన్ని ఇస్తుంది"
+      ],
+      "explanation": "WHERE క్లాజ్ లేకుండా UPDATE నడిపితే పట్టికలోని అన్ని వరుసలు మారిపోతాయి."
+    },
+    "q-fund-5": {
+      "prompt": "డేటాను ప్రశ్నించడానికి బదులుగా పట్టికల నిర్మాణాన్ని నిర్వచించే కమాండ్ల వర్గం ఏది?",
+      "options": ["DDL (CREATE, ALTER, DROP)", "DQL (SELECT)", "DML (INSERT, UPDATE, DELETE)", "TCL (COMMIT, ROLLBACK)"],
+      "explanation": "DDL (Data Definition Language) పట్టికలు మరియు Indexలను సృష్టించడానికి, మార్చడానికి లేదా తొలగించడానికి ఉపయోగపడుతుంది."
+    },
+    "q-tbl-1": {
+      "prompt": "ecommerce స్కీమాలో orders మరియు products మధ్య many-to-many సంబంధాన్ని కలిపే జంక్షన్ Table ఏది?",
+      "options": ["order_items", "customers", "employees", "products"],
+      "explanation": "order_items పట్టిక order_id మరియు product_id అనే Foreign Keys ద్వారా orders మరియు products ను కలుపుతుంది."
+    },
+    "q-tbl-2": {
+      "prompt": "PRAGMA foreign_keys = ON ఉన్నప్పుడు, customers లో లేని customer_id = 999 తో ఆర్డర్ INSERT చేస్తే ఏమవుతుంది?",
+      "options": [
+        "డేటాబేస్ FOREIGN KEY లోపంతో INSERT ను తిరస్కరిస్తుంది",
+        "SQLite స్వయంచాలకంగా customer 999 ను సృష్టిస్తుంది",
+        "customer_id ను NULL గా మార్చి సేవ్ చేస్తుంది",
+        "customer 1 స్థానంలో ఆర్డర్ భర్తీ అవుతుంది"
+      ],
+      "explanation": "Foreign Key నియమం తల్లి పట్టికలో లేని ఐడీలతో అనాథ (orphan) వరుసలను నిరోధిస్తుంది."
+    },
+    "q-tbl-3": {
+      "prompt": "First Normal Form (1NF) ప్రకారం ప్రతి సెల్‌లో ఏమి ఉండాలి?",
+      "options": [
+        "కామాతో వేరు చేసిన జాబితా కాకుండా ఒకే అటామిక్ విలువ",
+        "ప్రతి Column కు తప్పనిసరిగా B-tree Index",
+        "ఒక పట్టికలో 5 కంటే ఎక్కువ Columnలు ఉండకూడదు",
+        "Foreign Keys ఎప్పుడూ UUID TEXT గా ఉండాలి"
+      ],
+      "explanation": "1NF ప్రకారం ప్రతి సెల్‌లో ఒకే విలువ ఉండాలి, అప్పుడే క్వెరీలు మరియు Indexలు సరిగ్గా పని చేస్తాయి."
+    },
+    "q-tbl-4": {
+      "prompt": "employees పట్టికలో సంస్థ అధికారుల క్రమాన్ని (self-referencing) చూపే Column ఏది?",
+      "options": ["manager_id", "role", "name", "id"],
+      "explanation": "employees.manager_id అదే పట్టికలోని employees.id ను సూచిస్తుంది (CEO కు NULL)."
+    },
+    "q-tbl-5": {
+      "prompt": "products లో ధర ఉన్నా orders.total_amount ను విడిగా ఎందుకు సేవ్ చేస్తారు?",
+      "options": [
+        "భవిష్యత్తులో ఉత్పత్తి ధర మారినా పాత కొనుగోలు మొత్తం మారకుండా ఉండటానికి",
+        "SQL లో quantity * price గుణించడం సాధ్యం కాదు కాబట్టి",
+        "Primary Key కు total Column తప్పనిసరి కాబట్టి",
+        "Foreign Keys లేకపోతే పని చేయవు కాబట్టి"
+      ],
+      "explanation": "చారిత్రక ఆర్డర్ మొత్తాన్ని స్నాప్‌షాట్‌గా ఉంచడం సరైన denormalization పద్ధతి."
+    },
+    "q-sel-1": {
+      "prompt": "Sofia కు tier = NULL ఉన్న customers పట్టికపై ఈ క్వెరీ ఎన్ని వరుసలను ఇస్తుంది?",
+      "options": ["0 వరుసలు", "1 వరుస (Sofia)", "5 వరుసలు", "6 వరుసలు"],
+      "explanation": "NULL = NULL ఎప్పుడూ UNKNOWN అవుతుంది. Sofia ను పొందడానికి WHERE tier IS NULL వాడాలి."
+    },
+    "q-sel-2": {
+      "prompt": "ecommerce products పట్టికలో ఎన్ని విభిన్న category విలువలు ఉన్నాయి?",
+      "options": ["4 వరుసలు (Decor, Furniture, Kitchen, Lighting)", "8 వరుసలు", "3 వరుసలు", "5 వరుసలు"],
+      "explanation": "8 ఉత్పత్తులు మొత్తం 4 ప్రత్యేక వర్గాలుగా ఉన్నాయి."
+    },
+    "q-sel-3": {
+      "prompt": "$80 లోపు ఉన్న Furniture లేదా Lighting ఉత్పత్తులను కనుగొనే ఈ WHERE లో ఏ లోపం ఉంది?",
+      "options": [
+        "OR కంటే AND కు ప్రాధాన్యత ఎక్కువ కాబట్టి ఖరీదైన Furniture వరుసలు కూడా వస్తాయి",
+        "స్ట్రింగ్‌లతో OR వాడలేము",
+        "price < 80 ఎప్పుడూ ముందు రావాలి",
+        "సింగిల్ కోట్స్ చెల్లవు"
+      ],
+      "explanation": "OR షరతులను ఎప్పుడూ బ్రాకెట్లలో ఉంచండి: (category = 'Furniture' OR category = 'Lighting') AND price < 80."
+    },
+    "q-sel-4": {
+      "prompt": "tier విలువ NULL ఉన్నప్పుడు 'Unassigned' చూపడానికి సరైన SQL ఫంక్షన్ ఏది?",
+      "options": [
+        "COALESCE(tier, 'Unassigned')",
+        "IFNULL_OR(tier = 'Unassigned')",
+        "REPLACE(tier, NULL, 'Unassigned')",
+        "DEFAULT(tier, 'Unassigned')"
+      ],
+      "explanation": "COALESCE ఎడమ నుండి కుడికి మొదటి NULL కాని విలువను తిరిగి ఇస్తుంది."
+    },
+    "q-sel-5": {
+      "prompt": "ఈ క్వెరీని నడిపినప్పుడు మొదటి స్థానంలో ఏ ఉత్పత్తి వస్తుంది?",
+      "options": ["Mug (4.9)", "Desk (4.8)", "Kettle (4.7)", "Lamp (4.6)"],
+      "explanation": "Mug కు అత్యధిక రేటింగ్ 4.9 ఉంది."
+    },
+    "q-join-1": {
+      "prompt": "Sofia కు 0 ఆర్డర్లు ఉన్నప్పుడు, customers (6) మరియు orders (9) మధ్య INNER JOIN ఎన్ని వరుసలు ఇస్తుంది?",
+      "options": ["9 వరుసలు (Sofia మినహాయించబడుతుంది)", "10 వరుసలు (Sofia NULL తో)", "6 వరుసలు", "54 వరుసలు"],
+      "explanation": "INNER JOIN కేవలం సరిపోలిన జంటలను మాత్రమే ఇస్తుంది; ఆర్డర్లు లేని Sofia మినహాయించబడుతుంది."
+    },
+    "q-join-2": {
+      "prompt": "అదే పట్టికలపై LEFT JOIN నడిపితే ఎన్ని వరుసలు వస్తాయి?",
+      "options": ["10 వరుసలు (9 ఆర్డర్లు + NULL ఆర్డర్‌తో Sofia)", "9 వరుసలు", "6 వరుసలు", "15 వరుసలు"],
+      "explanation": "LEFT JOIN ఎడమ పట్టికలోని అన్ని వరుసలను కాపాడి Sofia ను NULL ఆర్డర్‌తో చూపిస్తుంది."
+    },
+    "q-join-3": {
+      "prompt": "LEFT JOIN తర్వాత WHERE o.status = 'shipped' పెడితే Sofia కు ఏమవుతుంది?",
+      "options": [
+        "NULL = 'shipped' UNKNOWN అవుతుంది కాబట్టి Sofia తొలగించబడి ఇది INNER JOIN లా మారుతుంది",
+        "Sofia అలాగే ఉంటుంది",
+        "SQLite లో సింటాక్స్ లోపం వస్తుంది",
+        "6 కస్టమర్లు NULL తో వస్తారు"
+      ],
+      "explanation": "కుడి పట్టికపై ఫిల్టర్‌ను WHERE లో కాకుండా ON క్లాజ్‌లో పెట్టాలి."
+    },
+    "q-join-4": {
+      "prompt": "order_items లో ఎప్పుడూ కనిపించని ఉత్పత్తులను కనుగొనే సరైన విధానం ఏది?",
+      "options": [
+        "LEFT JOIN order_items oi ON p.id = oi.product_id WHERE oi.id IS NULL",
+        "INNER JOIN order_items oi ON p.id = oi.product_id WHERE oi.id IS NULL",
+        "CROSS JOIN order_items oi WHERE p.id != oi.product_id",
+        "LEFT JOIN order_items oi ON p.id = oi.product_id WHERE oi.quantity = 0"
+      ],
+      "explanation": "LEFT JOIN + IS NULL అనేది సరిపోలని వరుసలను కనుగొనే anti-join నమూనా."
+    },
+    "q-join-5": {
+      "prompt": "6 వరుసల పట్టిక మరియు 8 వరుసల పట్టిక మధ్య CROSS JOIN ఎన్ని వరుసలను ఇస్తుంది?",
+      "options": ["48 వరుసలు (ప్రతి వరుస ప్రతి వరుసతో జత అవుతుంది)", "14 వరుసలు", "6 వరుసలు", "8 వరుసలు"],
+      "explanation": "CROSS JOIN కార్టీసియన్ లబ్దాన్ని (6 × 8 = 48) ఇస్తుంది."
+    },
+    "q-join-6": {
+      "prompt": "employees పట్టికను దానికి అదే (self-join) జత చేయడానికి ఏమి అవసరం?",
+      "options": [
+        "employees పట్టికకు రెండు వేర్వేరు aliasలు (ఉదా: e మరియు m) ఇవ్వడం",
+        "CREATE TABLE తో నకలు పట్టిక సృష్టించడం",
+        "JOIN బదులు UNION వాడటం",
+        "manager_id కు Primary Key ఇవ్వడం"
+      ],
+      "explanation": "రెండు aliasలు ఉద్యోగి వరుసను (e) మరియు మేనేజర్ వరుసను (m) వేరు చేస్తాయి."
+    },
+    "q-agg-1": {
+      "prompt": "Sofia కు tier = NULL ఉన్న customers పట్టికపై ఈ క్వెరీ ఫలితం ఏమిటి?",
+      "options": ["6, 5", "6, 6", "5, 5", "5, 6"],
+      "explanation": "COUNT(*) అన్ని వరుసలను (6) లెక్కిస్తుంది, COUNT(tier) NULL ను వదిలివేసి 5 ఇస్తుంది."
+    },
+    "q-agg-2": {
+      "prompt": "ఈ క్వెరీ ఎందుకు విఫలమవుతుంది?",
+      "options": [
+        "SUM() వంటి aggregate ఫంక్షన్లను WHERE లో వాడలేము; HAVING వాడాలి",
+        "GROUP BY ఎప్పుడూ WHERE కంటే ముందు రావాలి",
+        "SUM() తో DISTINCT తప్పనిసరి",
+        "customer_id ను SUM() తో వాడలేము"
+      ],
+      "explanation": "WHERE సమూహాల కంటే ముందు నడుస్తుంది కాబట్టి సమూహ ఫిల్టర్‌కు HAVING వాడాలి."
+    },
+    "q-agg-3": {
+      "prompt": "Sofia కు 0 ఆర్డర్లు చూపుతూ అందరి ఆర్డర్లను సరిగ్గా లెక్కించే క్వెరీ ఏది?",
+      "options": [
+        "SELECT c.name, COUNT(o.id) FROM customers c LEFT JOIN orders o ON c.id = o.customer_id GROUP BY c.id, c.name;",
+        "SELECT c.name, COUNT(*) FROM customers c LEFT JOIN orders o ON c.id = o.customer_id GROUP BY c.id, c.name;",
+        "SELECT c.name, COUNT(o.id) FROM customers c INNER JOIN orders o ON c.id = o.customer_id GROUP BY c.id, c.name;",
+        "SELECT c.name, SUM(o.id) FROM customers c LEFT JOIN orders o ON c.id = o.customer_id GROUP BY c.id, c.name;"
+      ],
+      "explanation": "COUNT(o.id) NULL ను లెక్కించదు కాబట్టి Sofia కు సరిగ్గా 0 ఇస్తుంది."
+    },
+    "q-agg-4": {
+      "prompt": "8 వరుసల products పట్టికపై GROUP BY category ఎన్ని సమూహాలను ఇస్తుంది?",
+      "options": ["4 సమూహాలు", "8 సమూహాలు", "1 సమూహం", "3 సమూహాలు"],
+      "explanation": "Decor, Furniture, Kitchen, Lighting అనే 4 వర్గాలకు 4 సమూహాలు వస్తాయి."
+    },
+    "q-agg-5": {
+      "prompt": "orders పట్టికలో ప్రత్యేక కొనుగోలుదారుల సంఖ్యను లెక్కించే సరైన పద్ధతి ఏది?",
+      "options": [
+        "COUNT(DISTINCT customer_id)",
+        "DISTINCT COUNT(customer_id)",
+        "SUM(DISTINCT customer_id)",
+        "COUNT(customer_id) GROUP BY id"
+      ],
+      "explanation": "COUNT(DISTINCT col) పునరావృత విలువలను వదిలి ప్రత్యేక విలువలను లెక్కిస్తుంది."
+    },
+    "q-sub-1": {
+      "prompt": "Subquery లో NULL విలువలు వచ్చే అవకాశం ఉన్నప్పుడు NOT IN కంటే NOT EXISTS ఎందుకు సురక్షితం?",
+      "options": [
+        "NOT IN జాబితాలో ఒక్క NULL ఉన్నా మొత్తం క్వెరీ 0 వరుసలను ఇస్తుంది",
+        "NOT IN కేవలం సంఖ్యలపైనే పని చేస్తుంది",
+        "NOT EXISTS WHERE ను పట్టించుకోదు",
+        "NOT IN రెండుసార్లు సార్ట్ చేస్తుంది"
+      ],
+      "explanation": "x != NULL ఎప్పుడూ UNKNOWN అవుతుంది కాబట్టి NOT IN తప్పుడు ఖాళీ ఫలితాన్ని ఇస్తుంది."
+    },
+    "q-sub-2": {
+      "prompt": "Correlated subquery ప్రత్యేకత ఏమిటి?",
+      "options": [
+        "లోపలి క్వెరీ బయటి క్వెరీలోని Column విలువను ఉపయోగిస్తుంది",
+        "అది ఎప్పుడూ UNION ALL వాడుతుంది",
+        "అది కేవలం ORDER BY లో మాత్రమే వస్తుంది",
+        "అది ఖచ్చితంగా 10 వరుసలు ఇస్తుంది"
+      ],
+      "explanation": "లోపలి క్వెరీ ప్రతి బయటి వరుసపై ఆధారపడి (ఉదా: o.customer_id = c.id) నడుస్తుంది."
+    },
+    "q-sub-3": {
+      "prompt": "WHERE price > (...) లోని స్కేలార్ subquery 1 కాకుండా 3 వరుసలను ఇస్తే ఏమవుతుంది?",
+      "options": [
+        "స్కేలార్ పోలిక ఒకే విలువను ఆశిస్తుంది కాబట్టి లోపం/తప్పు ఫలితం వస్తుంది",
+        "3 విలువల సగటును స్వయంగా తీసుకుంటుంది",
+        "price DESC గా అమరుస్తుంది",
+        "మిగిలిన 2 వరుసలను తొలగిస్తుంది"
+      ],
+      "explanation": "> లేదా = ఆపరేటర్లకు ఒకే విలువ (MAX/AVG) లేదా EXISTS/IN వాడాలి."
+    },
+    "q-sub-4": {
+      "prompt": "WHERE EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id) లో SELECT 1 ఏమి చేస్తుంది?",
+      "options": [
+        "ఒక సరిపోలిన ఆర్డర్ దొరికిన వెంటనే ఆగి ఉనికిని నిర్ధారిస్తుంది",
+        "ప్రతి ఆర్డర్‌కు 1 అనే సంఖ్యను ఇస్తుంది",
+        "మొదటి వరుసను మాత్రమే చూస్తుంది",
+        "customer_id ను 1 గా మారుస్తుంది"
+      ],
+      "explanation": "EXISTS కేవలం కనీసం ఒక్క వరుస ఉందా లేదా అని మాత్రమే తనిఖీ చేస్తుంది."
+    },
+    "q-cte-1": {
+      "prompt": "WITH తో నిర్వచించిన CTE ఎంతకాలం ఉంటుంది?",
+      "options": [
+        "దానిని నిర్వచించిన ఆ ఒకే SQL స్టేట్‌మెంట్ అమలయ్యే వరకు మాత్రమే",
+        "DROP VIEW చేసే వరకు శాశ్వతంగా",
+        "బ్రౌజర్ సెషన్ ముగిసే వరకు",
+        "సర్వర్ రీస్టార్ట్ అయ్యే వరకు"
+      ],
+      "explanation": "CTE లు ఆ ఒక్క క్వెరీకి మాత్రమే పరిమితమైన తాత్కాలిక ఫలిత నామాలు."
+    },
+    "q-cte-2": {
+      "prompt": "WITH RECURSIVE క్వెరీలో UNION ALL ఏ రెండు భాగాలను కలుపుతుంది?",
+      "options": [
+        "Anchor (ప్రారంభ) భాగం మరియు తనను తానే సూచించే recursive భాగం",
+        "INNER JOIN మరియు DROP TABLE",
+        "Primary Key మరియు Foreign Key",
+        "GROUP BY మరియు HAVING"
+      ],
+      "explanation": "Anchor ప్రారంభ వరుసలను (CEO) ఇస్తుంది, recursive భాగం పిల్ల వరుసలను వెతుకుతుంది."
+    },
+    "q-cte-3": {
+      "prompt": "మొదటి క్వెరీలో ఉండి రెండవ క్వెరీలో లేని వరుసలను ఏ సెట్ ఆపరేషన్ ఇస్తుంది?",
+      "options": ["EXCEPT", "INTERSECT", "UNION", "CROSS JOIN"],
+      "explanation": "EXCEPT మొదటి సెట్ నుండి రెండవ సెట్‌ను తీసివేస్తుంది (A − B)."
+    },
+    "q-cte-4": {
+      "prompt": "UNION మరియు UNION ALL మధ్య తేడా ఏమిటి?",
+      "options": [
+        "UNION నకలు వరుసలను తొలగిస్తుంది; UNION ALL అన్ని వరుసలను ఉంచుతుంది",
+        "UNION ALL సంఖ్యలతోనే పని చేస్తుంది",
+        "UNION కు Index అవసరం",
+        "రెండూ ఒకటే"
+      ],
+      "explanation": "నకలు తొలగింపు అవసరం లేనప్పుడు UNION ALL వేగంగా ఉంటుంది."
+    },
+    "q-win-1": {
+      "prompt": "GROUP BY మరియు OVER (PARTITION BY ...) Window function మధ్య ప్రధాన తేడా ఏమిటి?",
+      "options": [
+        "GROUP BY వరుసలను కుదిస్తుంది; Window functions ప్రతి అసలు వరుసను అలాగే ఉంచుతాయి",
+        "Window functions లో SUM/AVG పని చేయవు",
+        "GROUP BY కు subquery తప్పనిసరి",
+        "OVER() పట్టికను శాశ్వతంగా మారుస్తుంది"
+      ],
+      "explanation": "Window functions వరుసల సంఖ్య తగ్గించకుండా పక్కనే లెక్కలను జోడిస్తాయి."
+    },
+    "q-win-2": {
+      "prompt": "[100, 100, 90] విలువలకు RANK() మరియు DENSE_RANK() ఇచ్చే ర్యాంకులు ఏవి?",
+      "options": [
+        "RANK: 1, 1, 3 — DENSE_RANK: 1, 1, 2",
+        "RANK: 1, 2, 3 — DENSE_RANK: 1, 1, 3",
+        "RANK: 1, 1, 2 — DENSE_RANK: 1, 1, 3",
+        "RANK: 1, 1, 1 — DENSE_RANK: 1, 2, 3"
+      ],
+      "explanation": "RANK టై తర్వాత సంఖ్యను దాటుతుంది (1,1,3); DENSE_RANK గ్యాప్ లేకుండా ఇస్తుంది (1,1,2)."
+    },
+    "q-win-3": {
+      "prompt": "ప్రస్తుత వరుసలో మునుపటి ఆర్డర్ total_amount ను చూడటానికి ఏ ఫంక్షన్ వాడాలి?",
+      "options": ["LAG(total_amount)", "PREV(total_amount)", "LEAD(total_amount)", "FIRST_ROW(total_amount)"],
+      "explanation": "LAG() మునుపటి వరుసను చదువుతుంది; LEAD() తదుపరి వరుసను చదువుతుంది."
+    },
+    "q-win-4": {
+      "prompt": "అదే SELECT లో నేరుగా WHERE ROW_NUMBER() OVER (...) = 1 ఎందుకు రాయలేము?",
+      "options": [
+        "WHERE విండో ఫంక్షన్ల కంటే ముందే అమలవుతుంది; ముందు CTE లో ఉంచి బయట ఫిల్టర్ చేయాలి",
+        "ROW_NUMBER() ఎప్పుడూ 0 మాత్రమే అవుతుంది",
+        "విండో ఫంక్షన్లు సంఖ్యలతో పని చేయవు",
+        "GROUP BY ROW_NUMBER() వాడాలి"
+      ],
+      "explanation": "తార్కిక క్రమంలో WHERE ముందు నడుస్తుంది కాబట్టి CTE ద్వారా బయటి క్వెరీలో ఫిల్టర్ చేయాలి."
+    },
+    "q-opt-1": {
+      "prompt": "EXPLAIN QUERY PLAN లో వేగవంతమైన B-tree శోధనను ఏది సూచిస్తుంది?",
+      "options": ["SEARCH ... USING INDEX ...", "SCAN table", "FULL LOOP SORT", "CROSS FETCH ALL"],
+      "explanation": "SEARCH USING INDEX నేరుగా B-tree లో వెతుకుతుంది; SCAN మొత్తం పట్టికను చదువుతుంది."
+    },
+    "q-opt-2": {
+      "prompt": "CREATE INDEX idx_orders_status_date ON orders(status, order_date) కు leftmost-prefix నియమం ప్రకారం ఏ క్వెరీ ఉత్తమం?",
+      "options": [
+        "WHERE status = 'shipped' AND order_date >= '2026-02-01'",
+        "WHERE order_date >= '2026-02-01'",
+        "WHERE total_amount > 100",
+        "WHERE strftime('%Y', order_date) = '2026'"
+      ],
+      "explanation": "Composite Index ఎడమ నుండి కుడికి క్రమబద్ధీకరించబడి ఉంటుంది కాబట్టి status ముందు ఉండాలి."
+    },
+    "q-opt-3": {
+      "prompt": "ఎక్కువ రాతలు జరిగే పట్టికపై చాలా Indexలు జోడించడం వల్ల ప్రధాన నష్టం ఏమిటి?",
+      "options": [
+        "ప్రతి INSERT, UPDATE, DELETE సమయంలో అన్ని Indexలను అప్‌డేట్ చేయాల్సి వచ్చి రాతలు నెమ్మదిస్తాయి",
+        "Primary Key SELECT నెమ్మదిస్తుంది",
+        "Foreign Keys పని చేయడం ఆగిపోతాయి",
+        "నకలు వరుసలు చేరతాయి"
+      ],
+      "explanation": "Indexలు చదవడాన్ని వేగవంతం చేసినా రాయడానికి ఎక్కువ సమయం మరియు నిల్వ తీసుకుంటాయి."
+    },
+    "q-opt-4": {
+      "prompt": "order_date పై ఉన్న B-tree Index ను ఉపయోగించగల 'sargable' ఫిల్టర్ ఏది?",
+      "options": [
+        "WHERE order_date >= '2026-01-01' AND order_date < '2027-01-01'",
+        "WHERE strftime('%Y', order_date) = '2026'",
+        "WHERE SUBSTR(order_date, 1, 4) = '2026'",
+        "WHERE LOWER(order_date) LIKE '2026%'"
+      ],
+      "explanation": "Column ను ఫంక్షన్లతో చుట్టకుండా నేరుగా పరిధి పోలిక వాడితే Index సులభంగా ఉపయోగపడుతుంది."
+    },
+    "q-prac-1": {
+      "prompt": "రెండు కంటే ఎక్కువ ఆర్డర్లు (అన్ని statusలతో కలిపి) ఇచ్చిన కస్టమర్లను కనుగొనండి. id, name మరియు order_count ను order_count DESC, id ASC క్రమంలో చూపండి.",
+      "explanation": "customers మరియు orders ను JOIN చేసి, GROUP BY c.id, c.name వాడి, HAVING COUNT(o.id) > 2 తో ఫిల్టర్ చేయండి."
+    },
+    "q-prac-2": {
+      "prompt": "order_items లో ఎప్పుడూ కనిపించని ఉత్పత్తులను కనుగొనండి. id మరియు name ను id ASC క్రమంలో చూపండి.",
+      "explanation": "LEFT JOIN order_items oi ON p.id = oi.product_id వాడి WHERE oi.id IS NULL తో ఫిల్టర్ చేయండి."
+    },
+    "q-prac-3": {
+      "prompt": "Furniture వర్గంలో ధర కనీసం 90 ఉన్న ఉత్పత్తుల name మరియు price ను price DESC, name ASC క్రమంలో చూపండి.",
+      "explanation": "WHERE category = 'Furniture' AND price >= 90 అని ఫిల్టర్ చేసి క్రమబద్ధీకరించండి."
+    },
+    "q-prac-4": {
+      "prompt": "సగటు ఉత్పత్తి ధర కంటే ఎక్కువ ధర ఉన్న ఉత్పత్తులను కనుగొనండి. name మరియు price ను price DESC, name ASC క్రమంలో చూపండి.",
+      "explanation": "స్కేలార్ subquery (SELECT AVG(price) FROM products) తో price ను పోల్చండి."
+    },
+    "q-prac-5": {
+      "prompt": "0 ఆర్డర్లు ఉన్నవారితో సహా అందరు కస్టమర్ల name మరియు order_count ను order_count DESC, name ASC క్రమంలో చూపండి.",
+      "explanation": "LEFT JOIN వాడి COUNT(*) బదులు COUNT(o.id) ఉపయోగించండి."
+    },
+    "q-prac-6": {
+      "prompt": "ప్రతి category లో అత్యధిక ధర గల ఒక్క ఉత్పత్తి యొక్క category, name, price ను category ASC క్రమంలో చూపండి.",
+      "explanation": "CTE లో ROW_NUMBER() OVER (PARTITION BY category ORDER BY price DESC, id ASC) లెక్కించి rn = 1 ఫిల్టర్ చేయండి."
+    },
+    "q-prac-7": {
+      "prompt": "CTE (లేదా JOIN) వాడి రద్దు కాని ఆర్డర్ల ఆధారంగా ప్రతి category మొత్తం ఆదాయం (quantity * price) కనుగొనండి. category మరియు revenue ను revenue DESC, category ASC క్రమంలో చూపండి.",
+      "explanation": "order_items, products, orders (status != 'cancelled') ను JOIN చేసి వర్గాల వారీగా SUM(quantity * price) లెక్కించండి."
+    },
+    "q-prac-8": {
+      "prompt": "membership tier విలువ NULL ఉన్న కస్టమర్ల id, name, city ను id ASC క్రమంలో చూపండి.",
+      "explanation": "= NULL బదులు ఎప్పుడూ IS NULL వాడండి."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "chapters": {
+    "1": { "title": "ഡാറ്റാബേസ് അടിസ്ഥാനങ്ങൾ", "description": "പട്ടികകൾ, വരികൾ, കോളങ്ങൾ, Keys എന്നിവ വഴിയുള്ള ഡാറ്റാ സംഭരണം." },
+    "2": { "title": "SELECT ക്വറികൾ", "description": "കോളം തിരഞ്ഞെടുക്കൽ, കണക്കുകൂട്ടലുകൾ, alias, DISTINCT." },
+    "3": { "title": "ഫിൽട്ടറിംഗും ക്രമീകരണവും", "description": "WHERE, AND/OR, NULL, ORDER BY, LIMIT." },
+    "4": { "title": "SQL Joins", "description": "INNER, LEFT, RIGHT, FULL, self-joins." },
+    "5": { "title": "Aggregation", "description": "COUNT, SUM, AVG, MIN, MAX, GROUP BY, HAVING." },
+    "6": { "title": "Subqueries & CTEs", "description": "EXISTS, WITH, Recursive CTEs, UNION/EXCEPT." },
+    "7": { "title": "Window Functions", "description": "OVER(), PARTITION BY, RANK, LAG, LEAD." },
+    "8": { "title": "Indexes & പ്രകടനം", "description": "B-tree, Composite Index, EXPLAIN QUERY PLAN." },
+    "9": { "title": "Transactions & രൂപകൽപ്പന", "description": "ACID Transactions & Normalization." }
+  },
+  "lessons": {
+    "app-to-db": { "title": "ആപ്പുകൾ ഡാറ്റാബേസുമായി ബന്ധപ്പെടുന്ന വിധം", "summary": "shop.app-ൽ നിന്ന് SQLite-ലേക്കുള്ള ഒഴുക്ക് കാണൂ." },
+    "tables-rows-columns": { "title": "പട്ടികകൾ, വരികൾ & കോളങ്ങൾ", "summary": "products പട്ടികയുടെ ഘടന." },
+    "keys-and-relationships": { "title": "Primary Keys & Foreign Keys", "summary": "കസ്റ്റമറും ഓർഡറും തമ്മിലുള്ള ബന്ധം." },
+    "select-columns": { "title": "SELECT വഴി കോളം തിരഞ്ഞെടുക്കൽ", "summary": "ആവശ്യമായ കോളങ്ങൾ മാത്രം എടുക്കുക." },
+    "aliases-and-expressions": { "title": "Aliases & കണക്കുകൂട്ടലുകൾ", "summary": "SELECT-നുള്ളിൽ മൂല്യങ്ങൾ കണക്കാക്കുക." },
+    "distinct-values": { "title": "DISTINCT", "summary": "ആവർത്തനങ്ങൾ ഒഴിവാക്കുക." },
+    "where-conditions": { "title": "WHERE ഫിൽട്ടറിംഗ്", "summary": "വ്യവസ്ഥകൾക്ക് അനുയോജ്യമായ വരികൾ മാത്രം." },
+    "and-or-null": { "title": "AND, OR, IN & NULL", "summary": "IS NULL, COALESCE ഉപയോഗം." },
+    "order-and-limit": { "title": "ORDER BY & LIMIT", "summary": "ഫലങ്ങൾ ക്രമീകരിച്ച് പരിമിതപ്പെടുത്തുക." },
+    "inner-join": { "title": "INNER JOIN", "summary": "പൊരുത്തമുള്ള വരികൾ ചേർക്കുക." },
+    "left-right-full-join": { "title": "LEFT, RIGHT & FULL OUTER JOIN", "summary": "പൊരുത്തമില്ലാത്ത വരികൾ NULL-ഓടെ നിലനിർത്തുക." },
+    "self-and-multi-join": { "title": "മൾട്ടി-ടേബിൾ & Self Joins", "summary": "4 പട്ടികകൾ ചേർത്ത് രസീത് ഉണ്ടാക്കുക." },
+    "aggregate-functions": { "title": "COUNT, SUM, AVG, MIN & MAX", "summary": "KPI സംഗ്രഹം." },
+    "group-by": { "title": "GROUP BY", "summary": "വിഭാഗം തിരിച്ച് കൂട്ടിച്ചേർക്കുക." },
+    "having-vs-where": { "title": "HAVING vs WHERE", "summary": "ഗ്രൂപ്പുകൾ HAVING വഴി ഫിൽട്ടർ ചെയ്യുക." },
+    "subqueries": { "title": "Subqueries & EXISTS", "summary": "ഉൾ ക്വറികൾ വഴി ഫിൽട്ടർ ചെയ്യുക." },
+    "ctes": { "title": "CTEs (WITH)", "summary": "സങ്കീർണ്ണ ക്വറികൾ ലളിതമാക്കുക." },
+    "recursive-ctes-sets": { "title": "Recursive CTEs & Set Ops", "summary": "WITH RECURSIVE, UNION, EXCEPT." },
+    "window-over-partition": { "title": "OVER() & PARTITION BY", "summary": "വരികൾ കളയാതെ ശരാശരി കണക്കാക്കുക." },
+    "ranking-functions": { "title": "ROW_NUMBER, RANK & DENSE_RANK", "summary": "റാങ്കിംഗും Top 1 per group ഉം." },
+    "running-totals-lag-lead": { "title": "Running totals, LAG & LEAD", "summary": "സഞ്ചിത വരുമാനവും മുൻ ഓർഡർ താരതമ്യവും." },
+    "btree-indexes": { "title": "B-tree Indexes", "summary": "വേഗമുള്ള O(log n) തിരയൽ." },
+    "composite-and-cost": { "title": "Composite Index & ചെലവ്", "summary": "leftmost-prefix നിയമം." },
+    "explain-query-plan": { "title": "EXPLAIN QUERY PLAN", "summary": "SCAN vs SEARCH USING INDEX." },
+    "insert-update-delete": { "title": "സുരക്ഷിത INSERT, UPDATE, DELETE", "summary": "WHERE ഇല്ലാതെ മാറ്റം വരുത്തരുത്." },
+    "transactions-acid": { "title": "Atomic Transactions (ACID)", "summary": "BEGIN, COMMIT, ROLLBACK." },
+    "normalization-design": { "title": "Normalization & രൂപകൽപ്പന", "summary": "വൃത്തിയുള്ള സ്കീമ രൂപകൽപ്പന." }
+  },
+  "steps": {}
+}

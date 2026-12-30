@@ -1,0 +1,58 @@
+{
+  "certificateOfAchievement": "సాధన ధృవీకరణ పత్రం",
+  "title": "SQL ప్రొఫెషనల్ సర్టిఫికేట్",
+  "certifyThat": "దీని ద్వారా ధృవీకరించబడునది ఏమనగా",
+  "body": "SQL ప్రొఫెషనల్ సర్టిఫికేషన్ పరీక్షను విజయవంతంగా పూర్తి చేసి, SQL క్వెరీలు, Relational Database భావనలు, డేటా సేకరణ, JOINs, Aggregation, Subqueries మరియు అధునాతన SQL నైపుణ్యాలలో ప్రావీణ్యాన్ని నిరూపించుకున్నారు.",
+  "scoreLabel": "స్కోరు",
+  "percentageLabel": "శాతం",
+  "issuedLabel": "జారీ తేదీ",
+  "authorizedSignature": "అధికారిక డిజిటల్ సంతకం",
+  "boardName": "స్వతంత్ర అభ్యాస వేదిక మూల్యాంకన మండలి",
+  "scanToVerify": "ఆన్‌లైన్‌లో ధృవీకరించడానికి స్కాన్ చేయండి",
+  "certificateIdLabel": "ధృవీకరణ పత్రం ID",
+  "verificationCodeLabel": "ధృవీకరణ కోడ్",
+  "disclaimer": "స్వతంత్ర విద్యా ధృవీకరణ పత్రం · ప్రభుత్వ లేదా విశ్వవిద్యాలయ గుర్తింపు లేదు",
+  "actions": {
+    "downloadPdf": "PDF డౌన్‌లోడ్",
+    "renderingPdf": "PDF తయారవుతోంది…",
+    "downloadPng": "PNG డౌన్‌లోడ్",
+    "renderingPng": "PNG తయారవుతోంది…",
+    "print": "ప్రింట్",
+    "copyVerifyLink": "ధృవీకరణ లింక్ కాపీ",
+    "share": "షేర్ చేయండి",
+    "addToLinkedIn": "LinkedIn లో చేర్చండి",
+    "verifyPage": "ధృవీకరణ పేజీ",
+    "languageLabel": "సర్టిఫికేట్ భాష",
+    "bilingualEnTe": "English + తెలుగు (ద్విభాష)"
+  },
+  "toasts": {
+    "pngSuccess": "సర్టిఫికేట్ PNG డౌన్‌లోడ్ అయింది!",
+    "pdfSuccess": "హై-రిజల్యూషన్ ల్యాండ్‌స్కేప్ A4 PDF డౌన్‌లోడ్ అయింది!",
+    "pngError": "PNG ఎగుమతి విఫలమైంది.",
+    "pdfError": "PDF ఎగుమతి విఫలమైంది.",
+    "copiedLink": "ధృవీకరణ లింక్ క్లిప్‌బోర్డ్‌లో కాపీ చేయబడింది!",
+    "copiedField": "{{label}} కాపీ చేయబడింది."
+  },
+  "linkedin": {
+    "title": "LinkedIn ప్రొఫైల్‌లో చేర్చండి",
+    "instructions": "LinkedIn → Profile → Add profile section → Recommended → Add licenses & certifications తెరిచి క్రింది వివరాలను నమోదు చేయండి:",
+    "name": "పేరు",
+    "issuer": "జారీ చేసిన సంస్థ",
+    "issueDate": "జారీ తేదీ",
+    "credentialId": "క్రెడెన్షియల్ ID",
+    "credentialUrl": "క్రెడెన్షియల్ URL"
+  },
+  "verify": {
+    "loading": "జారీ రిజిస్ట్రీలో సర్టిఫికేట్ ID తనిఖీ చేస్తోంది…",
+    "validBadge": "ధృవీకరించబడిన & చెల్లుబాటు అయ్యే సర్టిఫికేట్",
+    "earnedPrefix": "వీరు పొందిన సర్టిఫికేట్:",
+    "issuedBy": "జారీ చేసినది",
+    "statusLabel": "స్థితి",
+    "scoreLabel": "పరీక్ష స్కోరు",
+    "issuerLabel": "జారీ వేదిక",
+    "privacyNote": "అభ్యర్థి ఇమెయిల్ మరియు ఫోన్ నంబర్ పబ్లిక్ ధృవీకరణలో చూపబడవు.",
+    "notFoundTitle": "సర్టిఫికేట్ కనుగొనబడలేదు",
+    "notFoundBody": "ID {{id}} ఏ చెల్లుబాటు అయ్యే సర్టిఫికేట్‌కు సరిపోలలేదు.",
+    "backDashboard": "సర్టిఫికేషన్ డ్యాష్‌బోర్డ్‌కు వెళ్లండి"
+  }
+}

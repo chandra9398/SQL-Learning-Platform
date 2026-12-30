@@ -1,0 +1,171 @@
+{
+  "brandFirst": "Structured",
+  "brandAccent": "Queries",
+  "tagline": "SQL-ஐ படிப்படியாகக் கற்றுக்கொள்ளுங்கள்",
+  "nav": {
+    "learn": "கற்க",
+    "tables": "அட்டவணைகள்",
+    "practice": "பயிற்சி",
+    "cheatsheets": "சீட்ஷீட்",
+    "challenges": "சவால்கள்",
+    "progress": "முன்னேற்றம்",
+    "certification": "SQL சான்றிதழ்"
+  },
+  "header": {
+    "searchShort": "பாடங்களைத் தேடு…",
+    "searchPlaceholder": "பாடங்கள், படிகள், அட்டவணைகள் தேடு…",
+    "settings": "அமைப்புகள்",
+    "language": "மொழி",
+    "theme": "தீம்",
+    "selectLanguage": "மொழியைத் தேர்ந்தெடுக்கவும்",
+    "sqlUnchangedNote": "SQL கட்டளைகள், Table மற்றும் Column பெயர்கள் ஆங்கிலத்திலேயே இருக்கும்."
+  },
+  "drawer": {
+    "curriculum": "SQL பாடத்திட்டம்",
+    "chaptersLessons": "{{chapters}} அத்தியாயங்கள் · {{lessons}} பாடங்கள்",
+    "filterLessons": "பாடங்களை வடிகட்டு…",
+    "schemaExplorer": "ஸ்கீமா & அட்டவணைகள்",
+    "ready": "தயார்",
+    "pinSidebar": "பக்கப்பட்டியைப் பொருத்து",
+    "unpinSidebar": "பக்கப்பட்டியை விடுவி",
+    "close": "மூடு"
+  },
+  "canvas": {
+    "zoneDatabase": "தரவுத்தளம்",
+    "zoneResult": "வினவல் முடிவு",
+    "zoneApp": "செயலி",
+    "hintPanZoom": "நகர்த்த இழுக்கவும் · பெரிதாக்க ஸ்க்ரோல் செய்யவும்",
+    "autoplay": "தானியங்கி",
+    "pause": "நிறுத்து",
+    "replay": "மீண்டும் இயக்கு",
+    "resetView": "மீட்டமை",
+    "zoomIn": "பெரிதாக்கு",
+    "zoomOut": "சிறிதாக்கு",
+    "row": "வரிசை",
+    "rows": "வரிசைகள்",
+    "empty": "காலி",
+    "waitingQuery": "SELECT வினவலுக்காக காத்திருக்கிறது…",
+    "zeroRows": "0 வரிசைகள் கிடைத்தன."
+  },
+  "stepCard": {
+    "stepOf": "படி {{current}} / {{total}}",
+    "back": "முந்தையது",
+    "next": "அடுத்தது",
+    "nextLesson": "அடுத்த பாடம்",
+    "replay": "மீண்டும்",
+    "resultSet": "முடிவுத் தொகுப்பு",
+    "noQuery": "வினவல் இல்லை",
+    "runsAs": "இயங்கும் வரிசை",
+    "openInSqlLab": "SQL ஆய்வகத்தில் திற",
+    "noQueryStep": "இந்தப் படியில் வினவல் இயக்கப்படவில்லை.",
+    "zeroRowsClean": "வினவல் வெற்றிகரமாக இயங்கி 0 வரிசைகளை வழங்கியது.",
+    "tags": {
+      "concept": "கருத்து",
+      "query": "வினவல்",
+      "result": "முடிவு",
+      "warn": "எச்சரிக்கை",
+      "pattern": "வடிவம்",
+      "change": "மாற்றம்"
+    }
+  },
+  "settings": {
+    "title": "அமைப்புகள்",
+    "textDensity": "எழுத்து அடர்த்தி",
+    "comfortable": "வசதியானது",
+    "compact": "சுருக்கமானது",
+    "pinSidebar": "பக்கப்பட்டியைப் பொருத்து",
+    "showExecutionOrder": "இயங்கும் வரிசைப் பட்டியைக் காட்டு",
+    "autoFitCanvas": "தானாகப் பொருத்து",
+    "reduceMotion": "அசைவைக் குறை",
+    "engineNote": "SQL இயந்திரம்: SQLite (WASM) — பாதுகாப்பான உலாவி சூழல்.",
+    "resetProgress": "முன்னேற்றத்தை மீட்டமை",
+    "cancel": "ரத்து செய்",
+    "confirmReset": "உறுதி செய்",
+    "progressCleared": "முன்னேற்றம் அழிக்கப்பட்டது."
+  },
+  "tables": {
+    "title": "தரவுத்தள அட்டவணைகள் & தொடர்புகள்",
+    "subtitle": "Columns, Primary Keys மற்றும் Foreign Keys விவரங்களைப் பாருங்கள்.",
+    "databaseLabel": "தரவுத்தளம்",
+    "animatedLesson": "அட்டவணைப் பாடம்",
+    "queryTable": "{{table}} மீது வினவல்",
+    "schemaGraph": "ஸ்கீமா வரைபடம்",
+    "primaryKey": "Primary Key",
+    "foreignKey": "Foreign Key",
+    "sampleRecords": "மாதிரி பதிவுகள்",
+    "clickRowHint": "தொடர்புடைய பதிவுகளைக் காண வரிசையைக் கிளிக் செய்யவும்.",
+    "focusedRow": "வரிசை id = {{id}} தேர்ந்தெடுக்கப்பட்டது.",
+    "relatedRecords": "தொடர்புடைய பதிவுகள்",
+    "noLinkedRows": "தொடர்புடைய பதிவுகள் இல்லை."
+  },
+  "practice": {
+    "title": "SQL ஆய்வகம்",
+    "subtitle": "உங்கள் உலாவியிலேயே SQLite 3 இயங்குகிறது. Ctrl+Enter அழுத்தி இயக்கவும்.",
+    "schemaHeading": "SQLite ஸ்கீமா",
+    "executeQuery": "வினவலை இயக்கு",
+    "resetDb": "DB மீட்டமை",
+    "resetSuccess": "தரவுத்தளம் மீட்டமைக்கப்பட்டது.",
+    "queryOutput": "வினவல் வெளியீடு",
+    "showPlan": "திட்டம் காட்டு",
+    "recentQueries": "சமீபத்திய வினவல்கள்",
+    "jumpToEditor": "திருத்திக்குச் செல்",
+    "emptyHint": "முடிவுகளைக் காண வினவலை இயக்கவும்."
+  },
+  "challenges": {
+    "title": "SQL சவால்கள்",
+    "runCheck": "இயக்கிச் சரிபார்",
+    "showHint": "குறிப்பு காட்டு",
+    "hideHint": "குறிப்பு மறை",
+    "revealSolution": "தீர்வைக் காட்டு",
+    "solved": "தீர்க்கப்பட்டது",
+    "hintLabel": "குறிப்பு:",
+    "yourOutput": "உங்கள் வெளியீடு",
+    "solvedToast": "தீர்க்கப்பட்டது: {{title}}!",
+    "editorJump": "திருத்தி"
+  },
+  "cheatsheets": {
+    "title": "SQL சீட்ஷீட்",
+    "subtitle": "9 அத்தியாயங்களின் சுருக்கமான குறிப்புகள்.",
+    "filterPlaceholder": "கட்டளைகளைத் தேடு…",
+    "copiedToast": "SQL நகலெடுக்கப்பட்டது."
+  },
+  "progress": {
+    "title": "உங்கள் கற்றல் முன்னேற்றம்",
+    "subtitle": "முன்னேற்றம் உங்கள் உலாவியில் தானாகச் சேமிக்கப்படுகிறது.",
+    "courseCompletion": "பாடநெறி நிறைவு",
+    "stepsVisited": "பார்த்த படிகள்",
+    "challengesSolved": "தீர்த்த சவால்கள்",
+    "lessonsOf": "{{done}} / {{total}} பாடங்கள்",
+    "stepsOf": "மொத்தம் {{total}} படிகளில்",
+    "challengesOf": "மொத்தம் {{total}} சவால்களில்",
+    "chapterBreakdown": "அத்தியாய விவரம்",
+    "resetAll": "மீட்டமை",
+    "resetToast": "முன்னேற்றம் மீட்டமைக்கப்பட்டது.",
+    "certificationBtn": "SQL சான்றிதழ்"
+  },
+  "search": {
+    "resumeRecent": "தொடரவும்:",
+    "stepLabel": "படி {{step}}",
+    "lessonsCount": "பாடங்கள் ({{count}})",
+    "stepsCount": "{{count}} படிகள்",
+    "matchingSteps": "பொருந்தும் படிகள்",
+    "databaseTables": "அட்டவணைகள்",
+    "noMatches": "“{{query}}” க்கு முடிவுகள் இல்லை."
+  },
+  "notFound": {
+    "code": "HTTP 404",
+    "title": "பக்கம் கிடைக்கவில்லை",
+    "body": "இந்த முகவரி எந்தப் பாடத்துடனும் பொருந்தவில்லை.",
+    "backLearn": "திரும்பு",
+    "inspectTables": "அட்டவணைகள்"
+  },
+  "common": {
+    "loading": "ஏற்றுகிறது…",
+    "error": "பிழை",
+    "dismiss": "மூடு",
+    "rows": "வரிசைகள்",
+    "row": "வரிசை",
+    "ms": "ms",
+    "allChangesSaved": "அனைத்து மாற்றங்களும் சேமிக்கப்பட்டன"
+  }
+}

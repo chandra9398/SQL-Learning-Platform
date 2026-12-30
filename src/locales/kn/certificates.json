@@ -1,0 +1,58 @@
+{
+  "certificateOfAchievement": "ಸಾಧನೆ ಪ್ರಮಾಣಪತ್ರ",
+  "title": "SQL ಪ್ರೊಫೆಷನಲ್ ಸರ್ಟಿಫಿಕೇಟ್",
+  "certifyThat": "ಈ ಮೂಲಕ ಪ್ರಮಾಣೀಕರಿಸಲಾಗುತ್ತದೆ",
+  "body": "SQL ಪ್ರೊಫೆಷನಲ್ ಸರ್ಟಿಫಿಕೇಶನ್ ಪರೀಕ್ಷೆಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಳಿಸಿ SQL ಕ್ವೆರಿಗಳು, Relational Database ಪರಿಕಲ್ಪನೆಗಳು, JOINs, Aggregation, Subqueries ಮತ್ತು ಸುಧಾರಿತ SQL ಕೌಶಲ್ಯಗಳನ್ನು ಪ್ರದರ್ಶಿಸಿದ್ದಾರೆ.",
+  "scoreLabel": "ಅಂಕ",
+  "percentageLabel": "ಶೇಕಡಾವಾರು",
+  "issuedLabel": "ನೀಡಿದ ದಿನಾಂಕ",
+  "authorizedSignature": "ಅಧಿಕೃತ ಡಿಜಿಟಲ್ ಸಹಿ",
+  "boardName": "ಸ್ವತಂತ್ರ ಕಲಿಕಾ ವೇದಿಕೆ ಮೌಲ್ಯಮಾಪನ ಮಂಡಳಿ",
+  "scanToVerify": "ಆನ್‌ಲೈನ್ ಪರಿಶೀಲನೆಗೆ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+  "certificateIdLabel": "ಪ್ರಮಾಣಪತ್ರ ID",
+  "verificationCodeLabel": "ಪರಿಶೀಲನಾ ಕೋಡ್",
+  "disclaimer": "ಸ್ವತಂತ್ರ ಶೈಕ್ಷಣಿಕ ಪ್ರಮಾಣಪತ್ರ · ಸರ್ಕಾರಿ ಅಥವಾ ವಿಶ್ವವಿದ್ಯಾಲಯ ಮಾನ್ಯತೆ ಇಲ್ಲ",
+  "actions": {
+    "downloadPdf": "PDF ಡೌನ್‌ಲೋಡ್",
+    "renderingPdf": "PDF ಸಿದ್ಧವಾಗುತ್ತಿದೆ…",
+    "downloadPng": "PNG ಡೌನ್‌ಲೋಡ್",
+    "renderingPng": "PNG ಸಿದ್ಧವಾಗುತ್ತಿದೆ…",
+    "print": "ಪ್ರಿಂಟ್",
+    "copyVerifyLink": "ಪರಿಶೀಲನಾ ಲಿಂಕ್ ಕಾಪಿ ಮಾಡಿ",
+    "share": "ಹಂಚಿಕೊಳ್ಳಿ",
+    "addToLinkedIn": "LinkedIn ಗೆ ಸೇರಿಸಿ",
+    "verifyPage": "ಪರಿಶೀಲನಾ ಪುಟ",
+    "languageLabel": "ಪ್ರಮಾಣಪತ್ರ ಭಾಷೆ",
+    "bilingualEnTe": "English + తెలుగు (ದ್ವಿಭಾಷಾ)"
+  },
+  "toasts": {
+    "pngSuccess": "ಪ್ರಮಾಣಪತ್ರ PNG ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ!",
+    "pdfSuccess": "A4 PDF ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ!",
+    "pngError": "PNG ರಫ್ತು ವಿಫಲವಾಗಿದೆ.",
+    "pdfError": "PDF ರಫ್ತು ವಿಫಲವಾಗಿದೆ.",
+    "copiedLink": "ಪರಿಶೀಲನಾ ಲಿಂಕ್ ಕಾಪಿ ಮಾಡಲಾಗಿದೆ!",
+    "copiedField": "{{label}} ಕಾಪಿ ಮಾಡಲಾಗಿದೆ."
+  },
+  "linkedin": {
+    "title": "LinkedIn ಪ್ರೊಫೈಲ್‌ಗೆ ಸೇರಿಸಿ",
+    "instructions": "LinkedIn → Profile → Add licenses & certifications ತೆರೆದು ಈ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ:",
+    "name": "ಹೆಸರು",
+    "issuer": "ನೀಡಿದ ಸಂಸ್ಥೆ",
+    "issueDate": "ನೀಡಿದ ದಿನಾಂಕ",
+    "credentialId": "ಕ್ರೆಡೆನ್ಶಿಯಲ್ ID",
+    "credentialUrl": "ಕ್ರೆಡೆನ್ಶಿಯಲ್ URL"
+  },
+  "verify": {
+    "loading": "ಪ್ರಮಾಣಪತ್ರ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…",
+    "validBadge": "ಪರಿಶೀಲಿತ ಮತ್ತು ಮಾನ್ಯ ಪ್ರಮಾಣಪತ್ರ",
+    "earnedPrefix": "ಗಳಿಸಿದ ಪ್ರಮಾಣಪತ್ರ:",
+    "issuedBy": "ನೀಡಿದವರು",
+    "statusLabel": "ಸ್ಥಿತಿ",
+    "scoreLabel": "ಪರೀಕ್ಷಾ ಅಂಕ",
+    "issuerLabel": "ನೀಡಿದ ವೇದಿಕೆ",
+    "privacyNote": "ಇಮೇಲ್ ಮತ್ತು ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ಸಾರ್ವಜನಿಕ ಪರಿಶೀಲನೆಯಲ್ಲಿ ತೋರಿಸಲಾಗುವುದಿಲ್ಲ.",
+    "notFoundTitle": "ಪ್ರಮಾಣಪತ್ರ ಕಂಡುಬಂದಿಲ್ಲ",
+    "notFoundBody": "ID {{id}} ಯಾವುದೇ ಮಾನ್ಯ ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ ಹೊಂದಿಕೆಯಾಗಿಲ್ಲ.",
+    "backDashboard": "ಪ್ರಮಾಣಪತ್ರ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಹೋಗಿ"
+  }
+}

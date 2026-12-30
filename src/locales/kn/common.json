@@ -1,0 +1,171 @@
+{
+  "brandFirst": "Structured",
+  "brandAccent": "Queries",
+  "tagline": "SQL ಅನ್ನು ಹಂತ ಹಂತವಾಗಿ ಕಲಿಯಿರಿ",
+  "nav": {
+    "learn": "ಕಲಿಯಿರಿ",
+    "tables": "ಕೋಷ್ಟಕಗಳು",
+    "practice": "ಅಭ್ಯಾಸ",
+    "cheatsheets": "ಚೀಟ್‌ಶೀಟ್",
+    "challenges": "ಸವಾಲುಗಳು",
+    "progress": "ಪ್ರಗತಿ",
+    "certification": "SQL ಪ್ರಮಾಣಪತ್ರ"
+  },
+  "header": {
+    "searchShort": "ಪಾಠಗಳನ್ನು ಹುಡುಕಿ…",
+    "searchPlaceholder": "ಪಾಠಗಳು, ಹಂತಗಳು, ಕೋಷ್ಟಕಗಳು ಹುಡುಕಿ…",
+    "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "language": "ಭಾಷೆ",
+    "theme": "ಥೀಮ್",
+    "selectLanguage": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "sqlUnchangedNote": "SQL ಸಿಂಟ್ಯಾಕ್ಸ್, Table ಮತ್ತು Column ಹೆಸರುಗಳು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲೇ ಇರುತ್ತವೆ."
+  },
+  "drawer": {
+    "curriculum": "SQL ಪಠ್ಯಕ್ರಮ",
+    "chaptersLessons": "{{chapters}} ಅಧ್ಯಾಯಗಳು · {{lessons}} ಪಾಠಗಳು",
+    "filterLessons": "ಪಾಠಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ…",
+    "schemaExplorer": "ಸ್ಕೀಮಾ & ಕೋಷ್ಟಕಗಳು",
+    "ready": "ಸಿದ್ಧ",
+    "pinSidebar": "ಸೈಡ್‌ಬಾರ್ ಪಿನ್ ಮಾಡಿ",
+    "unpinSidebar": "ಸೈಡ್‌ಬಾರ್ ಅನ್‌ಪಿನ್ ಮಾಡಿ",
+    "close": "ಮುಚ್ಚಿ"
+  },
+  "canvas": {
+    "zoneDatabase": "ಡೇಟಾಬೇಸ್",
+    "zoneResult": "ಕ್ವೆರಿ ಫಲಿತಾಂಶ",
+    "zoneApp": "ಆ್ಯಪ್",
+    "hintPanZoom": "ಡ್ರ್ಯಾಗ್ ಮಾಡಿ · ಸ್ಕ್ರೋಲ್ ಮಾಡಿ ಜೂಮ್ ಮಾಡಿ",
+    "autoplay": "ಆಟೋಪ್ಲೇ",
+    "pause": "ನಿಲ್ಲಿಸಿ",
+    "replay": "ಮತ್ತೆ ಪ್ಲೇ ಮಾಡಿ",
+    "resetView": "ಮರುಹೊಂದಿಸಿ",
+    "zoomIn": "ಜೂಮ್ ಇನ್",
+    "zoomOut": "ಜೂಮ್ ಔಟ್",
+    "row": "ಸಾಲು",
+    "rows": "ಸಾಲುಗಳು",
+    "empty": "ಖಾಲಿ",
+    "waitingQuery": "SELECT ಕ್ವೆರಿಗಾಗಿ ಕಾಯುತ್ತಿದೆ…",
+    "zeroRows": "0 ಸಾಲುಗಳು ಲಭ್ಯವಿವೆ."
+  },
+  "stepCard": {
+    "stepOf": "ಹಂತ {{current}} / {{total}}",
+    "back": "ಹಿಂದೆ",
+    "next": "ಮುಂದೆ",
+    "nextLesson": "ಮುಂದಿನ ಪಾಠ",
+    "replay": "ಮತ್ತೆ ನೋಡಿ",
+    "resultSet": "ಫಲಿತಾಂಶ ಸೆಟ್",
+    "noQuery": "ಕ್ವೆರಿ ಇಲ್ಲ",
+    "runsAs": "ನಡೆಯುವ ಕ್ರಮ",
+    "openInSqlLab": "SQL ಲ್ಯಾಬ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ",
+    "noQueryStep": "ಈ ಹಂತದಲ್ಲಿ ಕ್ವೆರಿ ನಡೆಸಲಾಗಿಲ್ಲ.",
+    "zeroRowsClean": "ಕ್ವೆರಿ ಯಶಸ್ವಿಯಾಗಿ ನಡೆದು 0 ಸಾಲುಗಳನ್ನು ನೀಡಿತು.",
+    "tags": {
+      "concept": "ಪರಿಕಲ್ಪನೆ",
+      "query": "ಕ್ವೆರಿ",
+      "result": "ಫಲಿತಾಂಶ",
+      "warn": "ಎಚ್ಚರಿಕೆ",
+      "pattern": "ವಿನ್ಯಾಸ",
+      "change": "ಬದಲಾವಣೆ"
+    }
+  },
+  "settings": {
+    "title": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "textDensity": "ಪಠ್ಯ ಸಾಂದ್ರತೆ",
+    "comfortable": "ಆರಾಮದಾಯಕ",
+    "compact": "ಸಂಕ್ಷಿಪ್ತ",
+    "pinSidebar": "ಸೈಡ್‌ಬಾರ್ ಪಿನ್ ಮಾಡಿ",
+    "showExecutionOrder": "ನಡೆಯುವ ಕ್ರಮ ತೋರಿಸಿ",
+    "autoFitCanvas": "ಕ್ಯಾನ್ವಾಸ್ ಆಟೋ-ಫಿಟ್",
+    "reduceMotion": "ಚಲನೆ ಕಡಿಮೆ ಮಾಡಿ",
+    "engineNote": "SQL ಎಂಜಿನ್: SQLite (WASM) — ಸುರಕ್ಷಿತ ಬ್ರೌಸರ್ ಸ್ಯಾಂಡ್‌ಬಾಕ್ಸ್.",
+    "resetProgress": "ಪ್ರಗತಿ ಮರುಹೊಂದಿಸಿ",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "confirmReset": "ದೃಢೀಕರಿಸಿ",
+    "progressCleared": "ಪ್ರಗತಿ ಅಳಿಸಲಾಗಿದೆ."
+  },
+  "tables": {
+    "title": "ಡೇಟಾಬೇಸ್ ಕೋಷ್ಟಕಗಳು & ಸಂಬಂಧಗಳು",
+    "subtitle": "Columns, Primary Keys, Foreign Keys ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ನೋಡಿ.",
+    "databaseLabel": "ಡೇಟಾಬೇಸ್",
+    "animatedLesson": "ಕೋಷ್ಟಕಗಳ ಪಾಠ",
+    "queryTable": "{{table}} ಮೇಲೆ ಕ್ವೆರಿ",
+    "schemaGraph": "ಸ್ಕೀಮಾ ಗ್ರಾಫ್",
+    "primaryKey": "Primary Key",
+    "foreignKey": "Foreign Key",
+    "sampleRecords": "ಮಾದರಿ ದಾಖಲೆಗಳು",
+    "clickRowHint": "ಸಂಬಂಧಿತ ದಾಖಲೆಗಳನ್ನು ನೋಡಲು ಸಾಲಿನ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+    "focusedRow": "ಸಾಲು id = {{id}} ಆಯ್ಕೆಯಾಗಿದೆ.",
+    "relatedRecords": "ಸಂಬಂಧಿತ ದಾಖಲೆಗಳು",
+    "noLinkedRows": "ಸಂಬಂಧಿತ ದಾಖಲೆಗಳು ಇಲ್ಲ."
+  },
+  "practice": {
+    "title": "SQL ಲ್ಯಾಬ್",
+    "subtitle": "ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ SQLite 3 ನಡೆಯುತ್ತದೆ. Ctrl+Enter ಒತ್ತಿ ರನ್ ಮಾಡಿ.",
+    "schemaHeading": "SQLite ಸ್ಕೀಮಾ",
+    "executeQuery": "ಕ್ವೆರಿ ರನ್ ಮಾಡಿ",
+    "resetDb": "DB ಮರುಹೊಂದಿಸಿ",
+    "resetSuccess": "ಡೇಟಾಬೇಸ್ ಮರುಹೊಂದಿಸಲಾಗಿದೆ.",
+    "queryOutput": "ಕ್ವೆರಿ ಫಲಿತಾಂಶ",
+    "showPlan": "ಪ್ಲಾನ್ ತೋರಿಸಿ",
+    "recentQueries": "ಇತ್ತೀಚಿನ ಕ್ವೆರಿಗಳು",
+    "jumpToEditor": "ಎಡಿಟರ್‌ಗೆ ಹೋಗಿ",
+    "emptyHint": "ಫಲಿತಾಂಶ ನೋಡಲು ಕ್ವೆರಿ ರನ್ ಮಾಡಿ."
+  },
+  "challenges": {
+    "title": "SQL ಸವಾಲುಗಳು",
+    "runCheck": "ರನ್ ಮಾಡಿ ಪರೀಕ್ಷಿಸಿ",
+    "showHint": "ಸುಳಿವು ತೋರಿಸಿ",
+    "hideHint": "ಸುಳಿವು ಮರೆಮಾಡಿ",
+    "revealSolution": "ಪರಿಹಾರ ತೋರಿಸಿ",
+    "solved": "ಪರಿಹರಿಸಲಾಗಿದೆ",
+    "hintLabel": "ಸುಳಿವು:",
+    "yourOutput": "ನಿಮ್ಮ ಫಲಿತಾಂಶ",
+    "solvedToast": "ಪರಿಹರಿಸಲಾಗಿದೆ: {{title}}!",
+    "editorJump": "ಎಡಿಟರ್"
+  },
+  "cheatsheets": {
+    "title": "SQL ಚೀಟ್‌ಶೀಟ್",
+    "subtitle": "9 ಅಧ್ಯಾಯಗಳ ತ್ವರಿತ ಉಲ್ಲೇಖ.",
+    "filterPlaceholder": "ಕ್ಲಾಸ್ ಹುಡುಕಿ…",
+    "copiedToast": "SQL ಕಾಪಿ ಮಾಡಲಾಗಿದೆ."
+  },
+  "progress": {
+    "title": "ನಿಮ್ಮ ಕಲಿಕೆಯ ಪ್ರಗತಿ",
+    "subtitle": "ಪ್ರಗತಿಯು ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಉಳಿಯುತ್ತದೆ.",
+    "courseCompletion": "ಕೋರ್ಸ್ ಪೂರ್ಣತೆ",
+    "stepsVisited": "ನೋಡಿದ ಹಂತಗಳು",
+    "challengesSolved": "ಪರಿಹರಿಸಿದ ಸವಾಲುಗಳು",
+    "lessonsOf": "{{done}} / {{total}} ಪಾಠಗಳು",
+    "stepsOf": "ಒಟ್ಟು {{total}} ಹಂತಗಳಲ್ಲಿ",
+    "challengesOf": "ಒಟ್ಟು {{total}} ಸವಾಲುಗಳಲ್ಲಿ",
+    "chapterBreakdown": "ಅಧ್ಯಾಯಗಳ ವಿವರ",
+    "resetAll": "ಮರುಹೊಂದಿಸಿ",
+    "resetToast": "ಪ್ರಗತಿ ಮರುಹೊಂದಿಸಲಾಗಿದೆ.",
+    "certificationBtn": "SQL ಪ್ರಮಾಣಪತ್ರ"
+  },
+  "search": {
+    "resumeRecent": "ಮುಂದುವರಿಸಿ:",
+    "stepLabel": "ಹಂತ {{step}}",
+    "lessonsCount": "ಪಾಠಗಳು ({{count}})",
+    "stepsCount": "{{count}} ಹಂತಗಳು",
+    "matchingSteps": "ಹೊಂದಿಕೆಯಾದ ಹಂತಗಳು",
+    "databaseTables": "ಕೋಷ್ಟಕಗಳು",
+    "noMatches": "“{{query}}” ಗೆ ಫಲಿತಾಂಶಗಳಿಲ್ಲ."
+  },
+  "notFound": {
+    "code": "HTTP 404",
+    "title": "ಪುಟ ಕಂಡುಬಂದಿಲ್ಲ",
+    "body": "ಈ ಮಾರ್ಗ ಯಾವುದೇ ಪಾಠಕ್ಕೆ ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ.",
+    "backLearn": "ಹಿಂದಿರುಗಿ",
+    "inspectTables": "ಕೋಷ್ಟಕಗಳು"
+  },
+  "common": {
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+    "error": "ದೋಷ",
+    "dismiss": "ಮುಚ್ಚಿ",
+    "rows": "ಸಾಲುಗಳು",
+    "row": "ಸಾಲು",
+    "ms": "ms",
+    "allChangesSaved": "ಎಲ್ಲಾ ಬದಲಾವಣೆಗಳು ಉಳಿದಿವೆ"
+  }
+}

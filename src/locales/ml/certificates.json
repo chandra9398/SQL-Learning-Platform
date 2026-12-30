@@ -1,0 +1,58 @@
+{
+  "certificateOfAchievement": "നേട്ടത്തിന്റെ സർട്ടിഫിക്കറ്റ്",
+  "title": "SQL പ്രൊഫഷണൽ സർട്ടിഫിക്കറ്റ്",
+  "certifyThat": "ഇതിനാൽ സാക്ഷ്യപ്പെടുത്തുന്നു",
+  "body": "SQL പ്രൊഫഷണൽ സർട്ടിഫിക്കേഷൻ പരീക്ഷ വിജയകരമായി പൂർത്തിയാക്കി SQL ക്വറികൾ, Relational Database ആശയങ്ങൾ, JOINs, Aggregation, Subqueries, നൂതന SQL പ്രവർത്തനങ്ങൾ എന്നിവയിൽ പ്രാവീണ്യം തെളിയിച്ചു.",
+  "scoreLabel": "സ്കോർ",
+  "percentageLabel": "ശതമാനം",
+  "issuedLabel": "നൽകിയ തീയതി",
+  "authorizedSignature": "അംഗീകൃത ഡിജിറ്റൽ ഒപ്പ്",
+  "boardName": "സ്വതന്ത്ര പഠന പ്ലാറ്റ്ഫോം മൂല്യനിർണ്ണയ ബോർഡ്",
+  "scanToVerify": "ഓൺലൈനിൽ പരിശോധിക്കാൻ സ്കാൻ ചെയ്യുക",
+  "certificateIdLabel": "സർട്ടിഫിക്കറ്റ് ID",
+  "verificationCodeLabel": "പരിശോധനാ കോഡ്",
+  "disclaimer": "സ്വതന്ത്ര വിദ്യാഭ്യാസ സർട്ടിഫിക്കറ്റ് · സർക്കാർ അല്ലെങ്കിൽ സർവ്വകലാശാല അംഗീകാരമില്ല",
+  "actions": {
+    "downloadPdf": "PDF ഡൗൺലോഡ്",
+    "renderingPdf": "PDF തയ്യാറാകുന്നു…",
+    "downloadPng": "PNG ഡൗൺലോഡ്",
+    "renderingPng": "PNG തയ്യാറാകുന്നു…",
+    "print": "പ്രിന്റ്",
+    "copyVerifyLink": "പരിശോധനാ ലിങ്ക് പകർത്തുക",
+    "share": "പങ്കിടുക",
+    "addToLinkedIn": "LinkedIn-ൽ ചേർക്കുക",
+    "verifyPage": "പരിശോധനാ പേജ്",
+    "languageLabel": "സർട്ടിഫിക്കറ്റ് ഭാഷ",
+    "bilingualEnTe": "English + తెలుగు (ദ്വിഭാഷ)"
+  },
+  "toasts": {
+    "pngSuccess": "സർട്ടിഫിക്കറ്റ് PNG ഡൗൺലോഡ് ചെയ്തു!",
+    "pdfSuccess": "A4 PDF ഡൗൺലോഡ് ചെയ്തു!",
+    "pngError": "PNG എക്സ്പോർട്ട് പരാജയപ്പെട്ടു.",
+    "pdfError": "PDF എക്സ്പോർട്ട് പരാജയപ്പെട്ടു.",
+    "copiedLink": "പരിശോധനാ ലിങ്ക് പകർത്തി!",
+    "copiedField": "{{label}} പകർത്തി."
+  },
+  "linkedin": {
+    "title": "LinkedIn പ്രൊഫൈലിൽ ചേർക്കുക",
+    "instructions": "LinkedIn → Profile → Add licenses & certifications തുറന്ന് ഈ വിവരങ്ങൾ നൽകുക:",
+    "name": "പേര്",
+    "issuer": "നൽകിയ സ്ഥാപനം",
+    "issueDate": "നൽകിയ തീയതി",
+    "credentialId": "ക്രെഡൻഷ്യൽ ID",
+    "credentialUrl": "ക്രെഡൻഷ്യൽ URL"
+  },
+  "verify": {
+    "loading": "സർട്ടിഫിക്കറ്റ് പരിശോധിക്കുന്നു…",
+    "validBadge": "സാധുതയുള്ള സർട്ടിഫിക്കറ്റ്",
+    "earnedPrefix": "നേടിയ സർട്ടിഫിക്കറ്റ്:",
+    "issuedBy": "നൽകിയത്",
+    "statusLabel": "നില",
+    "scoreLabel": "പരീക്ഷാ സ്കോർ",
+    "issuerLabel": "പ്ലാറ്റ്ഫോം",
+    "privacyNote": "ഇമെയിലും ഫോൺ നമ്പറും പൊതു പരിശോധനയിൽ കാണിക്കില്ല.",
+    "notFoundTitle": "സർട്ടിഫിക്കറ്റ് കണ്ടെത്തിയില്ല",
+    "notFoundBody": "ID {{id}} സാധുതയുള്ള ഒരു സർട്ടിഫിക്കറ്റുമായും പൊരുത്തപ്പെടുന്നില്ല.",
+    "backDashboard": "സർട്ടിഫിക്കേഷൻ ഡാഷ്ബോർഡിലേക്ക് പോകുക"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "brandFirst": "Structured",
+  "brandAccent": "Queries",
+  "tagline": "Learn SQL Step by Step",
+  "nav": {
+    "learn": "Learn",
+    "tables": "Tables",
+    "practice": "Practice",
+    "cheatsheets": "Cheatsheets",
+    "challenges": "Challenges",
+    "progress": "Progress",
+    "certification": "SQL CERTIFICATION"
+  },
+  "header": {
+    "searchShort": "Search lessons…",
+    "searchPlaceholder": "Search lessons, steps, tables…",
+    "settings": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "selectLanguage": "Select language",
+    "sqlUnchangedNote": "SQL syntax, table names, and column names stay unchanged in English."
+  },
+  "drawer": {
+    "curriculum": "SQL Curriculum",
+    "chaptersLessons": "{{chapters}} chapters · {{lessons}} lessons",
+    "filterLessons": "Filter lessons…",
+    "schemaExplorer": "Schema & Table Explorer",
+    "ready": "READY",
+    "pinSidebar": "Pin course sidebar",
+    "unpinSidebar": "Unpin sidebar",
+    "close": "Close course drawer"
+  },
+  "canvas": {
+    "zoneDatabase": "DATABASE",
+    "zoneResult": "QUERY RESULT",
+    "zoneApp": "APP",
+    "hintPanZoom": "drag to pan · scroll to zoom · hover a row to trace",
+    "autoplay": "Autoplay steps",
+    "pause": "Pause autoplay",
+    "replay": "Replay step",
+    "resetView": "Reset view",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "row": "row",
+    "rows": "rows",
+    "empty": "empty",
+    "waitingQuery": "Waiting for a SELECT query…",
+    "zeroRows": "0 matching rows returned."
+  },
+  "stepCard": {
+    "stepOf": "STEP {{current}} / {{total}}",
+    "back": "Back",
+    "next": "Next",
+    "nextLesson": "Next lesson",
+    "replay": "Replay step",
+    "resultSet": "Result set",
+    "noQuery": "no query",
+    "runsAs": "Runs as",
+    "openInSqlLab": "Open in SQL Lab",
+    "noQueryStep": "No query executed on this step.",
+    "zeroRowsClean": "Query ran cleanly and returned 0 rows.",
+    "tags": {
+      "concept": "CONCEPT",
+      "query": "QUERY",
+      "result": "RESULT",
+      "warn": "WATCH OUT",
+      "pattern": "PATTERN",
+      "change": "CHANGE"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "textDensity": "Text density",
+    "comfortable": "Comfortable",
+    "compact": "Compact",
+    "pinSidebar": "Pin course sidebar",
+    "showExecutionOrder": "Show execution-order bar",
+    "autoFitCanvas": "Auto-fit canvas on step",
+    "reduceMotion": "Reduce motion",
+    "engineNote": "SQL engine: SQLite (WASM) — isolated in-browser sandbox.",
+    "resetProgress": "Reset saved progress",
+    "cancel": "Cancel",
+    "confirmReset": "Confirm reset",
+    "progressCleared": "Learning progress cleared."
+  },
+  "tables": {
+    "title": "Tables & Schema Relationships",
+    "subtitle": "Inspect columns, primary keys, foreign keys, and live records. Click any row to trace related rows across tables.",
+    "databaseLabel": "Database",
+    "animatedLesson": "Animated Tables Lesson",
+    "queryTable": "Query {{table}}",
+    "schemaGraph": "Interactive Schema Graph (drag, zoom & click tables)",
+    "primaryKey": "Primary Key",
+    "foreignKey": "Foreign Key",
+    "sampleRecords": "Sample records (click column header or row)",
+    "clickRowHint": "Click any row to inspect linked records in connected tables.",
+    "focusedRow": "Focused on row id = {{id}}. Related foreign-key records appear below.",
+    "relatedRecords": "Related Records",
+    "noLinkedRows": "No linked rows found."
+  },
+  "practice": {
+    "title": "Isolated SQL Lab",
+    "subtitle": "Runs real SQLite 3 (WebAssembly) safely in your browser. Press Ctrl+Enter to execute.",
+    "schemaHeading": "SQLite Sandbox Schema",
+    "executeQuery": "Execute Query",
+    "resetDb": "Reset DB",
+    "resetSuccess": "Sandbox database reset to canonical ecommerce seed.",
+    "queryOutput": "Query Output",
+    "showPlan": "Show plan",
+    "recentQueries": "Recent Queries",
+    "jumpToEditor": "Jump to editor",
+    "emptyHint": "Run a query to inspect results."
+  },
+  "challenges": {
+    "title": "SQL Challenges",
+    "runCheck": "Run & check answer",
+    "showHint": "Show hint",
+    "hideHint": "Hide hint",
+    "revealSolution": "Reveal solution",
+    "solved": "SOLVED",
+    "hintLabel": "Hint:",
+    "yourOutput": "Your Output",
+    "solvedToast": "Solved: {{title}}!",
+    "editorJump": "Editor"
+  },
+  "cheatsheets": {
+    "title": "SQL Cheatsheets",
+    "subtitle": "One-page reference snippets covering all 9 curriculum chapters. Click copy on any example.",
+    "filterPlaceholder": "Filter clauses or syntax…",
+    "copiedToast": "Copied SQL snippet."
+  },
+  "progress": {
+    "title": "Your Learning Progress",
+    "subtitle": "Progress saves automatically in your browser’s local storage and persists across refreshes.",
+    "courseCompletion": "Course completion",
+    "stepsVisited": "Guided steps visited",
+    "challengesSolved": "Challenges solved",
+    "lessonsOf": "{{done}} / {{total}} lessons",
+    "stepsOf": "of {{total}} total steps",
+    "challengesOf": "of {{total}} SQL challenges",
+    "chapterBreakdown": "Chapter Breakdown",
+    "resetAll": "Reset all progress",
+    "resetToast": "Progress reset.",
+    "certificationBtn": "SQL Certification"
+  },
+  "search": {
+    "resumeRecent": "Resume recent:",
+    "stepLabel": "step {{step}}",
+    "lessonsCount": "Lessons ({{count}})",
+    "stepsCount": "{{count}} steps",
+    "matchingSteps": "Matching steps",
+    "databaseTables": "Database tables",
+    "noMatches": "No matches for “{{query}}”. Try “join”, “window”, “null”, or “orders”."
+  },
+  "notFound": {
+    "code": "HTTP 404 · NO ROWS RETURNED",
+    "title": "Page not found",
+    "body": "That route does not match any lesson or table in the ecommerce curriculum.",
+    "backLearn": "Back to Learn",
+    "inspectTables": "Inspect Tables"
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Error",
+    "dismiss": "Dismiss notification",
+    "rows": "rows",
+    "row": "row",
+    "ms": "ms",
+    "allChangesSaved": "All changes saved"
+  }
+}

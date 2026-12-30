@@ -1,0 +1,43 @@
+{
+  "chapters": {
+    "1": { "title": "தரவுத்தள அடிப்படைகள்", "description": "அட்டவணைகள், வரிசைகள், நெடுவரிசைகள் மற்றும் Keys மூலம் தரவு எவ்வாறு சேமிக்கப்படுகிறது." },
+    "2": { "title": "SELECT வினவல்கள்", "description": "நெடுவரிசைகளைத் தேர்வுசெய்ய, கணக்கிட மற்றும் நகல்களை நீக்கக் கற்றுக்கொள்ளுங்கள்." },
+    "3": { "title": "வடிகட்டல் & வரிசைப்படுத்தல்", "description": "WHERE, AND/OR, NULL, ORDER BY மற்றும் LIMIT பயன்பாடு." },
+    "4": { "title": "SQL Joins", "description": "INNER, LEFT, RIGHT, FULL மற்றும் self-joins மூலம் அட்டவணைகளை இணைக்கவும்." },
+    "5": { "title": "Aggregation", "description": "COUNT, SUM, AVG, MIN, MAX, GROUP BY மற்றும் HAVING." },
+    "6": { "title": "Subqueries & CTEs", "description": "EXISTS, WITH, Recursive CTEs மற்றும் UNION/EXCEPT." },
+    "7": { "title": "Window Functions", "description": "வரிசைகளைச் சுருக்காமல் OVER(), RANK(), LAG() மற்றும் LEAD() பயன்படுத்தவும்." },
+    "8": { "title": "Indexes & செயல்திறன்", "description": "B-tree, Composite Index மற்றும் EXPLAIN QUERY PLAN." },
+    "9": { "title": "Transactions & வடிவமைப்பு", "description": "ACID Transactions மற்றும் Normalization." }
+  },
+  "lessons": {
+    "app-to-db": { "title": "செயலிகள் தரவுத்தளத்துடன் பேசுவது எப்படி", "summary": "shop.app மற்றும் SQLite இடையிலான ஓட்டத்தைப் பாருங்கள்." },
+    "tables-rows-columns": { "title": "அட்டவணைகள், வரிசைகள் & நெடுவரிசைகள்", "summary": "products அட்டவணையின் அமைப்பைப் பாருங்கள்." },
+    "keys-and-relationships": { "title": "Primary Keys & Foreign Keys", "summary": "வாடிக்கையாளர் மற்றும் ஆர்டர் தொடர்புகள்." },
+    "select-columns": { "title": "SELECT மூலம் நெடுவரிசைத் தேர்வு", "summary": "தேவையான நெடுவரிசைகளை மட்டும் எடுங்கள்." },
+    "aliases-and-expressions": { "title": "Alias & கணக்கீட்டு நெடுவரிசைகள்", "summary": "SELECT உள்ளேயே மதிப்புகளைக் கணக்கிடுங்கள்." },
+    "distinct-values": { "title": "DISTINCT மூலம் நகல்களை நீக்குதல்", "summary": "தனித்துவ மதிப்புகளைப் பெறுங்கள்." },
+    "where-conditions": { "title": "WHERE வடிகட்டல்", "summary": "நிபந்தனைகளுக்குப் பொருந்தும் வரிசைகளை மட்டும் காட்டு." },
+    "and-or-null": { "title": "AND, OR, IN & NULL", "summary": "IS NULL மற்றும் COALESCE பயன்பாடு." },
+    "order-and-limit": { "title": "ORDER BY & LIMIT", "summary": "முடிவுகளை வரிசைப்படுத்தி வரம்பிடவும்." },
+    "inner-join": { "title": "INNER JOIN", "summary": "பொருந்தும் வரிசைகளை மட்டும் இணைக்கவும்." },
+    "left-right-full-join": { "title": "LEFT, RIGHT & FULL OUTER JOIN", "summary": "பொருந்தாத வரிசைகளை NULL உடன் காக்கவும்." },
+    "self-and-multi-join": { "title": "பல-அட்டவணை & Self Joins", "summary": "4 அட்டவணைகளை இணைத்து ரசீது உருவாக்குங்கள்." },
+    "aggregate-functions": { "title": "COUNT, SUM, AVG, MIN & MAX", "summary": "மொத்த KPI சுருக்கங்கள்." },
+    "group-by": { "title": "GROUP BY", "summary": "வகை அல்லது வாடிக்கையாளர் வாரியாகக் கணக்கிடுங்கள்." },
+    "having-vs-where": { "title": "HAVING vs WHERE", "summary": "குழுக்களை HAVING மூலம் வடிகட்டுங்கள்." },
+    "subqueries": { "title": "Subqueries & EXISTS", "summary": "உள் வினவல்கள் மூலம் வடிகட்டுங்கள்." },
+    "ctes": { "title": "CTEs (WITH)", "summary": "சிக்கலான வினவல்களைப் படிப்படியாக எழுதுங்கள்." },
+    "recursive-ctes-sets": { "title": "Recursive CTEs & Set Ops", "summary": "WITH RECURSIVE, UNION மற்றும் EXCEPT." },
+    "window-over-partition": { "title": "OVER() & PARTITION BY", "summary": "வரிசைகளைக் குலைக்காமல் சராசரி கணக்கிடுங்கள்." },
+    "ranking-functions": { "title": "ROW_NUMBER, RANK & DENSE_RANK", "summary": "தரவரிசை மற்றும் Top 1 per group." },
+    "running-totals-lag-lead": { "title": "Running totals, LAG & LEAD", "summary": "தொடர் வருவாய் மற்றும் முந்தைய ஆர்டர் ஒப்பீடு." },
+    "btree-indexes": { "title": "B-tree Indexes", "summary": "விரைவான O(log n) தேடல்." },
+    "composite-and-cost": { "title": "Composite Index & செலவு", "summary": "இடது-முன்னொட்டு விதி." },
+    "explain-query-plan": { "title": "EXPLAIN QUERY PLAN", "summary": "SCAN மற்றும் SEARCH INDEX ஒப்பீடு." },
+    "insert-update-delete": { "title": "பாதுகாப்பான INSERT, UPDATE, DELETE", "summary": "WHERE இல்லாத மாற்றங்களைத் தவிர்க்கவும்." },
+    "transactions-acid": { "title": "Atomic Transactions (ACID)", "summary": "BEGIN, COMMIT, ROLLBACK." },
+    "normalization-design": { "title": "Normalization & வடிவமைப்பு", "summary": "1NF, 2NF, 3NF கோட்பாடுகள்." }
+  },
+  "steps": {}
+}

@@ -1,0 +1,43 @@
+{
+  "chapters": {
+    "1": { "title": "डेटाबेस मूल बातें", "description": "ऐप कैसे टेबल, पंक्तियों, कॉलम और Keys में डेटा संग्रहीत करते हैं।" },
+    "2": { "title": "SELECT क्वेरीज़", "description": "कॉलम चुनें, मान की गणना करें, alias लगाएँ और डुप्लिकेट हटाएँ।" },
+    "3": { "title": "फ़िल्टरिंग और सॉर्टिंग", "description": "WHERE, AND/OR, NULL-सुरक्षित शर्तें, ORDER BY और LIMIT से डेटा सीमित करें।" },
+    "4": { "title": "SQL Joins", "description": "INNER, LEFT, RIGHT, FULL और self-joins से संबंधित टेबल जोड़ें।" },
+    "5": { "title": "Aggregation", "description": "COUNT, SUM, AVG, MIN, MAX, GROUP BY और HAVING से सारांश निकालें।" },
+    "6": { "title": "Subqueries और CTEs", "description": "जटिल प्रश्नों को Subqueries, EXISTS, CTEs और Recursive क्वेरीज़ में तोड़ें।" },
+    "7": { "title": "Window Functions", "description": "पंक्तियाँ घटाए बिना रैंकिंग, रनिंग टोटल और LAG/LEAD की तुलना करें।" },
+    "8": { "title": "Indexes और प्रदर्शन", "description": "B-tree इंडेक्स, Composite इंडेक्स और EXPLAIN QUERY PLAN समझें।" },
+    "9": { "title": "Transactions और डिज़ाइन", "description": "सुरक्षित बदलाव, ACID Transactions और Normalization सीखें।" }
+  },
+  "lessons": {
+    "app-to-db": { "title": "ऐप डेटाबेस से कैसे बात करते हैं", "summary": "एक अनुरोध को storefront से SQLite और वापस UI तक देखें।" },
+    "tables-rows-columns": { "title": "टेबल, पंक्तियाँ और कॉलम", "summary": "products टेबल की संरचना को समझें।" },
+    "keys-and-relationships": { "title": "Primary Key और Foreign Key", "summary": "ग्राहकों और ऑर्डरों के बीच संबंध समझें।" },
+    "select-columns": { "title": "SELECT से कॉलम चुनना", "summary": "केवल आवश्यक कॉलम चुनें।" },
+    "aliases-and-expressions": { "title": "Alias और गणना किए गए कॉलम", "summary": "SELECT में गणना और लेबल बनाएँ।" },
+    "distinct-values": { "title": "DISTINCT से डुप्लिकेट हटाना", "summary": "अद्वितीय मानों की सूची प्राप्त करें।" },
+    "where-conditions": { "title": "WHERE से पंक्तियाँ फ़िल्टर करना", "summary": "शर्तों के आधार पर डेटा छाँटें।" },
+    "and-or-null": { "title": "AND, OR, IN और NULL", "summary": "कोष्ठक और IS NULL का सही उपयोग करें।" },
+    "order-and-limit": { "title": "ORDER BY और LIMIT से सॉर्टिंग", "summary": "परिणामों को क्रमबद्ध और सीमित करें।" },
+    "inner-join": { "title": "INNER JOIN", "summary": "समान Keys पर ग्राहक और ऑर्डर जोड़ें।" },
+    "left-right-full-join": { "title": "LEFT, RIGHT और FULL OUTER JOIN", "summary": "असंबद्ध रिकॉर्ड को NULL के साथ सुरक्षित रखें।" },
+    "self-and-multi-join": { "title": "मल्टी-टेबल और Self Join", "summary": "4 टेबलों से पूरी रसीद और कर्मचारी पदानुक्रम बनाएँ।" },
+    "aggregate-functions": { "title": "COUNT, SUM, AVG, MIN और MAX", "summary": "KPI सारांश की गणना करें।" },
+    "group-by": { "title": "GROUP BY से समूहीकरण", "summary": "श्रेणी या ग्राहक के अनुसार डेटा जोड़ें।" },
+    "having-vs-where": { "title": "HAVING बनाम WHERE", "summary": "समूह फ़िल्टर करने के लिए HAVING का उपयोग करें।" },
+    "subqueries": { "title": "Subqueries और EXISTS", "summary": "एक क्वेरी के भीतर दूसरी क्वेरी चलाएँ।" },
+    "ctes": { "title": "Common Table Expressions (WITH)", "summary": "जटिल क्वेरी को पठनीय चरणों में बाँटें।" },
+    "recursive-ctes-sets": { "title": "Recursive CTEs और सेट ऑपरेशन", "summary": "WITH RECURSIVE, UNION और EXCEPT का उपयोग करें।" },
+    "window-over-partition": { "title": "OVER() और PARTITION BY", "summary": "सभी पंक्तियाँ रखते हुए श्रेणी औसत निकालें।" },
+    "ranking-functions": { "title": "ROW_NUMBER, RANK और DENSE_RANK", "summary": "लीडरबोर्ड और Top N प्रति समूह हल करें।" },
+    "running-totals-lag-lead": { "title": "Running Totals, LAG और LEAD", "summary": "संचयी राजस्व और पिछले ऑर्डर से तुलना करें।" },
+    "btree-indexes": { "title": "B-tree Index कैसे काम करता है", "summary": "लघुगणकीय खोज की गति समझें।" },
+    "composite-and-cost": { "title": "Composite Index और लेखन लागत", "summary": "leftmost-prefix नियम और ट्रेडऑफ़ सीखें।" },
+    "explain-query-plan": { "title": "EXPLAIN QUERY PLAN पढ़ना", "summary": "SCAN बनाम SEARCH USING INDEX देखें।" },
+    "insert-update-delete": { "title": "सुरक्षित INSERT, UPDATE और DELETE", "summary": "WHERE की अनिवार्यता और सुरक्षित बदलाव सीखें।" },
+    "transactions-acid": { "title": "Atomic Transactions (ACID)", "summary": "BEGIN, COMMIT और ROLLBACK से डेटा सुरक्षित रखें।" },
+    "normalization-design": { "title": "Normalization और स्कीमा डिज़ाइन", "summary": "डुप्लिकेट डेटा हटाकर स्वच्छ स्कीमा बनाएँ।" }
+  },
+  "steps": {}
+}

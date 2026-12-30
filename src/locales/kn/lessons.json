@@ -1,0 +1,43 @@
+{
+  "chapters": {
+    "1": { "title": "ಡೇಟಾಬೇಸ್ ಮೂಲಭೂತಗಳು", "description": "ಕೋಷ್ಟಕಗಳು, ಸಾಲುಗಳು, ಕಾಲಮ್‌ಗಳು ಮತ್ತು Keys ಮೂಲಕ ಡೇಟಾ ಸಂಗ್ರಹಣೆ." },
+    "2": { "title": "SELECT ಕ್ವೆರಿಗಳು", "description": "ಕಾಲಮ್ ಆಯ್ಕೆ, ಲೆಕ್ಕಾಚಾರಗಳು, alias ಮತ್ತು DISTINCT." },
+    "3": { "title": "ಫಿಲ್ಟರಿಂಗ್ & ವಿಂಗಡಣೆ", "description": "WHERE, AND/OR, NULL, ORDER BY ಮತ್ತು LIMIT." },
+    "4": { "title": "SQL Joins", "description": "INNER, LEFT, RIGHT, FULL ಮತ್ತು self-joins." },
+    "5": { "title": "Aggregation", "description": "COUNT, SUM, AVG, MIN, MAX, GROUP BY ಮತ್ತು HAVING." },
+    "6": { "title": "Subqueries & CTEs", "description": "EXISTS, WITH, Recursive CTEs ಮತ್ತು UNION/EXCEPT." },
+    "7": { "title": "Window Functions", "description": "OVER(), PARTITION BY, RANK, LAG ಮತ್ತು LEAD." },
+    "8": { "title": "Indexes & ಕಾರ್ಯಕ್ಷಮತೆ", "description": "B-tree, Composite Index ಮತ್ತು EXPLAIN QUERY PLAN." },
+    "9": { "title": "Transactions & ವಿನ್ಯಾಸ", "description": "ACID Transactions ಮತ್ತು Normalization." }
+  },
+  "lessons": {
+    "app-to-db": { "title": "ಆ್ಯಪ್‌ಗಳು ಡೇಟಾಬೇಸ್‌ನೊಂದಿಗೆ ಹೇಗೆ ಸಂವಹನ ನಡೆಸುತ್ತವೆ", "summary": "shop.app ನಿಂದ SQLite ಗೆ ವಿನಂತಿಯ ಹರಿವು." },
+    "tables-rows-columns": { "title": "ಕೋಷ್ಟಕಗಳು, ಸಾಲುಗಳು & ಕಾಲಮ್‌ಗಳು", "summary": "products ಕೋಷ್ಟಕದ ರಚನೆ." },
+    "keys-and-relationships": { "title": "Primary Keys & Foreign Keys", "summary": "ಗ್ರಾಹಕ ಮತ್ತು ಆರ್ಡರ್ ಸಂಬಂಧಗಳು." },
+    "select-columns": { "title": "SELECT ಮೂಲಕ ಕಾಲಮ್ ಆಯ್ಕೆ", "summary": "ಅಗತ್ಯವಿರುವ ಕಾಲಮ್‌ಗಳನ್ನು ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ." },
+    "aliases-and-expressions": { "title": "Aliases & ಲೆಕ್ಕಾಚಾರಗಳು", "summary": "SELECT ಒಳಗೆ ಮೌಲ್ಯಗಳನ್ನು ಲೆಕ್ಕಹಾಕಿ." },
+    "distinct-values": { "title": "DISTINCT", "summary": "ಅನನ್ಯ ಮೌಲ್ಯಗಳನ್ನು ಪಡೆಯಿರಿ." },
+    "where-conditions": { "title": "WHERE ಫಿಲ್ಟರಿಂಗ್", "summary": "ಷರತ್ತುಗಳಿಗೆ ಹೊಂದಿಕೆಯಾಗುವ ಸಾಲುಗಳನ್ನು ಉಳಿಸಿ." },
+    "and-or-null": { "title": "AND, OR, IN & NULL", "summary": "IS NULL ಮತ್ತು COALESCE ಬಳಕೆ." },
+    "order-and-limit": { "title": "ORDER BY & LIMIT", "summary": "ಫಲಿತಾಂಶಗಳನ್ನು ವಿಂಗಡಿಸಿ ಮಿತಿಗೊಳಿಸಿ." },
+    "inner-join": { "title": "INNER JOIN", "summary": "ಹೊಂದಿಕೆಯಾದ ಜೋಡಿಗಳನ್ನು ಸೇರಿಸಿ." },
+    "left-right-full-join": { "title": "LEFT, RIGHT & FULL OUTER JOIN", "summary": "ಹೊಂದಿಕೆಯಾಗದ ಸಾಲುಗಳನ್ನು NULL ನೊಂದಿಗೆ ಉಳಿಸಿ." },
+    "self-and-multi-join": { "title": "ಮಲ್ಟಿ-ಟೇಬಲ್ & Self Joins", "summary": "4 ಕೋಷ್ಟಕಗಳಿಂದ ರಸೀದಿ ಮತ್ತು ಉದ್ಯೋಗಿ ಕ್ರಮ." },
+    "aggregate-functions": { "title": "COUNT, SUM, AVG, MIN & MAX", "summary": "KPI ಸಾರಾಂಶ ಲೆಕ್ಕಾಚಾರ." },
+    "group-by": { "title": "GROUP BY", "summary": "ವರ್ಗದ ಪ್ರಕಾರ ಗುಂಪು ಮಾಡಿ." },
+    "having-vs-where": { "title": "HAVING vs WHERE", "summary": "ಗುಂಪುಗಳನ್ನು HAVING ನಿಂದ ಫಿಲ್ಟರ್ ಮಾಡಿ." },
+    "subqueries": { "title": "Subqueries & EXISTS", "summary": "ಒಳಗಿನ ಕ್ವೆರಿ ಮೂಲಕ ಫಿಲ್ಟರ್ ಮಾಡಿ." },
+    "ctes": { "title": "CTEs (WITH)", "summary": "ಕ್ಲಿಷ್ಟ ಕ್ವೆರಿಗಳನ್ನು ಹಂತಗಳಾಗಿ ವಿಭಜಿಸಿ." },
+    "recursive-ctes-sets": { "title": "Recursive CTEs & Set Ops", "summary": "WITH RECURSIVE, UNION ಮತ್ತು EXCEPT." },
+    "window-over-partition": { "title": "OVER() & PARTITION BY", "summary": "ಸಾಲುಗಳನ್ನು ಉಳಿಸಿ ವರ್ಗ ಸರಾಸರಿ ಲೆಕ್ಕಹಾಕಿ." },
+    "ranking-functions": { "title": "ROW_NUMBER, RANK & DENSE_RANK", "summary": "ಲೀಡರ್‌ಬೋರ್ಡ್ ಮತ್ತು Top 1 per group." },
+    "running-totals-lag-lead": { "title": "Running totals, LAG & LEAD", "summary": "ಸಂಚಿತ ಆದಾಯ ಮತ್ತು ಹಿಂದಿನ ಆರ್ಡರ್ ಹೋಲಿಕೆ." },
+    "btree-indexes": { "title": "B-tree Indexes", "summary": "ವೇಗದ O(log n) ಹುಡುಕಾಟ." },
+    "composite-and-cost": { "title": "Composite Index & ವೆಚ್ಚ", "summary": "leftmost-prefix ನಿಯಮ." },
+    "explain-query-plan": { "title": "EXPLAIN QUERY PLAN", "summary": "SCAN vs SEARCH USING INDEX." },
+    "insert-update-delete": { "title": "ಸುರಕ್ಷಿತ INSERT, UPDATE, DELETE", "summary": "WHERE ಇಲ್ಲದೆ ಬದಲಾವಣೆ ತಪ್ಪಿಸಿ." },
+    "transactions-acid": { "title": "Atomic Transactions (ACID)", "summary": "BEGIN, COMMIT, ROLLBACK." },
+    "normalization-design": { "title": "Normalization & ವಿನ್ಯಾಸ", "summary": "ಸ್ವಚ್ಛ ಸ್ಕೀಮಾ ವಿನ್ಯಾಸ." }
+  },
+  "steps": {}
+}

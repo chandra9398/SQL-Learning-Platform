@@ -1,0 +1,171 @@
+{
+  "brandFirst": "Structured",
+  "brandAccent": "Queries",
+  "tagline": "SQL ഘട്ടം ഘട്ടമായി പഠിക്കൂ",
+  "nav": {
+    "learn": "പഠിക്കുക",
+    "tables": "പട്ടികകൾ",
+    "practice": "പരിശീലനം",
+    "cheatsheets": "ചീറ്റ്ഷീറ്റ്",
+    "challenges": "വെല്ലുവിളികൾ",
+    "progress": "പുരോഗതി",
+    "certification": "SQL സർട്ടിഫിക്കേഷൻ"
+  },
+  "header": {
+    "searchShort": "പാഠങ്ങൾ തിരയുക…",
+    "searchPlaceholder": "പാഠങ്ങൾ, ഘട്ടങ്ങൾ, പട്ടികകൾ തിരയുക…",
+    "settings": "ക്രമീകരണങ്ങൾ",
+    "language": "ഭാഷ",
+    "theme": "തീം",
+    "selectLanguage": "ഭാഷ തിരഞ്ഞെടുക്കുക",
+    "sqlUnchangedNote": "SQL വാക്യഘടന, Table, Column പേരുകൾ ഇംഗ്ലീഷിൽ തന്നെയായിരിക്കും."
+  },
+  "drawer": {
+    "curriculum": "SQL പാഠ്യപദ്ധതി",
+    "chaptersLessons": "{{chapters}} അധ്യായങ്ങൾ · {{lessons}} പാഠങ്ങൾ",
+    "filterLessons": "പാഠങ്ങൾ ഫിൽട്ടർ ചെയ്യുക…",
+    "schemaExplorer": "സ്കീമ & പട്ടികകൾ",
+    "ready": "തയ്യാർ",
+    "pinSidebar": "സൈഡ്ബാർ പിൻ ചെയ്യുക",
+    "unpinSidebar": "സൈഡ്ബാർ അൺപിൻ ചെയ്യുക",
+    "close": "അടയ്ക്കുക"
+  },
+  "canvas": {
+    "zoneDatabase": "ഡാറ്റാബേസ്",
+    "zoneResult": "ക്വറി ഫലം",
+    "zoneApp": "ആപ്പ്",
+    "hintPanZoom": "നീക്കാൻ വലിക്കുക · സൂം ചെയ്യാൻ സ്ക്രോൾ ചെയ്യുക",
+    "autoplay": "ഓട്ടോപ്ലേ",
+    "pause": "താൽക്കാലികം നിർത്തുക",
+    "replay": "വീണ്ടും കാണുക",
+    "resetView": "പുനഃസജ്ജമാക്കുക",
+    "zoomIn": "സൂം ഇൻ",
+    "zoomOut": "സൂം ഔട്ട്",
+    "row": "വരി",
+    "rows": "വരികൾ",
+    "empty": "ശൂന്യം",
+    "waitingQuery": "SELECT ക്വറിക്കായി കാത്തിരിക്കുന്നു…",
+    "zeroRows": "0 വരികൾ ലഭിച്ചു."
+  },
+  "stepCard": {
+    "stepOf": "ഘട്ടം {{current}} / {{total}}",
+    "back": "പിന്നിലേക്ക്",
+    "next": "അടുത്തത്",
+    "nextLesson": "അടുത്ത പാഠം",
+    "replay": "വീണ്ടും",
+    "resultSet": "ഫല സെറ്റ്",
+    "noQuery": "ക്വറി ഇല്ല",
+    "runsAs": "പ്രവർത്തന ക്രമം",
+    "openInSqlLab": "SQL ലാബിൽ തുറക്കുക",
+    "noQueryStep": "ഈ ഘട്ടത്തിൽ ക്വറി പ്രവർത്തിപ്പിച്ചിട്ടില്ല.",
+    "zeroRowsClean": "ക്വറി വിജയകരമായി പ്രവർത്തിച്ച് 0 വരികൾ നൽകി.",
+    "tags": {
+      "concept": "ആശയം",
+      "query": "ക്വറി",
+      "result": "ഫലം",
+      "warn": "ശ്രദ്ധിക്കുക",
+      "pattern": "മാതൃക",
+      "change": "മാറ്റം"
+    }
+  },
+  "settings": {
+    "title": "ക്രമീകരണങ്ങൾ",
+    "textDensity": "ടെക്സ്റ്റ് സാന്ദ്രത",
+    "comfortable": "സൗകര്യപ്രദം",
+    "compact": "ചുരുങ്ങിയത്",
+    "pinSidebar": "സൈഡ്ബാർ പിൻ ചെയ്യുക",
+    "showExecutionOrder": "പ്രവർത്തന ക്രമ ബാർ കാണിക്കുക",
+    "autoFitCanvas": "ഓട്ടോ-ഫിറ്റ് ക്യാൻവാസ്",
+    "reduceMotion": "ആനിമേഷൻ കുറയ്ക്കുക",
+    "engineNote": "SQL എഞ്ചിൻ: SQLite (WASM) — സുരക്ഷിത ബ്രൗസർ സാൻഡ്ബോക്സ്.",
+    "resetProgress": "പുരോഗതി മായ്ക്കുക",
+    "cancel": "റദ്ദാക്കുക",
+    "confirmReset": "സ്ഥിരീകരിക്കുക",
+    "progressCleared": "പുരോഗതി മായ്ച്ചു."
+  },
+  "tables": {
+    "title": "ഡാറ്റാബേസ് പട്ടികകളും ബന്ധങ്ങളും",
+    "subtitle": "Columns, Primary Keys, Foreign Keys, റെക്കോർഡുകൾ എന്നിവ കാണുക.",
+    "databaseLabel": "ഡാറ്റാബേസ്",
+    "animatedLesson": "പട്ടികകളുടെ പാഠം",
+    "queryTable": "{{table}} ക്വറി ചെയ്യുക",
+    "schemaGraph": "സ്കീമ ഗ്രാഫ്",
+    "primaryKey": "Primary Key",
+    "foreignKey": "Foreign Key",
+    "sampleRecords": "മാതൃകാ റെക്കോർഡുകൾ",
+    "clickRowHint": "ബന്ധപ്പെട്ട റെക്കോർഡുകൾ കാണാൻ ഒരു വരിയിൽ ക്ലിക്ക് ചെയ്യുക.",
+    "focusedRow": "വരി id = {{id}} തിരഞ്ഞെടുത്തു.",
+    "relatedRecords": "ബന്ധപ്പെട്ട റെക്കോർഡുകൾ",
+    "noLinkedRows": "ബന്ധപ്പെട്ട റെക്കോർഡുകൾ ഇല്ല."
+  },
+  "practice": {
+    "title": "SQL ലാബ്",
+    "subtitle": "ബ്രൗസറിൽ തന്നെ SQLite 3 പ്രവർത്തിക്കുന്നു. Ctrl+Enter അമർത്തി റൺ ചെയ്യുക.",
+    "schemaHeading": "SQLite സ്കീമ",
+    "executeQuery": "ക്വറി പ്രവർത്തിപ്പിക്കുക",
+    "resetDb": "DB പുനഃസജ്ജമാക്കുക",
+    "resetSuccess": "ഡാറ്റാബേസ് പുനഃസജ്ജമാക്കി.",
+    "queryOutput": "ക്വറി ഫലം",
+    "showPlan": "പ്ലാൻ കാണിക്കുക",
+    "recentQueries": "സമീപകാല ക്വറികൾ",
+    "jumpToEditor": "എഡിറ്ററിലേക്ക് പോകുക",
+    "emptyHint": "ഫലം കാണാൻ ക്വറി പ്രവർത്തിപ്പിക്കുക."
+  },
+  "challenges": {
+    "title": "SQL വെല്ലുവിളികൾ",
+    "runCheck": "റൺ ചെയ്ത് പരിശോധിക്കുക",
+    "showHint": "സൂചന കാണിക്കുക",
+    "hideHint": "സൂചന മറയ്ക്കുക",
+    "revealSolution": "ഉത്തരം കാണിക്കുക",
+    "solved": "പരിഹരിച്ചു",
+    "hintLabel": "സൂചന:",
+    "yourOutput": "നിങ്ങളുടെ ഫലം",
+    "solvedToast": "പരിഹരിച്ചു: {{title}}!",
+    "editorJump": "എഡിറ്റർ"
+  },
+  "cheatsheets": {
+    "title": "SQL ചീറ്റ്ഷീറ്റ്",
+    "subtitle": "9 അധ്യായങ്ങളുടെ സംഗ്രഹം.",
+    "filterPlaceholder": "ക്ലോസുകൾ തിരയുക…",
+    "copiedToast": "SQL പകർത്തി."
+  },
+  "progress": {
+    "title": "നിങ്ങളുടെ പഠന പുരോഗതി",
+    "subtitle": "പുരോഗതി ബ്രൗസറിൽ സ്വയമേവ സംരക്ഷിക്കപ്പെടുന്നു.",
+    "courseCompletion": "കോഴ്സ് പൂർത്തീകരണം",
+    "stepsVisited": "കണ്ട ഘട്ടങ്ങൾ",
+    "challengesSolved": "പരിഹരിച്ച വെല്ലുവിളികൾ",
+    "lessonsOf": "{{done}} / {{total}} പാഠങ്ങൾ",
+    "stepsOf": "ആകെ {{total}} ഘട്ടങ്ങളിൽ",
+    "challengesOf": "ആകെ {{total}} വെല്ലുവിളികളിൽ",
+    "chapterBreakdown": "അധ്യായങ്ങളുടെ വിശദാംശം",
+    "resetAll": "പുനഃസജ്ജമാക്കുക",
+    "resetToast": "പുരോഗതി പുനഃസജ്ജമാക്കി.",
+    "certificationBtn": "SQL സർട്ടിഫിക്കേഷൻ"
+  },
+  "search": {
+    "resumeRecent": "തുടരുക:",
+    "stepLabel": "ഘട്ടം {{step}}",
+    "lessonsCount": "പാഠങ്ങൾ ({{count}})",
+    "stepsCount": "{{count}} ഘട്ടങ്ങൾ",
+    "matchingSteps": "പൊരുത്തമുള്ള ഘട്ടങ്ങൾ",
+    "databaseTables": "പട്ടികകൾ",
+    "noMatches": "“{{query}}” നായി ഫലങ്ങളില്ല."
+  },
+  "notFound": {
+    "code": "HTTP 404",
+    "title": "പേജ് കണ്ടെത്തിയില്ല",
+    "body": "ഈ വിലാസം ഒരു പാഠവുമായും പൊരുത്തപ്പെടുന്നില്ല.",
+    "backLearn": "മടങ്ങുക",
+    "inspectTables": "പട്ടികകൾ"
+  },
+  "common": {
+    "loading": "ലോഡ് ചെയ്യുന്നു…",
+    "error": "പിശക്",
+    "dismiss": "അടയ്ക്കുക",
+    "rows": "വരികൾ",
+    "row": "വരി",
+    "ms": "ms",
+    "allChangesSaved": "എല്ലാ മാറ്റങ്ങളും സംരക്ഷിച്ചു"
+  }
+}

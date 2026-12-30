@@ -1,0 +1,58 @@
+{
+  "certificateOfAchievement": "उपलब्धि प्रमाणपत्र",
+  "title": "SQL प्रोफेशनल सर्टिफिकेट",
+  "certifyThat": "यह प्रमाणित किया जाता है कि",
+  "body": "ने SQL प्रोफेशनल सर्टिफिकेशन परीक्षा सफलतापूर्वक उत्तीर्ण की है और SQL क्वेरी, Relational Database, डेटा पुनर्प्राप्ति, JOINs, Aggregation, Subqueries और उन्नत SQL संचालन में दक्षता का प्रदर्शन किया है।",
+  "scoreLabel": "स्कोर",
+  "percentageLabel": "प्रतिशत",
+  "issuedLabel": "जारी तिथि",
+  "authorizedSignature": "अधिकृत डिजिटल हस्ताक्षर",
+  "boardName": "स्वतंत्र शिक्षण मंच मूल्यांकन बोर्ड",
+  "scanToVerify": "ऑनलाइन सत्यापित करने के लिए स्कैन करें",
+  "certificateIdLabel": "प्रमाणपत्र ID",
+  "verificationCodeLabel": "सत्यापन कोड",
+  "disclaimer": "स्वतंत्र शैक्षिक प्रमाणपत्र · सरकारी या विश्वविद्यालय मान्यता प्राप्त नहीं",
+  "actions": {
+    "downloadPdf": "PDF डाउनलोड",
+    "renderingPdf": "PDF बन रही है…",
+    "downloadPng": "PNG डाउनलोड",
+    "renderingPng": "PNG बन रही है…",
+    "print": "प्रिंट",
+    "copyVerifyLink": "सत्यापन लिंक कॉपी करें",
+    "share": "साझा करें",
+    "addToLinkedIn": "LinkedIn में जोड़ें",
+    "verifyPage": "सत्यापन पृष्ठ",
+    "languageLabel": "प्रमाणपत्र भाषा",
+    "bilingualEnTe": "English + తెలుగు (द्विभाषी)"
+  },
+  "toasts": {
+    "pngSuccess": "प्रमाणपत्र PNG डाउनलोड हुआ!",
+    "pdfSuccess": "उच्च-रिज़ॉल्यूशन लैंडस्केप A4 PDF डाउनलोड हुई!",
+    "pngError": "PNG निर्यात विफल रहा।",
+    "pdfError": "PDF निर्यात विफल रहा।",
+    "copiedLink": "सत्यापन लिंक कॉपी किया गया!",
+    "copiedField": "{{label}} कॉपी किया गया।"
+  },
+  "linkedin": {
+    "title": "LinkedIn प्रोफ़ाइल में जोड़ें",
+    "instructions": "LinkedIn → Profile → Add licenses & certifications खोलें और यह विवरण दर्ज करें:",
+    "name": "नाम",
+    "issuer": "जारीकर्ता संस्था",
+    "issueDate": "जारी तिथि",
+    "credentialId": "क्रेडेंशियल ID",
+    "credentialUrl": "क्रेडेंशियल URL"
+  },
+  "verify": {
+    "loading": "सत्यापन किया जा रहा है…",
+    "validBadge": "सत्यापित और वैध प्रमाणपत्र",
+    "earnedPrefix": "अर्जित प्रमाणपत्र:",
+    "issuedBy": "जारीकर्ता",
+    "statusLabel": "स्थिति",
+    "scoreLabel": "परीक्षा स्कोर",
+    "issuerLabel": "जारीकर्ता मंच",
+    "privacyNote": "अभ्यर्थी का ईमेल और फ़ोन नंबर सार्वजनिक सत्यापन में साझा नहीं किया जाता।",
+    "notFoundTitle": "प्रमाणपत्र नहीं मिला",
+    "notFoundBody": "ID {{id}} किसी वैध प्रमाणपत्र से मेल नहीं खाती।",
+    "backDashboard": "प्रमाणन डैशबोर्ड पर जाएँ"
+  }
+}

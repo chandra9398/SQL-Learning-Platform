@@ -1,0 +1,58 @@
+{
+  "certificateOfAchievement": "CERTIFICATE OF ACHIEVEMENT",
+  "title": "SQL PROFESSIONAL CERTIFICATE",
+  "certifyThat": "This is to certify that",
+  "body": "has successfully completed the SQL Professional Certification Examination and demonstrated proficiency in SQL querying, relational database concepts, data retrieval, joins, aggregation, subqueries, and advanced SQL operations.",
+  "scoreLabel": "Score",
+  "percentageLabel": "Percentage",
+  "issuedLabel": "Issued",
+  "authorizedSignature": "Authorized Digital Signature",
+  "boardName": "Independent Learning Platform Assessment Board",
+  "scanToVerify": "Scan to verify online",
+  "certificateIdLabel": "Certificate ID",
+  "verificationCodeLabel": "Verification Code",
+  "disclaimer": "Independent educational certificate · Not government- or university-accredited",
+  "actions": {
+    "downloadPdf": "Download PDF",
+    "renderingPdf": "Rendering PDF…",
+    "downloadPng": "Download PNG",
+    "renderingPng": "Rendering PNG…",
+    "print": "Print",
+    "copyVerifyLink": "Copy Verify Link",
+    "share": "Share",
+    "addToLinkedIn": "Add to LinkedIn",
+    "verifyPage": "Verify Page",
+    "languageLabel": "Certificate language",
+    "bilingualEnTe": "English + తెలుగు (Bilingual)"
+  },
+  "toasts": {
+    "pngSuccess": "Certificate PNG downloaded!",
+    "pdfSuccess": "High-resolution landscape A4 PDF downloaded!",
+    "pngError": "Failed to export PNG.",
+    "pdfError": "Failed to export PDF.",
+    "copiedLink": "Verification URL copied to clipboard!",
+    "copiedField": "Copied {{label}}."
+  },
+  "linkedin": {
+    "title": "Add to LinkedIn Profile",
+    "instructions": "Open LinkedIn → Profile → Add profile section → Recommended → Add licenses & certifications, then enter:",
+    "name": "Name",
+    "issuer": "Issuing organization",
+    "issueDate": "Issue date",
+    "credentialId": "Credential ID",
+    "credentialUrl": "Credential URL"
+  },
+  "verify": {
+    "loading": "Verifying certificate ID against issuer registry…",
+    "validBadge": "Verified & Valid Credential",
+    "earnedPrefix": "Earned the",
+    "issuedBy": "issued by",
+    "statusLabel": "Status",
+    "scoreLabel": "Examination Score",
+    "issuerLabel": "Issuing Platform",
+    "privacyNote": "Candidate email addresses and phone numbers are strictly excluded from public verification.",
+    "notFoundTitle": "Certificate Not Found",
+    "notFoundBody": "ID {{id}} does not match any genuinely issued certificate.",
+    "backDashboard": "Go to Certification Dashboard"
+  }
+}

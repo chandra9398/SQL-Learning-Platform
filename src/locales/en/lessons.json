@@ -1,0 +1,43 @@
+{
+  "chapters": {
+    "1": { "title": "Database Fundamentals", "description": "How applications store structured records in tables, rows, columns, and connected keys." },
+    "2": { "title": "SELECT Queries", "description": "Choose columns, compute derived expressions, alias fields, and eliminate duplicates." },
+    "3": { "title": "Filtering and Sorting", "description": "Narrow results with WHERE, Boolean logic, NULL-safe predicates, ORDER BY, and LIMIT." },
+    "4": { "title": "SQL Joins", "description": "Combine normalized tables across foreign keys with INNER, LEFT, RIGHT, FULL, and self-joins." },
+    "5": { "title": "Aggregation", "description": "Collapse rows into summaries using COUNT, SUM, AVG, MIN, MAX, GROUP BY, and HAVING." },
+    "6": { "title": "Subqueries and CTEs", "description": "Break complex questions into nested queries, EXISTS checks, CTEs, recursive trees, and sets." },
+    "7": { "title": "Window Functions", "description": "Rank, partition, accumulate running totals, and compare neighboring rows without collapsing them." },
+    "8": { "title": "Indexes and Query Performance", "description": "Understand B-tree lookups, composite index order, write tradeoffs, and query plans." },
+    "9": { "title": "Transactions and Database Design", "description": "Modify rows safely, keep operations atomic with transactions, and normalize schemas." }
+  },
+  "lessons": {
+    "app-to-db": { "title": "How apps talk to databases", "summary": "Follow a single request from an e-commerce storefront to SQLite and back into UI tiles." },
+    "tables-rows-columns": { "title": "Tables, rows & columns", "summary": "Inspect the anatomy of the products table before copying its rows into shop.app." },
+    "keys-and-relationships": { "title": "Primary keys & foreign keys", "summary": "See how customers connect to orders through matching integer IDs instead of repeated text." },
+    "select-columns": { "title": "Picking columns with SELECT", "summary": "Project only the columns your screen needs instead of always pulling SELECT *." },
+    "aliases-and-expressions": { "title": "Aliases & calculated columns", "summary": "Compute line values, sale prices, and human-friendly labels right inside SELECT." },
+    "distinct-values": { "title": "Deduplicating with DISTINCT", "summary": "Collapse repeated values into unique lists for dropdowns, filters, and counts." },
+    "where-conditions": { "title": "Filtering rows with WHERE", "summary": "Keep only the rows that pass a condition before anything reaches your app UI." },
+    "and-or-null": { "title": "AND, OR, IN & handling NULL", "summary": "Combine predicates safely with parentheses and avoid the classic = NULL trap." },
+    "order-and-limit": { "title": "Sorting with ORDER BY & LIMIT", "summary": "Rank top-rated products, newest orders, and paginated slices deterministically." },
+    "inner-join": { "title": "INNER JOIN", "summary": "Pair customers with their orders across matching keys—and notice who disappears." },
+    "left-right-full-join": { "title": "LEFT, RIGHT & FULL OUTER JOIN", "summary": "Keep unmatched records by filling missing partner columns with NULL." },
+    "self-and-multi-join": { "title": "Multi-table & self joins", "summary": "Chain 4 tables into a complete order receipt and join employees to themselves." },
+    "aggregate-functions": { "title": "COUNT, SUM, AVG, MIN & MAX", "summary": "Roll entire tables into single executive KPI metrics with aggregate functions." },
+    "group-by": { "title": "Grouping rows with GROUP BY", "summary": "Bucket rows by category, city, or customer to compute per-group metrics." },
+    "having-vs-where": { "title": "Filtering groups with HAVING", "summary": "Know when a condition belongs in WHERE (rows) vs HAVING (aggregated buckets)." },
+    "subqueries": { "title": "Scalar, list & EXISTS subqueries", "summary": "Nest one query inside another to filter against computed averages or check existence." },
+    "ctes": { "title": "Common Table Expressions (WITH)", "summary": "Name intermediate query steps with WITH so complex analytics read top-to-bottom." },
+    "recursive-ctes-sets": { "title": "Recursive CTEs & set operations", "summary": "Traverse org hierarchies with WITH RECURSIVE and combine result sets with UNION and EXCEPT." },
+    "window-over-partition": { "title": "OVER() & PARTITION BY", "summary": "Compute category averages and shares while keeping every individual product row intact." },
+    "ranking-functions": { "title": "ROW_NUMBER, RANK & DENSE_RANK", "summary": "Build leaderboards and solve the classic Top 1 per group SQL question." },
+    "running-totals-lag-lead": { "title": "Running totals, LAG & LEAD", "summary": "Track cumulative revenue over time and compare each order to the previous one." },
+    "btree-indexes": { "title": "How B-tree indexes work", "summary": "See why searching a sorted B-tree takes 3 hops instead of scanning a million rows." },
+    "composite-and-cost": { "title": "Composite indexes & write cost", "summary": "Column order matters in multi-column indexes—and every index slows down writes." },
+    "explain-query-plan": { "title": "Reading EXPLAIN QUERY PLAN", "summary": "Ask SQLite itself whether your query performs a fast SEARCH or a slow SCAN." },
+    "insert-update-delete": { "title": "INSERT, UPDATE & DELETE safely", "summary": "Modify data inside isolated scratch runs—and learn why WHERE is non-negotiable." },
+    "transactions-acid": { "title": "Atomic transactions (ACID)", "summary": "Bundle multi-step writes with BEGIN, COMMIT, and ROLLBACK so partial failures never corrupt balances." },
+    "normalization-design": { "title": "Normalization & schema design", "summary": "See why splitting flat spreadsheets into 4 focused tables eliminates duplicate data and bugs." }
+  },
+  "steps": {}
+}

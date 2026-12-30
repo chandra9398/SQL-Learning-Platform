@@ -1,0 +1,58 @@
+{
+  "certificateOfAchievement": "சாதனைச் சான்றிதழ்",
+  "title": "SQL தொழில்முறை சான்றிதழ்",
+  "certifyThat": "இதன் மூலம் சான்றளிக்கப்படுவது",
+  "body": "SQL தொழில்முறை சான்றிதழ் தேர்வை வெற்றிகரமாக முடித்து, SQL வினவல்கள், Relational Database கருத்துக்கள், JOINs, Aggregation, Subqueries மற்றும் மேம்பட்ட SQL திறன்களை நிரூபித்துள்ளார்.",
+  "scoreLabel": "மதிப்பெண்",
+  "percentageLabel": "சதவீதம்",
+  "issuedLabel": "வழங்கப்பட்ட தேதி",
+  "authorizedSignature": "அங்கீகரிக்கப்பட்ட டிஜிட்டல் கையொப்பம்",
+  "boardName": "சுயாதீன கற்றல் தள மதிப்பீட்டுக் குழு",
+  "scanToVerify": "ஆன்லைனில் சரிபார்க்க ஸ்கேன் செய்யவும்",
+  "certificateIdLabel": "சான்றிதழ் ID",
+  "verificationCodeLabel": "சரிபார்ப்புக் குறியீடு",
+  "disclaimer": "சுயாதீன கல்விச் சான்றிதழ் · அரசு அல்லது பல்கலைக்கழக அங்கீகாரம் இல்லை",
+  "actions": {
+    "downloadPdf": "PDF பதிவிறக்கு",
+    "renderingPdf": "PDF உருவாகிறது…",
+    "downloadPng": "PNG பதிவிறக்கு",
+    "renderingPng": "PNG உருவாகிறது…",
+    "print": "அச்சிடு",
+    "copyVerifyLink": "சரிபார்ப்பு இணைப்பை நகலெடு",
+    "share": "பகிர்",
+    "addToLinkedIn": "LinkedIn-இல் சேர்",
+    "verifyPage": "சரிபார்ப்புப் பக்கம்",
+    "languageLabel": "சான்றிதழ் மொழி",
+    "bilingualEnTe": "English + తెలుగు (இருமொழி)"
+  },
+  "toasts": {
+    "pngSuccess": "சான்றிதழ் PNG பதிவிறக்கப்பட்டது!",
+    "pdfSuccess": "A4 PDF பதிவிறக்கப்பட்டது!",
+    "pngError": "PNG ஏற்றுமதி தோல்வி.",
+    "pdfError": "PDF ஏற்றுமதி தோல்வி.",
+    "copiedLink": "சரிபார்ப்பு இணைப்பு நகலெடுக்கப்பட்டது!",
+    "copiedField": "{{label}} நகலெடுக்கப்பட்டது."
+  },
+  "linkedin": {
+    "title": "LinkedIn சுயவிவரத்தில் சேர்",
+    "instructions": "LinkedIn → Profile → Add licenses & certifications திறந்து இந்த விவரங்களை உள்ளிடவும்:",
+    "name": "பெயர்",
+    "issuer": "வழங்கிய நிறுவனம்",
+    "issueDate": "வழங்கப்பட்ட தேதி",
+    "credentialId": "சான்று ID",
+    "credentialUrl": "சான்று URL"
+  },
+  "verify": {
+    "loading": "சான்றிதழ் சரிபார்க்கப்படுகிறது…",
+    "validBadge": "சரிபார்க்கப்பட்ட செல்லுபடியாகும் சான்றிதழ்",
+    "earnedPrefix": "பெற்ற சான்றிதழ்:",
+    "issuedBy": "வழங்கியது",
+    "statusLabel": "நிலை",
+    "scoreLabel": "தேர்வு மதிப்பெண்",
+    "issuerLabel": "வழங்கிய தளம்",
+    "privacyNote": "மின்னஞ்சல் மற்றும் தொலைபேசி எண் பொது சரிபார்ப்பில் காட்டப்படாது.",
+    "notFoundTitle": "சான்றிதழ் கிடைக்கவில்லை",
+    "notFoundBody": "ID {{id}} எந்தச் சான்றிதழுடனும் பொருந்தவில்லை.",
+    "backDashboard": "சான்றிதழ் முகப்புக்குச் செல்"
+  }
+}

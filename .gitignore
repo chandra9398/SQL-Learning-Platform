@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Environment & secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+
+# Local runtime SQLite DB (contains candidate emails/phones)
+server/data/*.sqlite
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
+*.db
+*.sqlite
+
+# Temporary verification bundles & logs
+.verify-*.mjs
+logs/
+*.log
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

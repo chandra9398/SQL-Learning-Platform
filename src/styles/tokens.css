@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --sans: "Inter Variable", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --bg: #f3f0e9;
+  --surface: #fbfaf6;
+  --surface-2: #f5f2eb;
+  --surface-3: #ece8de;
+  --line: #e5e0d5;
+  --line-2: #d6d0c3;
+
+  --ink: #1f1d1a;
+  --ink-2: #47443e;
+  --muted: #898478;
+  --faint: #b3ada1;
+
+  --accent: #e8714f;
+  --accent-2: #d65d3b;
+  --accent-soft: #fbe3d9;
+
+  --a: #e8714f;
+  --a-soft: #fde6dd;
+  --a-side: #f2b4a0;
+  --a-ink: #b94a2a;
+
+  --b: #2e9387;
+  --b-soft: #d7eeea;
+  --b-side: #93cdc5;
+  --b-ink: #1e6e64;
+
+  --c: #e0a030;
+  --c-soft: #fbeecf;
+  --c-side: #f0cf88;
+  --c-ink: #94650f;
+
+  --ok: #3f9a62;
+  --ok-soft: #dcf1e3;
+  --warn: #d6544a;
+  --warn-soft: #fbe1de;
+  --null: #9f998d;
+
+  --code-bg: #24221f;
+  --code-line: #2f2c28;
+  --code-hl: #4a2a24;
+  --code-ink: #ebe5d9;
+
+  --logo-bg: #1f1d1a;
+  --logo-fg: #f3f0e9;
+  --face: #fffdf9;
+  --edge: #1f1d1a;
+  --row-idle: #f7f4ed;
+  --ui-face: #ffffff;
+  --grid: rgba(31, 29, 26, 0.055);
+  --grid-major: rgba(31, 29, 26, 0.1);
+  --halo: var(--surface-2);
+
+  --radius: 14px;
+  --shadow: 0 1px 0 rgba(31, 29, 26, 0.04), 0 8px 24px -16px rgba(31, 29, 26, 0.18);
+
+  --fk-0: #8b7cf6;
+  --fk-1: #e9a92a;
+  --fk-2: #4c8ef5;
+  --fk-3: #e563a0;
+  --fk-4: #3fae6e;
+  --fk-5: #8a8f98;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #141311;
+  --surface: #1c1b18;
+  --surface-2: #22201d;
+  --surface-3: #2a2824;
+  --line: #2d2b27;
+  --line-2: #3b3833;
+
+  --ink: #f1ede5;
+  --ink-2: #cbc5b9;
+  --muted: #8d877b;
+  --faint: #5d594f;
+
+  --accent-soft: #3f2219;
+  --a-soft: #3b231b;
+  --a-side: #8a412b;
+  --a-ink: #f39a7d;
+
+  --b-soft: #16302c;
+  --b-side: #1f6a61;
+  --b-ink: #6fd0c3;
+
+  --c-soft: #3a2e14;
+  --c-side: #7d5f1d;
+  --c-ink: #f0c26a;
+
+  --ok-soft: #163222;
+  --warn-soft: #3d1d1a;
+
+  --code-bg: #0f0e0d;
+  --code-line: #1b1a18;
+  --code-hl: #3a1f1a;
+  --code-ink: #ebe5d9;
+
+  --logo-bg: #f1ede5;
+  --logo-fg: #1c1b18;
+  --face: #23211e;
+  --edge: #a8a194;
+  --row-idle: #2a2824;
+  --ui-face: #1f1e1b;
+  --grid: rgba(241, 237, 229, 0.045);
+  --grid-major: rgba(241, 237, 229, 0.08);
+  --shadow: 0 1px 0 rgba(0, 0, 0, 0.2), 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+}
+
+:root[data-density="compact"] {
+  font-size: 13px;
+}
+
+:root[data-density="comfortable"] {
+  font-size: 14px;
+}
+
+:root[data-lang="te"] {
+  --sans: "Noto Sans Telugu", "Inter Variable", Inter, system-ui, sans-serif;
+}
+
+:root[data-lang="hi"] {
+  --sans: "Noto Sans Devanagari", "Inter Variable", Inter, system-ui, sans-serif;
+}
+
+:root[data-lang="ta"] {
+  --sans: "Noto Sans Tamil", "Inter Variable", Inter, system-ui, sans-serif;
+}
+
+:root[data-lang="kn"] {
+  --sans: "Noto Sans Kannada", "Inter Variable", Inter, system-ui, sans-serif;
+}
+
+:root[data-lang="ml"] {
+  --sans: "Noto Sans Malayalam", "Inter Variable", Inter, system-ui, sans-serif;
+}
+
+.font-te {
+  font-family: "Noto Sans Telugu", "Inter Variable", sans-serif;
+}
+.font-hi {
+  font-family: "Noto Sans Devanagari", "Inter Variable", sans-serif;
+}
+.font-ta {
+  font-family: "Noto Sans Tamil", "Inter Variable", sans-serif;
+}
+.font-kn {
+  font-family: "Noto Sans Kannada", "Inter Variable", sans-serif;
+}
+.font-ml {
+  font-family: "Noto Sans Malayalam", "Inter Variable", sans-serif;
+}

@@ -1,0 +1,178 @@
+{
+  "chapters": {
+    "1": { "title": "డేటాబేస్ ప్రాథమికాలు", "description": "యాప్‌లు పట్టికలు, వరుసలు, కాలమ్‌లు మరియు Keys లో డేటాను ఎలా నిల్వ చేస్తాయో తెలుసుకోండి." },
+    "2": { "title": "SELECT క్వెరీలు", "description": "అవసరమైన Columnలను ఎంచుకోవడం, లెక్కించడం, Alias మరియు DISTINCT." },
+    "3": { "title": "ఫిల్టరింగ్ & సార్టింగ్", "description": "WHERE, AND/OR, NULL-సురక్షిత షరతులు, ORDER BY మరియు LIMIT." },
+    "4": { "title": "SQL Joins", "description": "INNER, LEFT, RIGHT, FULL మరియు self-joins ద్వారా పట్టికలను కలపండి." },
+    "5": { "title": "Aggregation", "description": "COUNT, SUM, AVG, MIN, MAX, GROUP BY మరియు HAVING తో సారాంశాలు." },
+    "6": { "title": "Subqueries మరియు CTEs", "description": "క్లిష్ట ప్రశ్నలను Subqueries, EXISTS, CTEs మరియు Recursive క్వెరీలుగా విభజించండి." },
+    "7": { "title": "Window Functions", "description": "వరుసలను కుదించకుండా ర్యాంకింగ్, రన్నింగ్ టోటల్, LAG మరియు LEAD." },
+    "8": { "title": "Indexes మరియు పనితీరు", "description": "B-tree Indexes, Composite Index క్రమం మరియు EXPLAIN QUERY PLAN." },
+    "9": { "title": "Transactions & డిజైన్", "description": "సురక్షిత మార్పులు, ACID Transactions మరియు Normalization." }
+  },
+  "lessons": {
+    "app-to-db": { "title": "యాప్‌లు డేటాబేస్‌తో ఎలా మాట్లాడతాయి", "summary": "shop.app నుండి SQLite కు వెళ్లి మళ్లీ UI కార్డులుగా మారే ఒక రిక్వెస్ట్‌ను చూడండి." },
+    "tables-rows-columns": { "title": "పట్టికలు, వరుసలు & కాలమ్‌లు", "summary": "products Table నిర్మాణాన్ని పరిశీలించి దాని వరుసలను shop.app లోకి కాపీ చేయండి." },
+    "keys-and-relationships": { "title": "Primary Keys & Foreign Keys", "summary": "టెక్స్ట్ పునరావృతం చేయకుండా ఐడీలతో customers మరియు orders ను ఎలా కలపాలో చూడండి." },
+    "select-columns": { "title": "SELECT తో Columnలు ఎంచుకోవడం", "summary": "ఎప్పుడూ SELECT * కాకుండా స్క్రీన్‌కు కావాల్సిన Columnలను మాత్రమే ఎంచుకోండి." },
+    "aliases-and-expressions": { "title": "Aliases & గణిత Columnలు", "summary": "SELECT లోనే ధరల లెక్కలు, తగ్గింపులు మరియు స్పష్టమైన పేర్లను రూపొందించండి." },
+    "distinct-values": { "title": "DISTINCT తో నకలు తొలగింపు", "summary": "డ్రాప్‌డౌన్లు, ఫిల్టర్లు మరియు లెక్కల కోసం ప్రత్యేక విలువలను పొందండి." },
+    "where-conditions": { "title": "WHERE తో వరుసలను వడపోయడం", "summary": "షరతుకు సరిపోలిన వరుసలను మాత్రమే యాప్ UI లోకి పంపండి." },
+    "and-or-null": { "title": "AND, OR, IN & NULL", "summary": "బ్రాకెట్లతో షరతులను సురక్షితంగా కలిపి = NULL పొరపాటును నివారించండి." },
+    "order-and-limit": { "title": "ORDER BY & LIMIT తో సార్టింగ్", "summary": "అత్యధిక రేటింగ్ ఉత్పత్తులు, కొత్త ఆర్డర్లు మరియు పేజీలను క్రమంగా పొందండి." },
+    "inner-join": { "title": "INNER JOIN", "summary": "సరిపోలిన Keys పై కస్టమర్లు మరియు ఆర్డర్లను కలిపి ఎవరు తప్పుతారో చూడండి." },
+    "left-right-full-join": { "title": "LEFT, RIGHT & FULL OUTER JOIN", "summary": "సరిపోలని వరుసలను NULL తో కోల్పోకుండా కాపాడుకోండి." },
+    "self-and-multi-join": { "title": "మల్టీ-టేబుల్ & Self Joins", "summary": "4 పట్టికలను కలిపి రసీదును, employees ను దానితోనే కలిపి ఆర్గ్ చార్ట్‌ను రూపొందించండి." },
+    "aggregate-functions": { "title": "COUNT, SUM, AVG, MIN & MAX", "summary": "మొత్తం పట్టికను ఒకే KPI సారాంశ వరుసగా మార్చండి." },
+    "group-by": { "title": "GROUP BY తో సమూహపరచడం", "summary": "వర్గం, నగరం లేదా కస్టమర్ వారీగా లెక్కలు పొందండి." },
+    "having-vs-where": { "title": "HAVING తో సమూహాలను వడపోయడం", "summary": "WHERE (వరుసలు) మరియు HAVING (సమూహాలు) మధ్య తేడాను గుర్తించండి." },
+    "subqueries": { "title": "Subqueries & EXISTS", "summary": "ఒక క్వెరీ లోపల మరొక క్వెరీని ఉంచి సగటు లేదా ఉనికిని తనిఖీ చేయండి." },
+    "ctes": { "title": "Common Table Expressions (WITH)", "summary": "WITH తో మధ్యంతర దశలకు పేరు పెట్టి క్లిష్ట క్వెరీలను సులభంగా చదవండి." },
+    "recursive-ctes-sets": { "title": "Recursive CTEs & సెట్ ఆపరేషన్లు", "summary": "WITH RECURSIVE తో ఆర్గ్ ట్రీని, UNION/EXCEPT తో జాబితాలను కలపండి." },
+    "window-over-partition": { "title": "OVER() & PARTITION BY", "summary": "ప్రతి వరుసను ఉంచుతూనే వర్గ సగటులను మరియు శాతాలను లెక్కించండి." },
+    "ranking-functions": { "title": "ROW_NUMBER, RANK & DENSE_RANK", "summary": "లీడర్‌బోర్డ్‌లు మరియు Top 1 per group ప్రశ్నను పరిష్కరించండి." },
+    "running-totals-lag-lead": { "title": "Running totals, LAG & LEAD", "summary": "సంచిత ఆదాయాన్ని మరియు మునుపటి ఆర్డర్‌తో పోలికను ట్రాక్ చేయండి." },
+    "btree-indexes": { "title": "B-tree Indexes ఎలా పని చేస్తాయి", "summary": "లక్ష వరుసలను స్కాన్ చేయకుండా 3 హాప్స్‌లో B-tree శోధన ఎలా జరుగుతుందో చూడండి." },
+    "composite-and-cost": { "title": "Composite Indexes & రాత ఖర్చు", "summary": "బహుళ-కాలమ్ Indexలో క్రమం ప్రాముఖ్యత మరియు రాతలపై దాని ప్రభావాన్ని తెలుసుకోండి." },
+    "explain-query-plan": { "title": "EXPLAIN QUERY PLAN చదవడం", "summary": "మీ క్వెరీ వేగవంతమైన SEARCH చేస్తుందో లేక నెమ్మదైన SCAN చేస్తుందో SQLite ను అడగండి." },
+    "insert-update-delete": { "title": "సురక్షిత INSERT, UPDATE & DELETE", "summary": "స్క్రాచ్ డేటాబేస్‌లో డేటా మార్చి WHERE ఎందుకు తప్పనిసరో తెలుసుకోండి." },
+    "transactions-acid": { "title": "Atomic Transactions (ACID)", "summary": "BEGIN, COMMIT మరియు ROLLBACK తో పాక్షిక వైఫల్యాలను నివారించండి." },
+    "normalization-design": { "title": "Normalization & స్కీమా డిజైన్", "summary": "4 పట్టికలుగా విభజించడం ద్వారా నకలు డేటా మరియు లోపాలను ఎలా తొలగించాలో చూడండి." }
+  },
+  "steps": {
+    "app-to-db-1": { "shortLabel": "ఖాళీ స్టోర్", "title": "యాప్ వద్ద మొదట ఎలాంటి డేటా ఉండదు", "prose": ["వినియోగదారు shop.app తెరిచినప్పుడు బ్రౌజర్‌లో కేవలం లేఅవుట్ మాత్రమే ఉంటుంది. ఉత్పత్తులు లేదా ఆర్డర్ల జాబితా పేజీ కోడ్‌లో నిల్వ ఉండదు.", "అసలు డేటా ఎడమవైపు ఉన్న డేటాబేస్‌లో ఉంటుంది — ఇక్కడ మీ బ్రౌజర్‌లోనే నడుస్తున్న సురక్షిత SQLite ecommerce డేటాబేస్."] },
+    "app-to-db-2": { "shortLabel": "క్వెరీ పంపండి", "title": "యాప్ SQL తో డేటాను అడుగుతుంది", "prose": ["స్టోర్‌ఫ్రంట్ నింపడానికి బ్యాకెండ్ ఒక చిన్న SQL క్వెరీని పంపి అవసరమైన Columnలను అడుగుతుంది.", "SQL అనేది declarative భాష: మీకు ఏమి కావాలో చెప్తే చాలు, ఆ వరుసలను ఎలా చదవాలో డేటాబేస్ ఇంజిన్ నిర్ణయిస్తుంది."] },
+    "app-to-db-3": { "shortLabel": "వరుసలు → UI", "title": "ప్రతి వరుస ఒక UI కార్డుగా మారుతుంది", "prose": ["ఇంజిన్ తాత్కాలిక ఫలిత పట్టికను తిరిగి ఇస్తుంది. ఎడమ, మధ్య, కుడి లేదా shop.app లోని ఏ వరుసపై హోవర్ చేసినా దాని మూలాన్ని చూడవచ్చు.", "మీ ఫ్రంటెండ్ ఆ వరుసలపై లూప్ చేసి ప్రతి రికార్డుకు ఒక ఉత్పత్తి కార్డును చూపిస్తుంది."] },
+    "app-to-db-4": { "shortLabel": "లైవ్ సైకిల్", "title": "ప్రతి స్క్రీన్‌కు ఒక క్వెరీ", "prose": ["వేర్వేరు స్క్రీన్లు ఒకే పట్టికలను వేర్వేరు ప్రశ్నలు అడుగుతాయి. ఆర్డర్ల డ్యాష్‌బోర్డ్ orders మరియు customers పట్టికలను ప్రశ్నిస్తుంది.", "క్వెరీని మార్చినప్పుడు డేటాను నకలు చేయకుండానే ఫలిత పట్టిక మరియు యాప్ UI రెండూ అప్‌డేట్ అవుతాయి."] },
+
+    "tables-1": { "shortLabel": "ఒక పట్టిక", "title": "ఒక Table ఒకే రకమైన డేటాను ఉంచుతుంది", "prose": ["షాప్ అమ్మే ప్రతి వస్తువును products పట్టికలో ఉంచుతుంది. ప్రతి వరుసకు ఒకే ఆకారం (shape) ఉంటుంది.", "కుడివైపు ఉన్న స్టోర్‌ఫ్రంట్ ప్రస్తుతానికి ఖాళీగా ఉంది — క్వెరీ పంపే వరకు వేచి చూస్తుంది."] },
+    "tables-2": { "shortLabel": "Columns", "title": "Columnలే ప్రతి వస్తువు గురించిన వాస్తవాలు", "prose": ["ప్రతి నిలువు Column ఒక నిర్దిష్ట వాస్తవాన్ని సూచిస్తుంది: id, name, category, price, rating మరియు stock.", "ప్రతి Columnకు డేటా టైప్ ఉంటుంది — price INTEGER, rating REAL, name TEXT."] },
+    "tables-3": { "shortLabel": "ఒక వరుస", "title": "వరుసలు అసలు వస్తువులు", "prose": ["ప్రతి అడ్డు వరుస (row) గిడ్డంగిలోని ఒక వస్తువును సూచిస్తుంది. వరుస 3 అనేది Chair: Furniture, $85, రేటింగ్ 4.1, స్టాక్ 14.", "ఒకే పేరు ఉన్నా id = 3 ఆ Chair ను ప్రత్యేకంగా గుర్తిస్తుంది."] },
+    "tables-4": { "shortLabel": "SELECT *", "title": "క్వెరీ వరుసలను బయటకు కాపీ చేస్తుంది", "prose": ["SELECT * FROM products అసలు పట్టికను మార్చకుండా అన్ని Columnలు మరియు వరుసలను కొత్త ఫలిత పట్టికలోకి కాపీ చేస్తుంది.", "డేటాబేస్ నుండి స్టోర్‌ఫ్రంట్ కార్డ్ వరకు ప్రతి వరుస ప్రయాణాన్ని చూడటానికి హోవర్ చేయండి."] },
+
+    "keys-1": { "shortLabel": "రెండు పట్టికలు", "title": "customers మరియు orders విడిగా ఉంటాయి", "prose": ["Maya ఇమెయిల్ మరియు నగరాన్ని ప్రతి ఆర్డర్‌లో కాపీ చేయకుండా customers లో ఒకసారి, orders ను విడి పట్టికలో నిల్వ చేస్తాము.", "రెండు పట్టికలలోనూ ప్రతి వరుసకు ప్రత్యేక Primary Key (id) ఉంటుంది."] },
+    "keys-2": { "shortLabel": "Foreign Key", "title": "Foreign Keys వరుసలను కలుపుతాయి", "prose": ["ప్రతి ఆర్డర్ customer_id ను నిల్వ చేస్తుంది, అది customers.id ను సూచిస్తుంది.", "Maya id = 1 కాబట్టి 101, 103, 108 ఆర్డర్లు Maya వే. Sofia (id = 5) కు ఇంకా ఆర్డర్లు లేవు."] },
+    "keys-3": { "shortLabel": "సమగ్రత", "title": "Foreign Keys అనాథ వరుసలను అడ్డుకుంటాయి", "prose": ["PRAGMA foreign_keys = ON ఉన్నప్పుడు, customers లో లేని customer_id = 99 తో ఆర్డర్ చేర్చడాన్ని SQLite తిరస్కరిస్తుంది.", "దీనివల్ల యజమాని లేని ఆర్డర్ ఎప్పుడూ యాప్‌లో కనిపించదు."] },
+    "keys-4": { "shortLabel": "Many-to-many", "title": "జంక్షన్ Table orders & products ను కలుపుతుంది", "prose": ["ఒక ఆర్డర్‌లో అనేక ఉత్పత్తులు ఉండవచ్చు. order_items పట్టిక order_id మరియు product_id Foreign Keys తో రెండింటినీ కలుపుతుంది.", "ఆర్డర్ 101 లో 1 Lamp మరియు 2 Mugs రెండు వేర్వేరు వరుసలుగా ఉంటాయి."] },
+
+    "sel-1": { "shortLabel": "SELECT *", "title": "SELECT * అన్ని Columnలను తీసుకుంటుంది", "prose": ["కొత్త పట్టికను అన్వేషించడానికి * ఉపయోగకరంగా ఉంటుంది, ఎందుకంటే అన్ని 6 Columnలు కనిపిస్తాయి.", "కానీ ప్రొడక్షన్‌లో అవసరం లేని Columnలను తీసుకురావడం నెట్‌వర్క్ భారాన్ని పెంచుతుంది."] },
+    "sel-2": { "shortLabel": "Name + price", "title": "మీకు కావాల్సిన Columnలను మాత్రమే రాయండి", "prose": ["id, name, price అని రాస్తే 8 వరుసలు అలాగే ఉంటూ 6 Columnల నుండి 3 Columnలకు తగ్గుతాయి."] },
+    "sel-3": { "shortLabel": "Column క్రమం", "title": "SELECT Columnల క్రమాన్ని నియంత్రిస్తుంది", "prose": ["ఫలితంలో Columnలు పట్టిక సృష్టించిన క్రమంలో కాకుండా SELECT లో మీరు రాసిన క్రమంలో కనిపిస్తాయి."] },
+    "sel-4": { "shortLabel": "గోప్యత", "title": "అవసరం లేని PII ను దాచడం", "prose": ["పబ్లిక్ జాబితాలో email ను SELECT చేయకపోతే అది ఎప్పుడూ డేటాబేస్ దాటి బయటకు వెళ్లదు."] },
+
+    "alias-1": { "shortLabel": "AS alias", "title": "అవుట్‌పుట్ Columnలకు స్పష్టమైన పేర్లు ఇవ్వండి", "prose": ["AS అసలు పట్టికను మార్చకుండా ఫలిత పట్టికలో మాత్రమే Column పేరును మారుస్తుంది."] },
+    "alias-2": { "shortLabel": "గణితం", "title": "ప్రతి వరుసకు స్టాక్ విలువను లెక్కించండి", "prose": ["price * stock వంటి గణనలను డేటాబేస్‌లో నిల్వ చేయకుండా క్వెరీ సమయంలోనే లెక్కించవచ్చు."] },
+    "alias-3": { "shortLabel": "ROUND తగ్గింపు", "title": "15% తగ్గింపు ధరను ప్రివ్యూ చేయండి", "prose": ["ROUND() ఫంక్షన్‌తో దశాంశ విలువలను సులభంగా చూపవచ్చు; అసలు price మారదు."] },
+    "alias-4": { "shortLabel": "CASE లేబుళ్లు", "title": "CASE WHEN తో వరుసలను వర్గీకరించండి", "prose": ["CASE SQL లో if/else లాగా పని చేసి స్టాక్ సంఖ్యలను 'Out of stock' లేదా 'Low stock' లేబుళ్లుగా మారుస్తుంది."] },
+
+    "dist-1": { "shortLabel": "నకలుతో", "title": "సాధారణ Columnలు పునరావృతమవుతాయి", "prose": ["products లో 8 వరుసలు ఉన్నందున category సెలెక్ట్ చేస్తే Furniture, Kitchen వంటివి మళ్లీ మళ్లీ వస్తాయి."] },
+    "dist-2": { "shortLabel": "DISTINCT", "title": "DISTINCT ఒక్కో విలువను ఒకసారే ఉంచుతుంది", "prose": ["SELECT తర్వాత DISTINCT పెడితే 8 వరుసలు 4 ప్రత్యేక వర్గాలుగా మారుతాయి."] },
+    "dist-3": { "shortLabel": "బహుళ Columnలు", "title": "DISTINCT మొత్తం వరుస జంటను చూస్తుంది", "prose": ["ఒకటి కంటే ఎక్కువ Columnలు ఇచ్చినప్పుడు అన్నీ సమానంగా ఉన్న నకలు జంటలను మాత్రమే తొలగిస్తుంది."] },
+    "dist-4": { "shortLabel": "COUNT DISTINCT", "title": "ప్రత్యేక కొనుగోలుదారులను లెక్కించండి", "prose": ["COUNT(*) మొత్తం 9 ఆర్డర్లను, COUNT(DISTINCT customer_id) 5 ప్రత్యేక కొనుగోలుదారులను ఇస్తుంది."] },
+
+    "where-1": { "shortLabel": "సమానత్వం =", "title": "నిర్దిష్ట category తో సరిపోల్చండి", "prose": ["WHERE ప్రతి వరుసను పరీక్షించి TRUE వచ్చిన వాటిని మాత్రమే ముందుకు పంపుతుంది."] },
+    "where-2": { "shortLabel": "పరిధి <=", "title": "ధర బడ్జెట్ ఆధారంగా వడపోయండి", "prose": ["<, <=, >, >=, <> పోలికలను సంఖ్యలపై మరియు ISO తేదీలపై వాడవచ్చు."] },
+    "where-3": { "shortLabel": "BETWEEN", "title": "తేదీ పరిధిని ఎంచుకోండి", "prose": ["BETWEEN రెండు చివర్లను కలుపుకుని ఫిల్టర్ చేస్తుంది; ఇక్కడ ఫిబ్రవరి 2026 ఆర్డర్లు వస్తాయి."] },
+    "where-4": { "shortLabel": "LIKE శోధన", "title": "LIKE తో పాక్షిక అక్షరాలను వెతకండి", "prose": ["% వైల్డ్‌కార్డ్ సున్నా లేదా అంతకంటే ఎక్కువ అక్షరాలకు సరిపోతుంది; సెర్చ్ బాక్స్ కోసం ఉపయోగపడుతుంది."] },
+
+    "logic-1": { "shortLabel": "AND / OR", "title": "AND మరియు బ్రాకెట్లతో షరతులను కలపండి", "prose": ["OR కంటే AND కు ప్రాధాన్యత ఎక్కువ కాబట్టి ఎప్పుడూ OR షరతులను బ్రాకెట్లలో ఉంచండి."] },
+    "logic-2": { "shortLabel": "IN జాబితా", "title": "పునరావృత OR లకు బదులు IN వాడండి", "prose": ["IN జాబితాలోని విలువలను చదవడానికి సులభంగా తనిఖీ చేస్తుంది."] },
+    "logic-3": { "shortLabel": "= NULL ట్రాప్", "title": "= NULL సున్నా వరుసలను ఎందుకు ఇస్తుంది", "prose": ["NULL అంటే 'తెలియదు'. tier = NULL ఎప్పుడూ UNKNOWN అవుతుంది కాబట్టి Sofia రాదు!"] },
+    "logic-4": { "shortLabel": "IS NULL", "title": "IS NULL మరియు COALESCE వాడండి", "prose": ["IS NULL Sofia ను సరిగ్గా కనుగొంటుంది; COALESCE(tier, 'Unassigned') చక్కని డిఫాల్ట్ టెక్స్ట్ ఇస్తుంది."] },
+
+    "ord-1": { "shortLabel": "ORDER BY DESC", "title": "అత్యధిక ధర వస్తువులను మొదట చూపండి", "prose": ["ORDER BY DESC పెద్ద విలువలను పైన ఉంచుతుంది; Desk ($145) మొదటి స్థానంలో ఉంటుంది."] },
+    "ord-2": { "shortLabel": "టై-బ్రేకర్", "title": "రెండవ సార్ట్ కీ ను జోడించండి", "prose": ["category ASC, price DESC, id ASC అని రాస్తే క్రమం ఎప్పుడూ స్థిరంగా ఉంటుంది."] },
+    "ord-3": { "shortLabel": "Top 3", "title": "LIMIT తో Top 3 ఉత్పత్తులను చూపండి", "prose": ["ORDER BY తర్వాత LIMIT చివర్లో అమలై Mug, Desk, Kettle ను మాత్రమే ఇస్తుంది."] },
+    "ord-4": { "shortLabel": "పేజీ 2", "title": "LIMIT & OFFSET తో పేజినేషన్", "prose": ["OFFSET మొదటి 3 వరుసలను దాటి పేజీ 2 కోసం 4–6 వరుసలను తీసుకుంటుంది."] },
+
+    "ij-1": { "shortLabel": "రెండు పట్టికలు", "title": "రెండు సంబంధిత పట్టికలతో ప్రారంభించండి", "prose": ["customers లో కొనుగోలుదారు వివరాలు, orders లో కొనుగోలు వివరాలు ఉంటాయి. Sofia కు ఎలాంటి ఆర్డర్ లింక్ లేదు."] },
+    "ij-2": { "shortLabel": "ON సరిపోలిక", "title": "ON సమాన ఐడీలను జత చేస్తుంది", "prose": ["c.id = o.customer_id సరిపోలిన ప్రతి వరుసకు రెండు పట్టికల Columnలను ఒకే వరుసగా కలుపుతుంది."] },
+    "ij-3": { "shortLabel": "తప్పిన వరుస", "title": "INNER JOIN సరిపోలని వరుసలను వదిలివేస్తుంది", "prose": ["Sofia కు ఆర్డర్లు లేనందున ఆమె INNER JOIN ఫలితంలో కనిపించదు."] },
+    "ij-4": { "shortLabel": "స్వచ్ఛమైన కోడ్", "title": "ఎల్లప్పుడూ Columnలకు alias వాడండి", "prose": ["రెండు పట్టికలలో id ఉన్నందున c.id మరియు o.id అని స్పష్టంగా రాయడం వల్ల గందరగోళం తప్పుతుంది."] },
+
+    "lj-1": { "shortLabel": "LEFT JOIN", "title": "LEFT JOIN Sofia ను కాపాడుతుంది", "prose": ["LEFT JOIN ఎడమ పట్టిక (customers) లోని ప్రతి వరుసను ఉంచుతుంది; ఆర్డర్లు లేని Sofia కు NULL వస్తుంది."] },
+    "lj-2": { "shortLabel": "Anti-join", "title": "ఎప్పుడూ అమ్ముడుపోని ఉత్పత్తులను కనుగొనండి", "prose": ["LEFT JOIN తర్వాత WHERE oi.id IS NULL పెడితే order_items లో లేని Vase (id = 8) దొరుకుతుంది."] },
+    "lj-3": { "shortLabel": "RIGHT JOIN", "title": "RIGHT JOIN కుడి పట్టికను కాపాడుతుంది", "prose": ["RIGHT JOIN కుడి పట్టికలోని అన్ని వరుసలను కాపాడుతుంది; SQLite 3.39+ దీనికి పూర్తిగా మద్దతు ఇస్తుంది."] },
+    "lj-4": { "shortLabel": "FULL OUTER", "title": "FULL OUTER JOIN రెండు వైపులనూ ఉంచుతుంది", "prose": ["రెండు పట్టికలలో సరిపోలని అన్ని వరుసలను NULL తో కలిపి ఆడిటింగ్ కోసం చూపిస్తుంది."] },
+
+    "mj-1": { "shortLabel": "4-టేబుల్ రసీదు", "title": "పూర్తి రసీదు కోసం JOINలను కలపండి", "prose": ["customers → orders → order_items → products ను ఒకే క్వెరీలో కలిపి ప్రతి లైన్ మొత్తాన్ని లెక్కించవచ్చు."] },
+    "mj-2": { "shortLabel": "Self join", "title": "పట్టికను దానితోనే జత చేయండి", "prose": ["employees కు రెండు aliasలు (e, m) ఇచ్చి ప్రతి ఉద్యోగిని వారి మేనేజర్‌తో కలపవచ్చు."] },
+    "mj-3": { "shortLabel": "Cross join", "title": "CROSS JOIN విస్ఫోటనం పట్ల జాగ్రత్త", "prose": ["ON లేకుండా JOIN చేస్తే ప్రతి వరుస ప్రతి వరుసతో జత అయి పెద్ద కార్టీసియన్ లబ్దాన్ని ఇస్తుంది."] },
+    "mj-4": { "shortLabel": "మొత్తాల తనిఖీ", "title": "ఆర్డర్ మొత్తాలు లైన్ ఐటెమ్‌లతో సరిపోలుతున్నాయా?", "prose": ["ప్రతి ఆర్డర్‌కు diff = 0 వచ్చింది — మన ecommerce డేటా 100% ఖచ్చితంగా ఉంది!"] },
+
+    "agg-1": { "shortLabel": "KPI సారాంశం", "title": "9 ఆర్డర్లను 1 KPI వరుసగా మార్చండి", "prose": ["COUNT, SUM, AVG, MIN, MAX అన్ని వరుసలను కలిపి డ్యాష్‌బోర్డ్‌కు ఒకే సారాంశ వరుసను ఇస్తాయి."] },
+    "agg-2": { "shortLabel": "COUNT vs NULL", "title": "COUNT(*) మరియు COUNT(column) మధ్య తేడా", "prose": ["Sofia కు tier = NULL ఉన్నందున COUNT(*) 6 ఇస్తుంది, COUNT(tier) 5 మాత్రమే ఇస్తుంది."] },
+    "agg-3": { "shortLabel": "కేటలాగ్ లెక్కలు", "title": "ఉత్పత్తుల ధర & రేటింగ్ సారాంశం", "prose": ["మన గిడ్డంగిలో మొత్తం 121 యూనిట్లు ఉన్నాయి."] },
+    "agg-4": { "shortLabel": "CASE + SUM", "title": "షరతులతో కూడిన మొత్తాలు", "prose": ["ఒకే స్కాన్‌లో shipped, paid, pending, cancelled ఆర్డర్లను నాలుగు Columnలుగా లెక్కించవచ్చు."] },
+
+    "gb-1": { "shortLabel": "వర్గాల వారీగా", "title": "ఉత్పత్తులను category వారీగా సమూహపరచండి", "prose": ["GROUP BY ఒకే వర్గానికి చెందిన వరుసలను ఒకే బకెట్‌గా మార్చి ప్రతి బకెట్‌కు సగటు లెక్కిస్తుంది."] },
+    "gb-2": { "shortLabel": "కస్టమర్ ఖర్చు", "title": "0 ఆర్డర్ల కస్టమర్లను LEFT JOIN తో ఉంచండి", "prose": ["COUNT(o.id) మరియు COALESCE(SUM(...), 0) వాడితే Sofia సరిగ్గా 0 ఆర్డర్లు / $0 చూపిస్తుంది."] },
+    "gb-3": { "shortLabel": "నెలవారీ ఆదాయం", "title": "నెలల వారీగా ఆర్డర్లను సమూహపరచండి", "prose": ["strftime('%Y-%m', order_date) ద్వారా జనవరి, ఫిబ్రవరి, మార్చి 2026 ఆదాయాన్ని చూడవచ్చు."] },
+    "gb-4": { "shortLabel": "నగరాల వారీగా", "title": "బహుళ Columnలతో సమూహపరచడం", "prose": ["Maya మరియు Priya పెద్ద ఆర్డర్లతో Austin మొదటి స్థానంలో ఉంది."] },
+
+    "hav-1": { "shortLabel": "WHERE విఫలం", "title": "WHERE లో aggregate విలువలను వాడలేము", "prose": ["WHERE సమూహాల (GROUP BY) కంటే ముందే నడుస్తుంది కాబట్టి WHERE SUM(...) > 250 లోపాన్ని ఇస్తుంది."] },
+    "hav-2": { "shortLabel": "HAVING", "title": "HAVING GROUP BY తర్వాత ఫిల్టర్ చేస్తుంది", "prose": ["HAVING SUM(total_amount) > 250 పెడితే Maya ($362) మరియు Priya ($351) మాత్రమే మిగులుతారు."] },
+    "hav-3": { "shortLabel": "పునరావృత కొనుగోళ్లు", "title": "మళ్లీ మళ్లీ కొనే కస్టమర్లను కనుగొనండి", "prose": ["HAVING COUNT(o.id) >= 2 ద్వారా నమ్మకమైన కస్టమర్లను గుర్తించవచ్చు."] },
+    "hav-4": { "shortLabel": "వర్గ ఫిల్టర్", "title": "సగటు ధర ఎక్కువగా ఉన్న వర్గాలు", "prose": ["సగటు ధర $60 కంటే ఎక్కువ ఉన్న ఏకైక వర్గం Furniture ($108.67)."] },
+
+    "sub-1": { "shortLabel": "సగటు కంటే ఎక్కువ", "title": "సగటు ధరతో ప్రతి ఉత్పత్తిని పోల్చండి", "prose": ["లోపలి క్వెరీ ముందు సగటు ($67.00) లెక్కిస్తుంది; బయటి క్వెరీ అంతకంటే ఖరీదైన వాటిని ఎంచుకుంటుంది."] },
+    "sub-2": { "shortLabel": "IN subquery", "title": "shipped ఆర్డర్లు ఇచ్చిన కస్టమర్లు", "prose": ["JOIN లా కాకుండా IN subquery కస్టమర్లను నకలు చేయకుండా ఒకసారే చూపిస్తుంది."] },
+    "sub-3": { "shortLabel": "EXISTS", "title": "EXISTS తో ఉనికిని వేగంగా తనిఖీ చేయండి", "prose": ["ఒక సరిపోలిన వరుస దొరికిన వెంటనే EXISTS ఆగిపోతుంది మరియు NULL బగ్‌లను నివారిస్తుంది."] },
+    "sub-4": { "shortLabel": "NOT EXISTS", "title": "ఆర్డర్ లేని ఖాతాలను కనుగొనండి", "prose": ["NOT EXISTS సురక్షితంగా 0 ఆర్డర్లు ఉన్న Sofia ను మాత్రమే చూపిస్తుంది."] },
+
+    "cte-1": { "shortLabel": "ఒక CTE", "title": "WITH తో మధ్యంతర దశకు పేరు పెట్టండి", "prose": ["CTE ఆ ఒక్క క్వెరీకి మాత్రమే పరిమితమైన తాత్కాలిక ఫలిత నామం."] },
+    "cte-2": { "shortLabel": "జత CTEలు", "title": "రెండు దశల పైప్‌లైన్ రాయండి", "prose": ["customer_spend మరియు avg_spend CTE లను పై నుండి క్రిందికి సులభంగా చదవవచ్చు."] },
+    "cte-3": { "shortLabel": "వర్గ ఆదాయం", "title": "ఉత్పత్తి వర్గాల వారీగా ఆదాయం", "prose": ["line_revenue CTE లో లైన్ మొత్తాలను లెక్కించి తుది SELECT లో వర్గాల వారీగా కూడుతాము."] },
+    "cte-4": { "shortLabel": "మొత్తంలో శాతం", "title": "శాతం వాటా కోసం CTE పునర్వినియోగం", "prose": ["ఒకే రౌండ్-ట్రిప్‌లో ప్రతి ఆర్డర్ శాతం వాటాను లెక్కించవచ్చు."] },
+
+    "rec-1": { "shortLabel": "Recursive ట్రీ", "title": "employees ఆర్గ్ చార్ట్‌ను నడవండి", "prose": ["Anchor (Elena, depth 0) మరియు recursive JOIN కలిసి మొత్తం నివేదిక మార్గాన్ని (path) రూపొందిస్తాయి."] },
+    "rec-2": { "shortLabel": "UNION", "title": "నకలు లేకుండా జాబితాలను కలపండి", "prose": ["UNION నకలు వరుసలను తొలగిస్తుంది; UNION ALL అన్నీ ఉంచి వేగంగా నడుస్తుంది."] },
+    "rec-3": { "shortLabel": "INTERSECT", "title": "ఉమ్మడి ఐడీలను కనుగొనండి", "prose": ["shipped మరియు pending ఆర్డర్లు రెండూ ఉన్న కస్టమర్లను INTERSECT చూపిస్తుంది."] },
+    "rec-4": { "shortLabel": "EXCEPT", "title": "సెట్‌లను తీసివేయండి", "prose": ["JOIN లేకుండానే ఎప్పుడూ అమ్ముడుపోని Vase (id = 8) ను EXCEPT కనుగొంటుంది."] },
+
+    "win-1": { "shortLabel": "అన్ని వరుసలు", "title": "Window functions వరుసలను కుదించవు", "prose": ["GROUP BY 8 వరుసలను 4 చేస్తుంది; OVER() అన్ని 8 వరుసలను ఉంచి సగటును పక్కన చూపుతుంది."] },
+    "win-2": { "shortLabel": "PARTITION BY", "title": "ప్రతి వర్గానికి వేర్వేరు విండో", "prose": ["PARTITION BY category ప్రతి ఉత్పత్తిని దాని సొంత వర్గ సగటుతో పోలుస్తుంది."] },
+    "win-3": { "shortLabel": "తేడా Column", "title": "సగటు నుండి తేడాను నేరుగా తీసివేయండి", "prose": ["price - cat_avg ద్వారా ప్రతి వర్గంలోని ప్రీమియం మరియు బడ్జెట్ వస్తువులను వెంటనే చూడవచ్చు."] },
+    "win-4": { "shortLabel": "కస్టమర్ వాటా", "title": "ప్రతి కస్టమర్ ఖర్చులో ఆర్డర్ వాటా", "prose": ["customer_id ఆధారంగా PARTITION చేసి ప్రతి ఆర్డర్ శాతం వాటాను లెక్కించవచ్చు."] },
+
+    "rnk-1": { "shortLabel": "3 ర్యాంకర్లు", "title": "ROW_NUMBER, RANK & DENSE_RANK పోలిక", "prose": ["టైలు వచ్చినప్పుడు ROW_NUMBER వరుసగా లెక్కిస్తుంది, RANK గ్యాప్ ఇస్తుంది, DENSE_RANK గ్యాప్ ఇవ్వదు."] },
+    "rnk-2": { "shortLabel": "వర్గ ర్యాంక్", "title": "ప్రతి వర్గంలో ఉత్పత్తులకు ర్యాంక్ ఇవ్వండి", "prose": ["PARTITION BY category ప్రతి కొత్త వర్గానికి కౌంటర్‌ను 1 నుండి మళ్లీ ప్రారంభిస్తుంది."] },
+    "rnk-3": { "shortLabel": "Top 1 / సమూహం", "title": "ప్రతి వర్గంలోని విజేతను ఎంచుకోండి", "prose": ["విండో ఫంక్షన్‌ను CTE లో ఉంచి బయట WHERE rn = 1 ఫిల్టర్ చేయాలి."] },
+    "rnk-4": { "shortLabel": "తాజా ఆర్డర్", "title": "ప్రతి కస్టమర్ తాజా ఆర్డర్", "prose": ["order_date DESC తో PARTITION చేసి ప్రతి కస్టమర్ చివరి కొనుగోలును సులభంగా పొందండి."] },
+
+    "rt-1": { "shortLabel": "రన్నింగ్ టోటల్", "title": "తేదీల వారీగా సంచిత ఆదాయం", "prose": ["OVER() లో ORDER BY పెడితే SUM() పెరుగుతూ వెళ్లే రన్నింగ్ టోటల్‌గా మారుతుంది."] },
+    "rt-2": { "shortLabel": "మూవింగ్ సగటు", "title": "3-ఆర్డర్ల మూవింగ్ సగటు", "prose": ["ROWS BETWEEN 2 PRECEDING AND CURRENT ROW చివరి 3 ఆర్డర్ల సగటును ఇస్తుంది."] },
+    "rt-3": { "shortLabel": "LAG తేడా", "title": "మునుపటి ఆర్డర్‌తో పోల్చండి", "prose": ["LAG() ద్వారా self-join లేకుండానే వరుస ఆర్డర్ల మధ్య మార్పును (delta) చూడవచ్చు."] },
+    "rt-4": { "shortLabel": "LEAD", "title": "తదుపరి ఆర్డర్ తేదీని చూడండి", "prose": ["LEAD() ప్రస్తుత వరుస నుండే తదుపరి ఆర్డర్ తేదీని చదువుతుంది."] },
+
+    "bt-1": { "shortLabel": "పూర్తి స్కాన్", "title": "Index లేకపోతే SQLite ప్రతి వరుసను చదువుతుంది", "prose": ["చిన్న పట్టికలో వేగంగా అనిపించినా కోటి వరుసలలో పూర్తి స్కాన్ యాప్‌ను ఆలస్యం చేస్తుంది."] },
+    "bt-2": { "shortLabel": "B-tree శోధన", "title": "Primary Keys B-tree లో అమర్చబడి ఉంటాయి", "prose": ["ఆర్డర్ 107 కోసం 9 స్కాన్లకు బదులు కేవలం 3 హాప్స్‌లో B-tree ద్వారా నేరుగా చేరుకోవచ్చు!"] },
+    "bt-3": { "shortLabel": "FK Index", "title": "వేగవంతమైన JOINల కోసం Foreign Key Index", "prose": ["idx_orders_customer_id ద్వారా Maya ఆర్డర్లను నేరుగా పొందవచ్చు."] },
+    "bt-4": { "shortLabel": "పరిధి స్కాన్", "title": "B-tree లో BETWEEN సులభంగా పని చేస్తుంది", "prose": ["ఆకులు (leaves) క్రమంలో ఉంటాయి కాబట్టి మధ్యంతర పరిధిని వేగంగా చదవవచ్చు."] },
+
+    "ci-1": { "shortLabel": "ఎడమ-మొదటి నియమం", "title": "(status, order_date) ఎడమ నుండి కుడికి పని చేస్తుంది", "prose": ["రెండు Columnలపై ఫిల్టర్ చేస్తే idx_orders_status_date పూర్తిగా ఉపయోగపడుతుంది."] },
+    "ci-2": { "shortLabel": "తప్పిన మొదటి Column", "title": "మొదటి Column వదిలితే శోధన విఫలమవుతుంది", "prose": ["status లేకుండా కేవలం order_date అడిగితే Index ను పూర్తిగా వాడలేదు."] },
+    "ci-3": { "shortLabel": "ఫంక్షన్ ట్రాప్", "title": "Column చుట్టూ ఫంక్షన్లు వాడకండి", "prose": ["strftime('%Y', order_date) బదులు నేరుగా తేదీ పరిధి వాడితే Index పని చేస్తుంది."] },
+    "ci-4": { "shortLabel": "రాత ఖర్చు", "title": "ప్రతి Index INSERT/UPDATE ను నెమ్మదిస్తుంది", "prose": ["అవసరమైన ప్రధాన క్వెరీలకు మాత్రమే Indexలు సృష్టించండి."] },
+
+    "qp-1": { "shortLabel": "ప్లాన్: SCAN", "title": "పూర్తి పట్టిక SCAN ను గుర్తించండి", "prose": ["EXPLAIN QUERY PLAN Index లేని total_amount పై SCAN orders జరుగుతోందని చూపిస్తుంది."] },
+    "qp-2": { "shortLabel": "ప్లాన్: SEARCH", "title": "Index SEARCH ను నిర్ధారించండి", "prose": ["customer_id = 1 పై SQLite idx_orders_customer_id ఉపయోగించి 3 వరుసలనే చదువుతుంది."] },
+    "qp-3": { "shortLabel": "Composite ప్లాన్", "title": "Composite Index వినియోగాన్ని నిర్ధారించండి", "prose": ["status మరియు order_date రెండూ Index కీలోనే వేగంగా శోధించబడతాయి."] },
+    "qp-4": { "shortLabel": "JOIN ప్లాన్", "title": "JOIN అమలు ప్లాన్ పరిశీలించండి", "prose": ["customers ను చదివి ప్రతి కస్టమర్‌కు Index ద్వారా orders ను వేగంగా కలుపుతుంది."] },
+
+    "dml-1": { "shortLabel": "INSERT", "title": "కొత్త ఉత్పత్తిని సురక్షితంగా జోడించండి", "prose": ["ఎల్లప్పుడూ Column పేర్లను స్పష్టంగా రాయండి. ఈ పాఠం సురక్షిత స్క్రాచ్ DB లో నడుస్తుంది."] },
+    "dml-2": { "shortLabel": "UPDATE", "title": "ఖచ్చితమైన WHERE తో Kettle స్టాక్ పెంచండి", "prose": ["WHERE id = 7 ద్వారా ఇతర ఉత్పత్తులను తాకకుండా ఒక్క వరుసనే అప్‌డేట్ చేయవచ్చు."] },
+    "dml-3": { "shortLabel": "WHERE మర్చిపోవద్దు", "title": "UPDATE/DELETE లో WHERE తప్పనిసరి", "prose": ["ముందు అదే WHERE తో SELECT నడిపి సరిచూసుకున్న తర్వాతే UPDATE లేదా DELETE నడపండి."] },
+    "dml-4": { "shortLabel": "DELETE", "title": "రద్దు చేసిన ఆర్డర్‌ను తొలగించండి", "prose": ["Foreign Key కారణంగా ముందు order_items నుండి పిల్ల వరుసలను తొలగించాలి."] },
+
+    "tx-1": { "shortLabel": "BEGIN", "title": "అటామిక్ Transaction ను ప్రారంభించండి", "prose": ["BEGIN ఒక సురక్షిత స్క్రాచ్‌ప్యాడ్‌ను తెరుస్తుంది; COMMIT వరకు మార్పులు బయటకు కనిపించవు."] },
+    "tx-2": { "shortLabel": "డెబిట్ దశ", "title": "మొదటి UPDATE Transaction లోపల నడుస్తుంది", "prose": ["Maya క్రెడిట్ తగ్గినా Escrow ఇంకా పెరగలేదు; ఈ మధ్యలో క్రాష్ అయితే నష్టం కలుగుతుంది."] },
+    "tx-3": { "shortLabel": "ROLLBACK", "title": "లోపం జరిగితే ROLLBACK అంతా రద్దు చేస్తుంది", "prose": ["ఏదైనా లోపం జరిగితే Maya కు పూర్తి $150 వెంటనే తిరిగి వస్తుంది."] },
+    "tx-4": { "shortLabel": "COMMIT", "title": "COMMIT రెండు మార్పులను ఒకేసారి శాశ్వతం చేస్తుంది", "prose": ["రెండు UPDATE లు విజయవంతమైన తర్వాతే మొత్తం $350 సమతుల్యతతో సేవ్ అవుతుంది."] },
+
+    "norm-1": { "shortLabel": "ఫ్లాట్ సమస్య", "title": "ఒకే పెద్ద పట్టిక డేటాను పునరావృతం చేస్తుంది", "prose": ["ఇమెయిల్ మారినప్పుడు 50 వరుసలను మార్చాల్సి రావడం update anomalies కు దారి తీస్తుంది."] },
+    "norm-2": { "shortLabel": "1NF అటామిక్", "title": "First Normal Form: ప్రతి సెల్‌లో ఒకే విలువ", "prose": ["'Lamp, Mug' అని ఒకే సెల్‌లో కాకుండా ప్రతి వస్తువును విడి వరుసగా order_items లో ఉంచాలి."] },
+    "norm-3": { "shortLabel": "నియమాలు", "title": "స్కీమాలోనే వ్యాపార నియమాలను రక్షించండి", "prose": ["CHECK, UNIQUE, NOT NULL ద్వారా అన్ని సర్వీసులకు ఒకే రక్షణ లభిస్తుంది."] },
+    "norm-4": { "shortLabel": "Tables చూడండి", "title": "ఎప్పుడు ఉద్దేశపూర్వకంగా denormalize చేయాలి", "prose": ["orders.total_amount చారిత్రక రసీదులను భద్రపరుస్తుంది. పై Tables ట్యాబ్‌లో స్కీమాను చూడండి!"] }
+  }
+}

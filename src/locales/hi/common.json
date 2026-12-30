@@ -1,0 +1,171 @@
+{
+  "brandFirst": "Structured",
+  "brandAccent": "Queries",
+  "tagline": "SQL को चरण-दर-चरण सीखें",
+  "nav": {
+    "learn": "सीखें",
+    "tables": "टेबल",
+    "practice": "अभ्यास",
+    "cheatsheets": "चीटशीट",
+    "challenges": "चुनौतियाँ",
+    "progress": "प्रगति",
+    "certification": "SQL प्रमाणन"
+  },
+  "header": {
+    "searchShort": "पाठ खोजें…",
+    "searchPlaceholder": "पाठ, चरण, टेबल खोजें…",
+    "settings": "सेटिंग्स",
+    "language": "भाषा",
+    "theme": "थीम",
+    "selectLanguage": "भाषा चुनें",
+    "sqlUnchangedNote": "SQL सिंटैक्स, टेबल नाम और कॉलम नाम हमेशा अंग्रेज़ी में ही रहते हैं।"
+  },
+  "drawer": {
+    "curriculum": "SQL पाठ्यक्रम",
+    "chaptersLessons": "{{chapters}} अध्याय · {{lessons}} पाठ",
+    "filterLessons": "पाठ फ़िल्टर करें…",
+    "schemaExplorer": "स्कीमा और डेटाबेस टेबल",
+    "ready": "तैयार",
+    "pinSidebar": "साइडबार पिन करें",
+    "unpinSidebar": "साइडबार अनपिन करें",
+    "close": "मेनू बंद करें"
+  },
+  "canvas": {
+    "zoneDatabase": "डेटाबेस",
+    "zoneResult": "क्वेरी परिणाम",
+    "zoneApp": "ऐप",
+    "hintPanZoom": "पैन करने के लिए ड्रैग · ज़ूम के लिए स्क्रॉल · ट्रेस करने के लिए होवर करें",
+    "autoplay": "ऑटोप्ले",
+    "pause": "रोकें",
+    "replay": "फिर से चलाएँ",
+    "resetView": "व्यू रीसेट करें",
+    "zoomIn": "ज़ूम इन",
+    "zoomOut": "ज़ूम आउट",
+    "row": "पंक्ति",
+    "rows": "पंक्तियाँ",
+    "empty": "खाली",
+    "waitingQuery": "SELECT क्वेरी की प्रतीक्षा…",
+    "zeroRows": "0 मेल खाने वाली पंक्तियाँ।"
+  },
+  "stepCard": {
+    "stepOf": "चरण {{current}} / {{total}}",
+    "back": "पीछे",
+    "next": "अगला",
+    "nextLesson": "अगला पाठ",
+    "replay": "दोहराएँ",
+    "resultSet": "परिणाम सेट",
+    "noQuery": "कोई क्वेरी नहीं",
+    "runsAs": "निष्पादन क्रम",
+    "openInSqlLab": "SQL लैब में खोलें",
+    "noQueryStep": "इस चरण में कोई क्वेरी नहीं चलाई गई।",
+    "zeroRowsClean": "क्वेरी सफल रही और 0 पंक्तियाँ लौटाईं।",
+    "tags": {
+      "concept": "अवधारणा",
+      "query": "क्वेरी",
+      "result": "परिणाम",
+      "warn": "सावधानी",
+      "pattern": "पैटर्न",
+      "change": "बदलाव"
+    }
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "textDensity": "टेक्स्ट घनत्व",
+    "comfortable": "आरामदायक",
+    "compact": "कॉम्पैक्ट",
+    "pinSidebar": "कोर्स साइडबार पिन करें",
+    "showExecutionOrder": "निष्पादन क्रम बार दिखाएँ",
+    "autoFitCanvas": "चरण पर कैनवास ऑटो-फिट करें",
+    "reduceMotion": "एनिमेशन कम करें",
+    "engineNote": "SQL इंजन: SQLite (WASM) — सुरक्षित ब्राउज़र सैंडबॉक्स।",
+    "resetProgress": "प्रगति रीसेट करें",
+    "cancel": "रद्द करें",
+    "confirmReset": "रीसेट की पुष्टि करें",
+    "progressCleared": "सीखने की प्रगति साफ़ की गई।"
+  },
+  "tables": {
+    "title": "डेटाबेस टेबल और संबंध",
+    "subtitle": "कॉलम, Primary Key, Foreign Key और रिकॉर्ड देखें। जुड़े हुए रिकॉर्ड देखने के लिए किसी भी पंक्ति पर क्लिक करें।",
+    "databaseLabel": "डेटाबेस",
+    "animatedLesson": "एनिमेटेड टेबल पाठ",
+    "queryTable": "{{table}} पर क्वेरी करें",
+    "schemaGraph": "इंटरैक्टिव स्कीमा ग्राफ़",
+    "primaryKey": "Primary Key",
+    "foreignKey": "Foreign Key",
+    "sampleRecords": "नमूना रिकॉर्ड",
+    "clickRowHint": "संबंधित रिकॉर्ड देखने के लिए किसी पंक्ति पर क्लिक करें।",
+    "focusedRow": "पंक्ति id = {{id}} चयनित है।",
+    "relatedRecords": "संबंधित रिकॉर्ड",
+    "noLinkedRows": "कोई संबंधित रिकॉर्ड नहीं मिला।"
+  },
+  "practice": {
+    "title": "सुरक्षित SQL लैब",
+    "subtitle": "ब्राउज़र में सुरक्षित SQLite 3 चलता है। चलाने के लिए Ctrl+Enter दबाएँ।",
+    "schemaHeading": "SQLite स्कीमा",
+    "executeQuery": "क्वेरी चलाएँ",
+    "resetDb": "DB रीसेट करें",
+    "resetSuccess": "डेटाबेस रीसेट हो गया।",
+    "queryOutput": "क्वेरी परिणाम",
+    "showPlan": "प्लान दिखाएँ",
+    "recentQueries": "हाल की क्वेरी",
+    "jumpToEditor": "एडिटर पर जाएँ",
+    "emptyHint": "परिणाम देखने के लिए क्वेरी चलाएँ।"
+  },
+  "challenges": {
+    "title": "SQL चुनौतियाँ",
+    "runCheck": "चलाएँ और जाँचें",
+    "showHint": "संकेत दिखाएँ",
+    "hideHint": "संकेत छिपाएँ",
+    "revealSolution": "समाधान दिखाएँ",
+    "solved": "हल किया",
+    "hintLabel": "संकेत:",
+    "yourOutput": "आपका परिणाम",
+    "solvedToast": "हल हुआ: {{title}}!",
+    "editorJump": "एडिटर"
+  },
+  "cheatsheets": {
+    "title": "SQL चीटशीट",
+    "subtitle": "सभी 9 अध्यायों का त्वरित संदर्भ।",
+    "filterPlaceholder": "क्लॉज़ या सिंटैक्स खोजें…",
+    "copiedToast": "SQL कॉपी किया गया।"
+  },
+  "progress": {
+    "title": "आपकी सीखने की प्रगति",
+    "subtitle": "प्रगति स्वचालित रूप से ब्राउज़र में सहेजी जाती है।",
+    "courseCompletion": "कोर्स पूर्णता",
+    "stepsVisited": "देखे गए चरण",
+    "challengesSolved": "हल चुनौतियाँ",
+    "lessonsOf": "{{done}} / {{total}} पाठ",
+    "stepsOf": "कुल {{total}} चरणों में से",
+    "challengesOf": "कुल {{total}} चुनौतियों में से",
+    "chapterBreakdown": "अध्याय विवरण",
+    "resetAll": "सारी प्रगति रीसेट करें",
+    "resetToast": "प्रगति रीसेट हो गई।",
+    "certificationBtn": "SQL प्रमाणन"
+  },
+  "search": {
+    "resumeRecent": "हालिया जारी रखें:",
+    "stepLabel": "चरण {{step}}",
+    "lessonsCount": "पाठ ({{count}})",
+    "stepsCount": "{{count}} चरण",
+    "matchingSteps": "मेल खाते चरण",
+    "databaseTables": "डेटाबेस टेबल",
+    "noMatches": "“{{query}}” के लिए कोई परिणाम नहीं।"
+  },
+  "notFound": {
+    "code": "HTTP 404",
+    "title": "पृष्ठ नहीं मिला",
+    "body": "यह मार्ग किसी पाठ या टेबल से मेल नहीं खाता।",
+    "backLearn": "सीखें पर वापस जाएँ",
+    "inspectTables": "टेबल देखें"
+  },
+  "common": {
+    "loading": "लोड हो रहा है…",
+    "error": "त्रुटि",
+    "dismiss": "बंद करें",
+    "rows": "पंक्तियाँ",
+    "row": "पंक्ति",
+    "ms": "ms",
+    "allChangesSaved": "सभी परिवर्तन सहेजे गए"
+  }
+}
